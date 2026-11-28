@@ -1,20 +1,9 @@
-# Ballistic stock check 2026-11-28 19:50 Kyiv
+# Ballistic stock check 2026-11-28 23:49 Kyiv
 
 Codes: 242 · read: 242 · CSV: «!» 145, «+» 45, «-» 30 · buy prices known: 240
 
 ## Stock changes since last run
-2000000123189 Зимова тактична куртка Tennier ECWCS Gen III …, S/L: ['+', 9, 13950] → ['+', 7]
-2000000182322 Зимовий комплект Tennier ECWCS Gen III Level …, L/R: ['+', 25, 23220] → ['+', 24]
-2000000252650 Зимовий тактичний комплект Carinthia MIG 4.0 …, S: ['+', 7, 25875] → ['+', 6]
-2000000150406 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Short: ['+', 53, 1099] → ['+', 52]
-2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 37, 1099] → ['+', 36]
-2000000074603 ESS 5B…, Terrain Tan: ['+', 4, 5175] → ['+', 3]
-7700000022103 Howard Leight Impact Sport olive…, Olive: ['+', 5, 2925] → ['+', 4]
-2000000203317 Балістичні окуляри Wiley X Saber Advanced, чо…, -: ['+', 9, 2790] → ['+', 10]
-2000000172224 Софтшел комплект Tennier ECWCS Gen III Level …, M/L: ['+', 5, 22199] → ['+', 4]
-7700000025784 Мембранна куртка ECWCS Gen II Level 6 Gore-Te…, L/R: ['+', 4, 6750] → ['+', 3]
-2000000181615 Зимовий військовий спальний мішок Carinthia D…, L: ['+', 16, 11199] → ['+', 17]
-2000000181608 Зимовий військовий спальний мішок Carinthia D…, L: ['+', 20, 10499] → ['+', 19]
+none
 
 ## Price changes (Ballistic РРЦ / market target)
 none
