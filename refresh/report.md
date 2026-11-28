@@ -1,20 +1,16 @@
-# Stock refresh 2026-11-28 19:29 (Kyiv) — SMALL check (in-stock items only)
+# Stock refresh 2026-11-28 23:29 (Kyiv) — BIG check
 
 - Offers: 1021; status counts: {'5': 317, '+': 404, '3': 297, '-': 3}
-- get_product lookups: 204; skipped as out of stock by sweep: 69
-- Changed since last run: 4
-- On MyDrop but out of stock (no size with stock): 96
-- Codes not found on MyDrop (written as out of stock «-»): 0
+- get_product lookups: 332; skipped as out of stock by sweep: 207
+- Changed since last run: 0
+- On MyDrop but out of stock (no size with stock): 287
+- Codes not found on MyDrop (written as out of stock «-»): 3
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
 - Sets with hidden parts (112): browser data 0.2 h old — used
 
 ## Changes
 
-- 2311-0123-00: + 10 → + 9
-- 2401-0125-XL: + 3 → + 2
-- 0305-0122-00: + 8 → + 7
-- 1025: + 8 → + 7
 
 ## Kits in stock from their parts (kits.json)
 
@@ -119,4 +115,4 @@
 
 ## Not found on MyDrop
 
-
+2808-0116-00 1028 0305-0201-00
