@@ -1,9 +1,23 @@
-# Ballistic stock check 2026-11-28 11:49 Kyiv
+# Ballistic stock check 2026-11-28 15:49 Kyiv
 
-Codes: 242 · read: 242 · CSV: «!» 146, «+» 44, «-» 30 · buy prices known: 240
+Codes: 242 · read: 242 · CSV: «!» 145, «+» 45, «-» 30 · buy prices known: 240
 
 ## Stock changes since last run
-7700000025784 Мембранна куртка ECWCS Gen II Level 6 Gore-Te…, L/R: ['+', 3, 6750] → ['+', 4]
+2000000211251 Зимова тактична куртка Tennier ECWCS Gen III …, XS/R: ['+', 3, 13950] → ['+', 1]
+2000000123189 Зимова тактична куртка Tennier ECWCS Gen III …, S/L: ['+', 11, 13950] → ['+', 9]
+2000000144894 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 22, 13950] → ['+', 21]
+2000000144900 Зимова тактична куртка Tennier ECWCS Gen III …, XL/R: ['+', 2, 13950] → ['+', 1]
+2000000148557 Зимові тактичні штани Tennier ECWCS Gen III L…, M/L: ['+', 24, 10699] → ['+', 23]
+2000000246222 Зимовий комплект Tennier ECWCS Gen III Level …, XL/R: ['+', 5, 23220] → ['+', 4]
+2000000065496 Зимова тактична куртка Tennier ECWCS Gen III …, XL/R: ['+', 10, 13999] → ['+', 9]
+2000000224800 Зимовий комплект Tennier ECWCS Gen III Level …, M/R: ['+', 6, 23599] → ['+', 5]
+2000000150406 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Short: ['+', 54, 1099] → ['+', 53]
+2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 40, 1099] → ['+', 37]
+2000000150420 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 65, 1099] → ['+', 62]
+2000000049984 ESS Crossbow Suppressor 2X…, 2 лінзи: ['+', 7, 5850] → ['+', 6]
+2000000079189 ESS CDI Max…, Terrain Tan: ['+', 6, 5400] → ['+', 5]
+2000000172262 Софтшел комплект Tennier ECWCS Gen III Level …, XL/R: ['+', 10, 22199] → ['+', 9]
+2000000218465 Комплект термобілизни Rothco ECWCS Gen III Le…, L: ['+', 6, 5439] → ['+', 5]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
