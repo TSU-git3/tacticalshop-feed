@@ -1,10 +1,21 @@
-# Ballistic stock check 2026-11-29 11:48 Kyiv
+# Ballistic stock check 2026-11-29 15:48 Kyiv
 
 Codes: 242 · read: 242 · CSV: «!» 145, «+» 45, «-» 30 · buy prices known: 240
 
 ## Stock changes since last run
-7700000012043 Софтшел штани ECWCS Gen III Level 5 Soft Shel…, L/R: ['+', 10, 4500] → ['+', 9]
-2000000217772 Комплект термобілизни Rothco ECWCS Gen III Le…, S: ['+', 2, 5439] → ['+', 1]
+2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 25, 13950] → ['+', 22]
+2000000148564 Зимові тактичні штани Tennier ECWCS Gen III L…, L/L: ['+', 8, 10699] → ['+', 7]
+2000000182292 Зимовий комплект Tennier ECWCS Gen III Level …, S/R: ['+', 2, 23220] → ['-', 0]
+2000000065496 Зимова тактична куртка Tennier ECWCS Gen III …, XL/R: ['+', 9, 13999] → ['+', 8]
+2000000211206 Зимова тактична куртка Tennier ECWCS Gen III …, M/R: ['+', 11, 14799] → ['+', 10]
+2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 36, 1099] → ['+', 35]
+2000000150420 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 62, 1099] → ['+', 61]
+7700000027795 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 1, 1099] → ['-', 0]
+2000000033532 Walker's Razor Slim…, Чорний: ['+', 8, 3600] → ['+', 7]
+2000000256535 Софтшел штани ECWCS Gen III Level 5 Soft Shel…, XL/L: ['-', 0, 4500] → ['+', 1]
+2000000197265 Мембранний комплект Tennier ECWCS Gen III Lev…, M/R: ['+', 5, 23199] → ['+', 3]
+2000000217789 Комплект термобілизни Rothco ECWCS Gen III Le…, M: ['+', 6, 5439] → ['+', 5]
+2000000218465 Комплект термобілизни Rothco ECWCS Gen III Le…, L: ['+', 5, 5439] → ['+', 4]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
