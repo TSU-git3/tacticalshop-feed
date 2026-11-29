@@ -32,7 +32,9 @@
    "27130",
    "27294",
    "26345",
-   "26425"
+   "26425",
+   "23877",
+   "23878"
   ],
   "sl_groups": [
    "156994021",
@@ -87,9 +89,37 @@
      10000000,
      0.07
     ]
+   ],
+   "camping": [
+    [
+     0,
+     3999.99,
+     0.2
+    ],
+    [
+     4000,
+     19999.99,
+     0.15
+    ],
+    [
+     20000,
+     44999.99,
+     0.1
+    ],
+    [
+     45000,
+     99999.99,
+     0.07
+    ],
+    [
+     100000,
+     10000000,
+     0.03
+    ]
    ]
   },
-  "starlink": "same as Prom"
+  "starlink": "same as Prom",
+  "bands_note": "gear = «Амуніція» 84625, clothing = tactical clothing 4674363 (tariff 8 Nov 2026); camping = «Туризм і кемпінг» 82411, which covers 82531 «Спальні мішки» (tariff file «Тариф ROZETKA Маркетплейс 15.09.26 (Grohe)», read 29 Nov 2026; no brand row for Carinthia; matches the live MSS cards in 82531: 3,879 / 3,997 at 20 %, 4,887–13,589 at 15 %)"
  },
  "categories": {
   "1100234": "Бронежилети",
@@ -107,7 +137,8 @@
   "4674369": "Тактичні штани",
   "4674310": "Військова форма",
   "4675899": "Супутникові термінали",
-  "4674289": "Каски та шоломи"
+  "4674289": "Каски та шоломи",
+  "82531": "Спальні мішки"
  },
  "kib_groups": {
   "Плитоноски": {
@@ -355,6 +386,14 @@
     "Стать": "Чоловічі",
     "Комплектація": "Куртка|Штани"
    }
+  },
+  "sleeping_bag": {
+   "cat": "82531",
+   "bands": "camping",
+   "params": {
+    "Тип": "Спальний мішок",
+    "Вік": "Дорослі"
+   }
   }
  },
  "sl": {
@@ -555,8 +594,29 @@
    ]
   ],
   "_why": {
-   "KIB2611012100": "owner 9 Nov 2026: remove the cross-sell sentence (armour pack sold separately / with the seat) — packs are not on Rozetka; pack size kept"
-  }
+   "KIB2611012100": "owner 9 Nov 2026: remove the cross-sell sentence (armour pack sold separately / with the seat) — packs are not on Rozetka; pack size kept",
+   "BAL2000000181615 BAL2000000181608": "Import 29 Nov 2026: last paragraph links to our own Prom pages (sister bag, MSS group); on Rozetka the links are stripped and «Інші моделі: спальні мішки та спальні системи» leads nowhere. SEO may restore the sister-bag sentence."
+  },
+  "BAL2000000181615": [
+   [
+    "<p>Легший і компактніший спальник цієї серії: <a href=\"https://tacticalshop.com.ua/ua/p3292762302-zimnij-voennyj-spalnyj.html\" target=\"_self\">Carinthia Defence 4</a> (комфорт до −15 °C, 2 кг). Інші моделі: <a href=\"https://tacticalshop.com.ua/ua/g137122692-spalnye-meshki-spalnye\" target=\"_self\">спальні мішки та спальні системи</a>.</p>",
+    ""
+   ],
+   [
+    "<p>Более лёгкий и компактный спальник этой серии: <a href=\"https://tacticalshop.com.ua/p3292762302-zimnij-voennyj-spalnyj.html\" target=\"_self\">Carinthia Defence 4</a> (комфорт до −15 °C, 2 кг). Другие модели: <a href=\"https://tacticalshop.com.ua/g137122692-spalnye-meshki-spalnye\" target=\"_self\">спальные мешки и спальные системы</a>.</p>",
+    ""
+   ]
+  ],
+  "BAL2000000181608": [
+   [
+    "<p>Для сильніших морозів: <a href=\"https://tacticalshop.com.ua/ua/p3292762301-zimnij-voennyj-spalnyj.html\" target=\"_self\">Carinthia Defence 6</a> (комфорт до −18 °C, екстрим −40 °C). Інші моделі: <a href=\"https://tacticalshop.com.ua/ua/g137122692-spalnye-meshki-spalnye\" target=\"_self\">спальні мішки та спальні системи</a>.</p>",
+    ""
+   ],
+   [
+    "<p>Для более сильных морозов: <a href=\"https://tacticalshop.com.ua/p3292762301-zimnij-voennyj-spalnyj.html\" target=\"_self\">Carinthia Defence 6</a> (комфорт до −18 °C, экстрим −40 °C). Другие модели: <a href=\"https://tacticalshop.com.ua/g137122692-spalnye-meshki-spalnye\" target=\"_self\">спальные мешки и спальные системы</a>.</p>",
+    ""
+   ]
+  ]
  },
  "exclude_offers": {
   "_why": "owner 27 Nov 2026: these cards were on sale in the Rozetka cabinet but the public page answered 404 (military categories, sent to hunter.rozetka.com.ua); owner chose to delete them on Rozetka (188 approved 27 Nov 18:10 UK + KIB57030613L approved later the same evening). Kept on purpose: Level 7 and Carinthia (owner tries to get those to show). Remove an id only with the owner; a removed id comes back as a new card.",
@@ -751,6 +811,59 @@
    "KIB8037",
    "KIB8038",
    "KIB8039"
+  ]
+ },
+ "offer_params": {
+  "_note": "Rozetka params for one offer (exact directory values; read in the cabinet, category-options 82531, 29 Nov 2026). Values from our Prom listing text (Import, 27 Nov 2026; facts from Ballistic + carinthia.eu). Override the generic params.",
+  "BAL2000000181615": {
+   "Вид спального мішка": "Кокон",
+   "Сезонність": "Зимові",
+   "Особливості": "З капюшоном",
+   "Колір": "Olive",
+   "Змійка (блискавка)": "Центральна",
+   "Наповнювач": "G-LOFT, 3 шари, 100 % поліестер",
+   "Зовнішній матеріал": "Shellproof, 100 % поліамід",
+   "Внутрішній матеріал": "100 % поліамід",
+   "Вага": "2.6",
+   "Довжина спальника": "230",
+   "Розміри": "230 x 87 x 60",
+   "Габарити у складеному вигляді": "25 x 45",
+   "Температура комфорту": "-18",
+   "Мінімальна температура комфорту": "-18",
+   "Мінімальна температура в екстремальних умовах": "-40",
+   "Комплект постачання": "Спальний мішок, компресійний мішок",
+   "Країна реєстрації бренду": "Австрія"
+  },
+  "BAL2000000181608": {
+   "Вид спального мішка": "Кокон",
+   "Сезонність": "Демісезонні;Зимові",
+   "Особливості": "З капюшоном",
+   "Колір": "Olive",
+   "Змійка (блискавка)": "Центральна",
+   "Наповнювач": "G-LOFT, 2 шари, 100 % поліестер",
+   "Зовнішній матеріал": "нейлон з мікроволокна з мікропористим покриттям, 100 % поліамід",
+   "Внутрішній матеріал": "100 % поліамід",
+   "Вага": "2",
+   "Довжина спальника": "230",
+   "Розміри": "230 x 87 x 60",
+   "Габарити у складеному вигляді": "25 x 32",
+   "Температура комфорту": "-15",
+   "Мінімальна температура комфорту": "-15",
+   "Мінімальна температура в екстремальних умовах": "-30",
+   "Комплект постачання": "Спальний мішок, компресійний мішок",
+   "Країна реєстрації бренду": "Австрія"
+  },
+  "_why": {
+   "Країна-виробник товару": "left out on both: Ballistic says Молдова, not confirmed (Import 27 Nov 2026)",
+   "BAL2000000181608 Сезонність": "Carinthia calls Defence 4 three-season; our text: comfort −15 °C, fit for winter nights → Демісезонні + Зимові (multi-select list)",
+   "Температура комфорту": "our text gives one comfort figure («комфорт до …», «нижня межа комфорту …») → same value in both comfort fields"
+  }
+ },
+ "hold_offers": {
+  "_why": "Draft only (SEO request + owner yes 29 Nov 2026): built with `build --draft PATH`, left out of the published rozetka.xml. Publish = take the id out of this list, after SEO has written rozetka/names.json and checked a draft.",
+  "ids": [
+   "BAL2000000181615",
+   "BAL2000000181608"
   ]
  }
 }

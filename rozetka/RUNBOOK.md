@@ -6,6 +6,7 @@ Static link once published: https://raw.githubusercontent.com/TSU-git3/tacticals
 ## What is in it
 - **Kiborg / Militex** — every live row except armour: groups «Балістичні пакети», «Бронежилети з балістичним захистом», «Бронековдри», and any name with «балістичний пакет / балістичний захист / плити» (owner: «anything that has ballistic tag»). Also out: the custom-size net listing (sold per m², 100 m² minimum).
 - **Ballistic** — Tennier Level 7 (14261, 16728, 16856, 23191, 16720, 27130, 27294) + Carinthia MIG 4.0 (26345, 26425). Not FR, not braces.
+- **Ballistic sleeping bags — DRAFT** (owner's yes 29 Nov 2026): Carinthia Defence 6 (23877, BAL2000000181615) and Defence 4 (23878, BAL2000000181608), category 82531 «Спальні мішки», kind `sleeping_bag` (Rozetka «Туризм і кемпінг» commission bands `camping`). Held in config `hold_offers`: built only by `build --draft PATH`, left out of the published feed. Content in source.json came from the live Prom pages (29 Nov; not in the 8 Nov export); params in config `offer_params`; Prom photo 1 (SEO card with text) is in photo_exclude.json. **Publish** = SEO puts both names in names.json and checks a draft → take the two ids out of `hold_offers` → `build` → commit outside a stock window.
 - **Starlink** — Prom groups 156994021 / 156994033 / 156994035, stock always 5 (owner, no checks).
 
 ## Data
@@ -23,7 +24,8 @@ Live stock and price are read on every build: Kiborg from `prom/prom_stock.csv` 
 
 ## Rules in the code
 - `available="true"` only for real stock: Kiborg «+»/«!» (no count → 1), Ballistic «+» with a count, Starlink 5. Made to order / out → `false`, 0.
-- Price = Prom × (1 − Prom fee − 0.015) ÷ (1 − rate × 1.08 − 0.015), lowest rate whose band holds the result, rounded up to …9. Gear vs clothing bands (fleece + Ballistic = clothing). Starlink = Prom price. Overrides win.
+- Price = Prom × (1 − Prom fee − 0.015) ÷ (1 − rate × 1.08 − 0.015), lowest rate whose band holds the result, rounded up to …9. Gear vs clothing bands (fleece + Ballistic = clothing); a `bal_kinds` entry may name its own band set (`sleeping_bag` → `camping`, tariff of «Туризм і кемпінг» 82411: <4,000 20 %, 4,000–19,999 15 %, 20,000–44,999 10 %, 45,000–99,999 7 %, 100,000+ 3 %; read 29 Nov 2026). Starlink = Prom price. Overrides win.
+- `offer_params` (config): per-offer Rozetka params with exact directory values; they override the generic ones. `hold_offers`: draft-only offers.
 - Offer ids: `KIB` + article in Latin letters/digits, `BAL` + Ballistic article, `SL` + Prom id. **Never change an id after Rozetka loaded it.**
 - Descriptions: shop / phone / delivery / payment / warranty / price / «у нас» blocks removed, attributes and other tags stripped. Variants without their own text get their group's description.
 - Pictures: clean main photo first (when SEO has it), then the Prom set without Prom photo 1; Ballistic size charts left out; max 15.

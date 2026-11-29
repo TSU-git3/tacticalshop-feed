@@ -20,7 +20,9 @@ Sleeping bags (owner, 27 Nov 2026): Carinthia Defence 6 (catalog key 23877 = Bal
 p3292762301) and Defence 4 (23878, article 2000000181608, p3292762302) — one size L each, standalone listings (vg null) in
 the Prom group «Спальні мішки та спальні системи армії США MSS» 137122692 (marketplace category 180303, 1 %). Both in
 prom/ballistic_stock.csv from the start (owner: «add to prom and csv», no one-row test) and in ballistic.xml. Price =
-Carinthia auto rule: max(РРЦ, market target) — they are in ballistic/market.py (kind «sleeping_bag»). Not on Rozetka.
+Carinthia auto rule: max(РРЦ, market target) — they are in ballistic/market.py (kind «sleeping_bag»). Rozetka (owner's yes
+29 Nov 2026): in rozetka/ scope as a DRAFT (config hold_offers, category 82531) — stock from state.json like every Ballistic offer;
+not in the published rozetka.xml until SEO's names + check (see rozetka/RUNBOOK.md).
 
 ESS glasses (owner, 10–11 Nov 2026): 16 Ballistic pages (catalog keys ess-*), 17 articles, 17 Prom listings — since the ESS
 split of 15 Nov 2026 every article has its OWN listing (Код_товару = the Ballistic article, Ідентифікатор_товару BAL-<article>;

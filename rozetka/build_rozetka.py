@@ -181,7 +181,7 @@ def rz_price(prom_price, line, kind):
     if line == 'sl':
         return int(round(float(prom_price)))
     keep = float(prom_price) * (1 - pr['prom_fee'][line] - pr['prompay'])
-    bands = pr['bands']['clothing' if kind == 'clothing' else 'gear']
+    bands = pr['bands'][kind] if kind in pr['bands'] else pr['bands']['gear']   # gear / clothing / camping (29 Nov 2026)
     results = []
     for lo, hi, rate in sorted(bands, key=lambda b: b[2]):     # lowest rate first
         x = keep / (1 - rate * pr['rz_mult'] - pr['rzpay'])
@@ -489,6 +489,8 @@ RZ_BELT = ['2', '2.5', '2.8', '3', '3.1', '3.4', '3.5', '3.6', '3.7', '3.8', '3.
 def kind_of(s):
     if s['line'] == 'bal':
         n = s['name_ua'].lower()
+        if 'спальн' in n:                 # Carinthia Defence 4 / 6 (29 Nov 2026) — before «комплект»
+            return 'sleeping_bag'
         if 'комплект' in n or 'костюм' in n:
             return 'set'
         if 'штани' in n:
@@ -538,6 +540,8 @@ def category_and_params(s, bal_label=None):
         n = s['name_ua'].lower()
         params['Тип'] = 'Комплекти' if 'комплект' in n else ('Налокотники' if 'налокітник' in n and 'наколінник' not in n else 'Наколінники')
     params = {a: b for a, b in params.items() if b}
+    own = CFG.get('offer_params', {}).get(offer_id(s['line'], s['article'], s['uid']), {})
+    params.update({a: b for a, b in own.items() if b and not a.startswith('_')})   # per-offer facts (config offer_params)
     enrich(s, cat, params)
     return cat, params, None
 
@@ -664,7 +668,12 @@ def build(draft=None):
             stats['excluded_cat'] = stats.get('excluded_cat', 0) + 1; continue
         if oid in CFG.get('exclude_offers', {}).get('ids', []):   # owner 27 Nov 2026: 404 on Rozetka, cards deleted
             stats['excluded_offer'] = stats.get('excluded_offer', 0) + 1; continue
-        kind ='clothing' if (line == 'bal' or CFG['kib_groups'].get(s['group_ru'], {}).get('clothing')) else 'gear'
+        if oid in CFG.get('hold_offers', {}).get('ids', []) and not draft:   # 29 Nov 2026: draft only until SEO's check
+            stats['held'] = stats.get('held', 0) + 1; continue
+        if line == 'bal':
+            kind = CFG['bal_kinds'].get(kind_of(s), {}).get('bands', 'clothing')
+        else:
+            kind = 'clothing' if CFG['kib_groups'].get(s['group_ru'], {}).get('clothing') else 'gear'
         price = rz_price(prom_price, line, kind)
         why = 'formula'
         if oid in ovr.get('offers', {}):
@@ -737,6 +746,7 @@ def write_report(stats, issues, offers, ready, target, src):
          f'- No description: {stats["no_desc"]}; fewer than 3 params: {stats["few_params"]}; missing stock row: {stats["no_stock_row"]}',
          f'- Left out by excluded Rozetka categories {CFG.get("exclude_categories", [])}: {stats.get("excluded_cat", 0)}',
          f'- Left out by config exclude_offers (owner 27 Nov 2026, 404 cards deleted on Rozetka): {stats.get("excluded_offer", 0)}',
+         f'- Held for review (config hold_offers, built only with --draft): {stats.get("held", 0)}',
          f'- Source snapshot: {src["meta"]["export"]} ({src["meta"]["built"]}); skipped at snapshot: {len(src["meta"]["skipped"])}', '']
     ov = [x for x in offers if x[4] != 'formula']
     if ov:
