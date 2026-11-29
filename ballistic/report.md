@@ -1,18 +1,9 @@
-# Ballistic stock check 2026-11-29 19:48 Kyiv
+# Ballistic stock check 2026-11-29 23:48 Kyiv
 
 Codes: 242 · read: 242 · CSV: «!» 145, «+» 44, «-» 31 · buy prices known: 240
 
 ## Stock changes since last run
-2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 22, 13950] → ['+', 20]
-2000000211251 Зимова тактична куртка Tennier ECWCS Gen III …, XS/R: ['+', 1, 13950] → ['-', 0]
-2000000123189 Зимова тактична куртка Tennier ECWCS Gen III …, S/L: ['+', 7, 13950] → ['+', 5]
-2000000148526 Зимові тактичні штани Tennier ECWCS Gen III L…, S/R: ['+', 27, 10699] → ['+', 25]
-2000000066035 Зимова тактична куртка Tennier ECWCS Gen III …, M/R: ['+', 45, 13999] → ['+', 44]
-2000000065496 Зимова тактична куртка Tennier ECWCS Gen III …, XL/R: ['+', 8, 13999] → ['+', 9]
-2000000242903 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 29, 1099] → ['+', 28]
-2000000150406 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Short: ['+', 52, 1099] → ['+', 51]
-2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 35, 1099] → ['+', 33]
-7700000022479 Балістичні тактичні окуляри Revision Sawfly, …, Regular: ['+', 12, 2700] → ['+', 11]
+none
 
 ## Price changes (Ballistic РРЦ / market target)
 none
