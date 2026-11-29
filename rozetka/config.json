@@ -595,26 +595,58 @@
   ],
   "_why": {
    "KIB2611012100": "owner 9 Nov 2026: remove the cross-sell sentence (armour pack sold separately / with the seat) — packs are not on Rozetka; pack size kept",
-   "BAL2000000181615 BAL2000000181608": "Import 29 Nov 2026: last paragraph links to our own Prom pages (sister bag, MSS group); on Rozetka the links are stripped and «Інші моделі: спальні мішки та спальні системи» leads nowhere. SEO may restore the sister-bag sentence."
+   "BAL2000000181615 BAL2000000181608": "Import 29 Nov 2026: last paragraph links to our own Prom pages (sister bag, MSS group); on Rozetka the links are stripped and «Інші моделі: спальні мішки та спальні системи» leads nowhere. SEO may restore the sister-bag sentence. SEO 29 Nov 2026: sister-bag sentence restored as plain text (links and «Інші моделі» out); «військовий / для військових» out of both texts, UA + RU (owner 19 Nov: no «військов-» in Rozetka names and texts)."
   },
   "BAL2000000181615": [
    [
     "<p>Легший і компактніший спальник цієї серії: <a href=\"https://tacticalshop.com.ua/ua/p3292762302-zimnij-voennyj-spalnyj.html\" target=\"_self\">Carinthia Defence 4</a> (комфорт до −15 °C, 2 кг). Інші моделі: <a href=\"https://tacticalshop.com.ua/ua/g137122692-spalnye-meshki-spalnye\" target=\"_self\">спальні мішки та спальні системи</a>.</p>",
-    ""
+    "<p>Легший і компактніший спальник цієї серії: Carinthia Defence 4 (комфорт до −15 °C, 2 кг).</p>"
    ],
    [
     "<p>Более лёгкий и компактный спальник этой серии: <a href=\"https://tacticalshop.com.ua/p3292762302-zimnij-voennyj-spalnyj.html\" target=\"_self\">Carinthia Defence 4</a> (комфорт до −15 °C, 2 кг). Другие модели: <a href=\"https://tacticalshop.com.ua/g137122692-spalnye-meshki-spalnye\" target=\"_self\">спальные мешки и спальные системы</a>.</p>",
-    ""
+    "<p>Более лёгкий и компактный спальник этой серии: Carinthia Defence 4 (комфорт до −15 °C, 2 кг).</p>"
+   ],
+   [
+    "Carinthia Defence 6: зимовий військовий спальний мішок",
+    "Carinthia Defence 6: зимовий спальний мішок"
+   ],
+   [
+    "Для військових, мисливців, рибалок і всіх",
+    "Для мисливців, рибалок і всіх"
+   ],
+   [
+    "Carinthia Defence 6: зимний военный спальный мешок",
+    "Carinthia Defence 6: зимний спальный мешок"
+   ],
+   [
+    "Для военных, охотников, рыбаков и всех",
+    "Для охотников, рыбаков и всех"
    ]
   ],
   "BAL2000000181608": [
    [
     "<p>Для сильніших морозів: <a href=\"https://tacticalshop.com.ua/ua/p3292762301-zimnij-voennyj-spalnyj.html\" target=\"_self\">Carinthia Defence 6</a> (комфорт до −18 °C, екстрим −40 °C). Інші моделі: <a href=\"https://tacticalshop.com.ua/ua/g137122692-spalnye-meshki-spalnye\" target=\"_self\">спальні мішки та спальні системи</a>.</p>",
-    ""
+    "<p>Для сильніших морозів: Carinthia Defence 6 (комфорт до −18 °C, екстрим −40 °C).</p>"
    ],
    [
     "<p>Для более сильных морозов: <a href=\"https://tacticalshop.com.ua/p3292762301-zimnij-voennyj-spalnyj.html\" target=\"_self\">Carinthia Defence 6</a> (комфорт до −18 °C, экстрим −40 °C). Другие модели: <a href=\"https://tacticalshop.com.ua/g137122692-spalnye-meshki-spalnye\" target=\"_self\">спальные мешки и спальные системы</a>.</p>",
-    ""
+    "<p>Для более сильных морозов: Carinthia Defence 6 (комфорт до −18 °C, экстрим −40 °C).</p>"
+   ],
+   [
+    "Carinthia Defence 4: військовий спальний мішок",
+    "Carinthia Defence 4: спальний мішок"
+   ],
+   [
+    "Для військових, мисливців, рибалок і походів",
+    "Для мисливців, рибалок і походів"
+   ],
+   [
+    "Carinthia Defence 4: военный спальный мешок",
+    "Carinthia Defence 4: спальный мешок"
+   ],
+   [
+    "Для военных, охотников, рыбаков и походов",
+    "Для охотников, рыбаков и походов"
    ]
   ]
  },
@@ -861,9 +893,6 @@
  },
  "hold_offers": {
   "_why": "Draft only (SEO request + owner yes 29 Nov 2026): built with `build --draft PATH`, left out of the published rozetka.xml. Publish = take the id out of this list, after SEO has written rozetka/names.json and checked a draft.",
-  "ids": [
-   "BAL2000000181615",
-   "BAL2000000181608"
-  ]
+  "ids": []
  }
 }
