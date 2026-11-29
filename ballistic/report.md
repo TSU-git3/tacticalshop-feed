@@ -1,9 +1,10 @@
-# Ballistic stock check 2026-11-29 07:48 Kyiv
+# Ballistic stock check 2026-11-29 11:48 Kyiv
 
 Codes: 242 · read: 242 · CSV: «!» 145, «+» 45, «-» 30 · buy prices known: 240
 
 ## Stock changes since last run
-none
+7700000012043 Софтшел штани ECWCS Gen III Level 5 Soft Shel…, L/R: ['+', 10, 4500] → ['+', 9]
+2000000217772 Комплект термобілизни Rothco ECWCS Gen III Le…, S: ['+', 2, 5439] → ['+', 1]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
