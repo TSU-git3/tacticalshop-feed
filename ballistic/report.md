@@ -1,6 +1,6 @@
-# Ballistic stock check 2026-11-30 03:49 Kyiv
+# Ballistic stock check 2026-11-30 08:08 Kyiv
 
-Codes: 242 · read: 242 · CSV: «!» 145, «+» 44, «-» 31 · buy prices known: 240
+Codes: 245 · read: 245 · CSV: «!» 145, «+» 44, «-» 31 · buy prices known: 243
 
 ## Stock changes since last run
 none
@@ -47,9 +47,18 @@ b3-43 2000000154404 «Medium» Розпродано
 b3-44 2000000154336 «Small» Розпродано
 b3-44 2000000119663 «Medium» Розпродано
 b3-45 2000000187570 «Large» Розпродано
+bivy-acu 7700000027139 «Woodland» В наявності: 6
 
 ## Unusual statuses
 none
 
 ## Collector errors
 none
+
+## Prom cabinet targets (MSS variants, stock only — RUNBOOK step 5b)
+2000000001302 → variant 3295882177 of p2371063936: «Готово до відправки» 3
+2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
+2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 43
+
+## Prom cabinet result (2026-11-30 08:10 Kyiv)
+CABINET ok · 3 variants · 0 changed · 3 already right
