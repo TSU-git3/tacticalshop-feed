@@ -1,24 +1,9 @@
-# Ballistic stock check 2026-11-30 21:37 Kyiv
+# Ballistic stock check 2026-11-30 23:48 Kyiv
 
 Codes: 245 · read: 245 · CSV: «!» 141, «+» 50, «-» 29 · buy prices known: 243
 
 ## Stock changes since last run
-2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 21, 13950] → ['+', 19]
-2000000123189 Зимова тактична куртка Tennier ECWCS Gen III …, S/L: ['+', 5, 13950] → ['+', 4]
-2000000144894 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 19, 13950] → ['+', 17]
-2000000144917 Зимова тактична куртка Tennier ECWCS Gen III …, XL/L: ['+', 3, 13950] → ['+', 2]
-2000000184715 Зимові тактичні штани Tennier ECWCS Gen III L…, S/S: ['+', 4, 10699] → ['+', 3]
-2000000172156 Зимовий комплект Tennier ECWCS Gen III Level …, S/L: ['+', 25, 23220] → ['+', 23]
-2000000182322 Зимовий комплект Tennier ECWCS Gen III Level …, L/R: ['+', 18, 23220] → ['+', 16]
-2000000246239 Зимовий комплект Tennier ECWCS Gen III Level …, XL/L: ['+', 5, 23220] → ['+', 4]
-2000000066561 Зимова тактична куртка Tennier ECWCS Gen III …, S/S: ['+', 6, 13999] → ['+', 5]
-2000000066035 Зимова тактична куртка Tennier ECWCS Gen III …, M/R: ['+', 40, 13999] → ['+', 37]
-2000000066059 Зимова тактична куртка Tennier ECWCS Gen III …, M/L: ['+', 16, 13999] → ['+', 14]
-2000000069647 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 5, 13999] → ['+', 4]
-2000000065496 Зимова тактична куртка Tennier ECWCS Gen III …, XL/R: ['+', 7, 13999] → ['+', 6]
-2000000150420 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 58, 1099] → ['+', 57]
-2000000074603 ESS 5B…, Terrain Tan: ['+', 4, 5175] → ['+', 3]
-2000000181615 Зимовий військовий спальний мішок Carinthia D…, L: ['+', 14, 11199] → ['+', 12]
+2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 19, 13950] → ['+', 18]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -75,5 +60,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 43
 
-## Prom cabinet result (2026-11-30 21:39 Kyiv)
+## Prom cabinet result (2026-11-30 23:49 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
