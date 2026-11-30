@@ -24,6 +24,21 @@ Carinthia auto rule: max(РРЦ, market target) — they are in ballistic/market
 29 Nov 2026): in rozetka/ scope as a DRAFT (config hold_offers, category 82531) — stock from state.json like every Ballistic offer;
 not in the published rozetka.xml until SEO's names + check (see rozetka/RUNBOOK.md).
 
+MSS variants (owner, 30 Nov 2026 — SEO's request in vault inbox/to_import): three Ballistic articles are sold as VARIANTS of
+the shop's own MSS listings (owner: Ballistic items fill our empty grades). Catalog keys mss-acu-full (2000000001302 →
+variant v3295882177 «Новий» of the full set p2371063936), mss-acu-no-sack (2000000199993 → v3295882178 «Новий, без мішків»
+of p2371063936) and bivy-acu (2000000008073 → v3293316044 «Новий» of the bivy p2378696476). **They are NOT in
+prom/ballistic_stock.csv (product «in_csv»: false) and must never go there:** a link-CSV row for a variant without its
+group's base row pulls the variant out into its own listing (Prom did it to 6 GPN groups on 27 Nov 2026), and the two bases
+(and the bivy's «2 сорт» variant) are the shop's own stock, synced by HugeProfit. Their stock goes straight into the Prom
+cabinet in step 5b (size field «cabinet» = base + variant id). Stock only: presence, «Готово до відправки» (more than 2,
+the owner's 30 Nov answer: shop rule) and quantity; sold out → «Немає в наявності», never hidden. **Never their price**: the
+owner set 18,990 / 14,490 / 3,590, above РРЦ 18,000 / 13,500 / 2,250 (catalog «price_fixed»; ballistic.xml carries it); no
+Prom discount on them; not in market.py, not in Rozetka. They are in ballistic.xml (own offers, «Prom ID» = the variant id);
+SEO: HugeProfit's TI BIVY NEW 6687336 must never be linked to v3293316044. The bivy page also offers Woodland
+7700000027139 — not on Prom, so it shows under «not on Prom» (expected). Skipped by the owner: Ballistic grade 2 set
+7700000019592.
+
 ESS glasses (owner, 10–11 Nov 2026): 16 Ballistic pages (catalog keys ess-*), 17 articles, 17 Prom listings — since the ESS
 split of 15 Nov 2026 every article has its OWN listing (Код_товару = the Ballistic article, Ідентифікатор_товару BAL-<article>;
 new listings p3277386160–169). The 13 older listings that carried our own articles (incl. the three «twin» pairs) left the
@@ -94,14 +109,24 @@ Outputs (same data):
 4. **Dump.** javascript_tool: `document.body.innerHTML='<main><pre>BALSTART\n'+window.__BAL.lines.join('\n')+'\nERRORS\n'+window.__BAL.errors.join('\n')+'\nBALEND</pre></main>'; window.__BAL.lines.length`
    then `get_page_text` on that tab. Save the text exactly (from `BALSTART` to `BALEND`) to `ballistic/raw.txt` with the Write tool.
 5. **Build.** `python3 ballistic/build_ballistic.py build ballistic/raw.txt`. If it prints `ABORT` (e.g. signed out:
-   fewer than 80% of codes read), commit nothing and report it.
+   fewer than 80% of codes read, or — since 30 Nov 2026 — most in-stock codes show «В наявності» without a count, which is
+   what a signed-out Ballistic page shows), commit nothing, skip step 5b and report it.
+5b. **Prom cabinet: MSS variants (owner, 30 Nov 2026; only after a build without ABORT).** Open one more NEW tab on
+   `https://my.prom.ua/cms/product` (owner's Chrome; if it lands on a sign-in page, close the tab, skip this step and say
+   «Prom cabinet signed out — MSS variants not updated» in the report). `python3 ballistic/build_ballistic.py cabjs`
+   prints a script (the targets come from this run's state.json); run it with javascript_tool on that tab (it returns
+   «started»), then poll `await new Promise(r=>setTimeout(r,15000)); window.__CAB.done+' '+window.__CAB.msg` (one wait per
+   call, never over 40 s) until `true`. The script posts only where the cabinet differs from Ballistic and reads each
+   change back. `python3 ballistic/build_ballistic.py cablog "<the CABINET … line>"` adds it to report.md. Close the tab.
+   A line with «FAILED», «skipped» or «CABINET error» goes into the report as it is — never retry it by hand, never edit
+   these variants in the cabinet yourself.
 6. **Publish.** Delete `ballistic/raw.txt`. `git pull --rebase` first; if `stock.xml` conflicts (a Kiborg run pushed
    meanwhile), take theirs (`git checkout --theirs stock.xml`), re-run `python3 ballistic/build_ballistic.py csv` and
    `python3 -c "import sys;sys.path.insert(0,'ballistic');import build_ballistic as b;b.rebuild_stock_xml()"` (rewrites ballistic.xml and stock.xml).
    `git add stock.xml ballistic.xml prom/prom_live.json prom/ballistic_stock.csv prom/prom_stock.csv ballistic/state.json ballistic/catalog.json ballistic/cost.json refresh/cost.json ballistic/report.md` and `git add -A rozetka/`,
    commit «Ballistic stock <date time Kyiv>», push to `main`.
 7. **Close** every tab you opened (also after an early stop — see Rules). **Report** in 2–4 lines: codes read, stock and price changes, sizes on Ballistic that
-   are not on Prom, anything aborted.
+   are not on Prom, the Prom cabinet line of step 5b, anything aborted.
 
 ## Rules
 
@@ -113,5 +138,7 @@ Outputs (same data):
 - «В наявності: N» → in stock N; more than 2 → «!» («Готово до відправки»), 1–2 or no count → «+»; «Розпродано» or
   anything else → «-» (unusual statuses are listed in report.md).
 - A size that appears on Ballistic but is not in `ballistic/catalog.json` is only reported — new rows need a Prom import first.
+- A Ballistic article sold as a variant of one of the shop's OWN listings (the MSS variants) never goes into the link CSV —
+  its stock goes through step 5b. Never add a «prom» listing with in_csv true for such a variant.
 - `ballistic/uid_map.json` = article → Prom Унікальний_ідентифікатор; filled from the owner's export after the first import.
 - **Buy prices (owner, 14 Nov 2026 — replaces «no partner prices in this repo»):** the owner wants his buy price (собівартість) in the HugeProfit XMLs and chose to publish it in this public repo. The collector reads the price shown before «РРЦ» (or the single price on pages without РРЦ) as the 6th field of each line; `build` keeps it in `ballistic/cost.json` (an article not read keeps its last value) and `ballistic.xml` carries it as `<netprice>` when it is below the selling price. Still nothing else private: no account data, no order data.

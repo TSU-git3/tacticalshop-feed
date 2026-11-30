@@ -23,6 +23,15 @@ listings of that article (one article can be two reopened twin listings), matche
 HugeProfit link, as its own offer (SKU = Ballistic article) — stock.xml holds Kiborg / Militex only.
 
   python3 ballistic/build_ballistic.py prices        -> re-applies РРЦ + market targets to state, CSV and stock.xml (no Ballistic read)
+  python3 ballistic/build_ballistic.py cabjs         -> prints ballistic/cabinet.js with the MSS variant targets (RUNBOOK step 5b)
+  python3 ballistic/build_ballistic.py cablog "<msg>" -> appends the cabinet step's result line to ballistic/report.md
+
+MSS variants (owner, 30 Nov 2026; catalog «line»: «mss», keys mss-acu-full / mss-acu-no-sack / bivy-acu): three Ballistic
+articles sold as VARIANTS of the shop's own MSS listings (full set p2371063936, bivy p2378696476). They stay out of the link
+CSV (product «in_csv»: false): a CSV row for a variant without its group's base row splits the variant off into its own
+listing (GPN, 27 Nov 2026), and the bases are the shop's own stock synced by HugeProfit. Their stock goes straight into
+the Prom cabinet instead (size field «cabinet»: base + variant id; ballistic/cabinet.js, stock only, never price).
+Selling price = the owner's price in «price_fixed» (above РРЦ); it is never written to Prom by this sync.
 """
 import json, os, sys, csv, datetime, re
 
@@ -142,6 +151,12 @@ def build(raw):
     found = [a for a in codes if a in got]
     if len(found) < 0.8 * len(codes):
         sys.exit(f'ABORT: only {len(found)} of {len(codes)} Ballistic codes read (signed out? site changed?) — nothing changed. Errors: {errors[:10]}')
+    # 30 Nov 2026: signed out of ballistic.com.ua the pages still show «Артикул», but «В наявності» comes without a count
+    # and no РРЦ (seen in the owner's Chrome) — a run would then drop every «!» to «+» and store retail prices as buy prices.
+    plus = [a for a in found if to_state(got[a][2])[0] == '+']
+    nocount = [a for a in plus if to_state(got[a][2])[1] is None]
+    if len(plus) >= 10 and len(nocount) > len(plus) / 2:
+        sys.exit(f'ABORT: {len(nocount)} of {len(plus)} in-stock codes show no stock count — signed out of Ballistic? Nothing changed.')
     state, changes, prices, missing, odd = {}, [], [], [], []
     costs = load_costs()
     targets = market_targets()
@@ -184,10 +199,47 @@ def build(raw):
            '## Price changes (Ballistic РРЦ / market target)', *(prices or ['none']), '',
            '## Not read this run', *(missing or ['none']), '',
            '## Sizes on Ballistic that are not on Prom (need an import)', *(new_sizes or ['none']), '',
-           '## Unusual statuses', *(odd or ['none']), '', '## Collector errors', *(errors or ['none'])]
+           '## Unusual statuses', *(odd or ['none']), '', '## Collector errors', *(errors or ['none']), '',
+           '## Prom cabinet targets (MSS variants, stock only — RUNBOOK step 5b)', *(cabinet_lines(cat, state) or ['none'])]
     open(os.path.join(HERE, 'report.md'), 'w', encoding='utf-8').write('\n'.join(rep) + '\n')
     print('\n'.join(rep[:4]))
     print(f'{len(changes)} stock changes, {len(prices)} price changes, {len(missing)} not read, {len(new_sizes)} new sizes on Ballistic')
+
+
+def cabinet_targets(cat, state):
+    """Sizes with a «cabinet» field (MSS variants, 30 Nov 2026) -> [{art, base, vid, a, q}] from state."""
+    out = []
+    for p in cat.values():
+        for art, sz in p['sizes'].items():
+            c = sz.get('cabinet')
+            if c and art in state:
+                a, q, _ = state[art]
+                out.append({'art': art, 'base': str(c['base']), 'vid': str(c['vid']), 'a': a, 'q': q})
+    return out
+
+
+def cabinet_lines(cat, state):
+    lines = []
+    for t in cabinet_targets(cat, state):
+        if t['a'] == '+':
+            want = ('«Готово до відправки» ' if (t['q'] is not None and t['q'] > READY_MIN) else '«В наявності» ') + ('no count — skipped' if t['q'] is None else str(t['q']))
+        else:
+            want = '«Немає в наявності»'
+        lines.append(f"{t['art']} → variant {t['vid']} of p{t['base']}: {want}")
+    return lines
+
+
+def cabjs():
+    cat = load(CATP)['products']
+    tg = cabinet_targets(cat, load(STATEP)['state'])
+    print(open(os.path.join(HERE, 'cabinet.js'), encoding='utf-8').read().replace('__TARGETS__', json.dumps(tg, ensure_ascii=False)))
+
+
+def cablog(msg):
+    p = os.path.join(HERE, 'report.md')
+    t = open(p, encoding='utf-8').read().rstrip('\n')
+    open(p, 'w', encoding='utf-8').write(t + '\n\n## Prom cabinet result (' + now_kyiv() + ' Kyiv)\n' + msg.strip() + '\n')
+    print('report.md: cabinet result added')
 
 
 def reprice():
@@ -224,5 +276,9 @@ if __name__ == '__main__':
         reprice()
     elif cmd == 'csv':
         csv_only()
+    elif cmd == 'cabjs':
+        cabjs()
+    elif cmd == 'cablog' and len(sys.argv) > 2:
+        cablog(' '.join(sys.argv[2:]))
     else:
         print(__doc__)
