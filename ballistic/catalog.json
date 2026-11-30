@@ -1,5 +1,5 @@
 {
- "note": "Ballistic (ballistic.com.ua) Level 7 products on Prom. Prices = Ballistic RRP (owner, 24 Oct 2026). Codes = Ballistic article (Код_товару); Prom Ідентифікатор_товару = BAL-<code>. | sizes[*].name_ru/name_uk = names as imported to Prom (Prom refuses link rows without Назва_позиції, 25 Oct 2026); in_csv=false keeps a listing out of prom/ballistic_stock.csv until its Excel import is confirmed (FR 27502/29895). | price_fixed = owner's fixed selling price (braces 1099, 30 Oct 2026); selling price = max(РРЦ, market target, price_fixed). Braces stay in_csv=false until their Excel import is confirmed. | ESS glasses (owner, 10–11 Nov 2026): keys ess-*, one product per Ballistic page, sizes = articles (frame colour); size price_fixed = selling price from the Prom-median rule; size «prom» = Prom listings of that article (twins), matched by Унікальний_ідентифікатор, listing in_csv=false until the one-row link test passes; in_xml=false (not in stock.xml); vg null (standalone listings). | Batch 3 (owner, 11 Nov 2026): Revision / Wiley X glasses, Viking Tactics / Blue Force Gear slings, ECWCS Level 5/6, Snugpak — keys b3-*, one product per Ballistic page; glasses sizes Small/Large of Sawfly clear and Large of StingerHawk clear+amber are separate Ballistic pages (b3-1s, b3-1l, b3-5l); UDC colours on one page (b3-24). Snugpak shows no РРЦ: size «price» = Ballistic price, «price_fixed» = Prom-median price. in_xml false, not in Rozetka. | Thermal sets (owner, 23 Nov 2026): Rothco ECWCS Gen III Level II Mid-Weight (key thermo-rothco-l2, vg 612033, price_fixed 5439 = owner's price) and XGO Heavyweight Phase 4 FR (thermo-xgo-ph4-fr, vg 612034, РРЦ) — group «Термобілизна»; not in market.py; not in Rozetka. | Sleeping bags (owner, 27 Nov 2026): Carinthia Defence 6 (key 23877, article 2000000181615) and Defence 4 (23878, 2000000181608) — standalone listings (vg null) in the Prom group «Спальні мішки та спальні системи армії США MSS» 137122692; price = Carinthia auto rule (market.py, cheapest rival −1 %, never under РРЦ) — owner 27 Nov 2026 18:54 London: raise to 11,199 (Defence 6) / 10,499 (Defence 4) = size price_fixed (the market check can raise above it, never lower it); both in_csv from the start (owner: «add to prom and csv»); not in Rozetka. | MSS variants (owner, 30 Nov 2026): keys mss-acu-full (2000000001302 → variant v3295882177 of the full set p2371063936), mss-acu-no-sack (2000000199993 → v3295882178 of p2371063936), bivy-acu (2000000008073 → v3293316044 of the bivy p2378696476) — Ballistic stock sold as variants of the shop's own MSS listings; product in_csv=false (a link-CSV row for a variant without its base row splits it off, GPN 27 Nov 2026); stock goes to the Prom cabinet (size «cabinet», ballistic/cabinet.js, RUNBOOK step 5b), never the price; price_fixed = the owner's prices 18,990 / 14,490 / 3,590 (above РРЦ 18,000 / 13,500 / 2,250); not in market.py, not in Rozetka. The bivy page also lists Woodland 7700000027139 (not on Prom — expected under «not on Prom»).",
+ "note": "Ballistic (ballistic.com.ua) Level 7 products on Prom. Prices = Ballistic RRP (owner, 24 Oct 2026). Codes = Ballistic article (Код_товару); Prom Ідентифікатор_товару = BAL-<code>. | sizes[*].name_ru/name_uk = names as imported to Prom (Prom refuses link rows without Назва_позиції, 25 Oct 2026); in_csv=false keeps a listing out of prom/ballistic_stock.csv until its Excel import is confirmed (FR 27502/29895). | price_fixed = owner's fixed selling price (braces 1099, 30 Oct 2026); selling price = max(РРЦ, market target, price_fixed). Braces stay in_csv=false until their Excel import is confirmed. | ESS glasses (owner, 10–11 Nov 2026): keys ess-*, one product per Ballistic page, sizes = articles (frame colour); size price_fixed = selling price from the Prom-median rule; size «prom» = Prom listings of that article (twins), matched by Унікальний_ідентифікатор, listing in_csv=false until the one-row link test passes; in_xml=false (not in stock.xml); vg null (standalone listings). | Batch 3 (owner, 11 Nov 2026): Revision / Wiley X glasses, Viking Tactics / Blue Force Gear slings, ECWCS Level 5/6, Snugpak — keys b3-*, one product per Ballistic page; glasses sizes Small/Large of Sawfly clear and Large of StingerHawk clear+amber are separate Ballistic pages (b3-1s, b3-1l, b3-5l); UDC colours on one page (b3-24). Snugpak shows no РРЦ: size «price» = Ballistic price, «price_fixed» = Prom-median price. in_xml false, not in Rozetka. | Thermal sets (owner, 23 Nov 2026): Rothco ECWCS Gen III Level II Mid-Weight (key thermo-rothco-l2, vg 612033, price_fixed 5439 = owner's price) and XGO Heavyweight Phase 4 FR (thermo-xgo-ph4-fr, vg 612034, РРЦ) — group «Термобілизна»; not in market.py; not in Rozetka. | Sleeping bags (owner, 27 Nov 2026): Carinthia Defence 6 (key 23877, article 2000000181615) and Defence 4 (23878, 2000000181608) — standalone listings (vg null) in the Prom group «Спальні мішки та спальні системи армії США MSS» 137122692; price = Carinthia auto rule (market.py, cheapest rival −1 %, never under РРЦ) — owner 27 Nov 2026 18:54 London: raise to 11,199 (Defence 6) / 10,499 (Defence 4) = size price_fixed (the market check can raise above it, never lower it); both in_csv from the start (owner: «add to prom and csv»); not in Rozetka. | MSS variants (owner, 30 Nov 2026): keys mss-acu-full (2000000001302 → variant v3295882177 of the full set p2371063936), mss-acu-no-sack (2000000199993 → v3295882178 of p2371063936), bivy-acu (2000000008073 → v3293316044 of the bivy p2378696476) — Ballistic stock sold as variants of the shop's own MSS listings; product in_csv=false (a link-CSV row for a variant without its base row splits it off, GPN 27 Nov 2026); stock goes to the Prom cabinet (size «cabinet», ballistic/cabinet.js, RUNBOOK step 5b), never the price; price_fixed = the owner's prices 18,990 / 14,490 / 3,590 (above РРЦ 18,000 / 13,500 / 2,250); not in market.py, not in Rozetka. The bivy page also lists Woodland 7700000027139 (not on Prom — expected under «not on Prom»). | 23191 grey set (owner, 30 Nov 2026): the main switch by import failed (Prom ignores row order), so the owner had L/R v3247928813 deleted and the base p3247928809 turned into L/R (code 2000000182322; its hidden Ідентифікатор_товару stays BAL-2000000182292, the cabinet can't change it) plus a new S/R variant v3296490969 (no Ідентифікатор_товару). Both sizes are matched by Prom ID in «prom» so the link CSV can't put S/R's stock on the L/R base.",
  "products": {
   "14261": {
    "url": "/ecwcs-gen-iii-level-7-parka-oryhinal-ssha-zymova-taktychna-kurtka-small-regular/",
@@ -328,7 +328,16 @@
      "label": "Small Regular",
      "price": 23220,
      "name_ru": "Зимний комплект Tennier ECWCS Gen III Level 7 армии США (куртка + штаны), серый, S/R, оригинал",
-     "name_uk": "Зимовий комплект Tennier ECWCS Gen III Level 7 армії США (куртка + штани), сірий, S/R, оригінал"
+     "name_uk": "Зимовий комплект Tennier ECWCS Gen III Level 7 армії США (куртка + штани), сірий, S/R, оригінал",
+     "prom": [
+      {
+       "uid": "3296490969",
+       "ident": "",
+       "code": "2000000182292",
+       "name_ru": "Зимний комплект Tennier ECWCS Gen III Level 7 армии США (куртка + штаны), серый, S/R, оригинал",
+       "name_uk": "Зимовий комплект Tennier ECWCS Gen III Level 7 армії США (куртка + штани), сірий, S/R, оригінал"
+      }
+     ]
     },
     "2000000172156": {
      "size": "S/L",
@@ -356,7 +365,16 @@
      "label": "Large Regular",
      "price": 23220,
      "name_ru": "Зимний комплект Tennier ECWCS Gen III Level 7 армии США (куртка + штаны), серый, L/R, оригинал",
-     "name_uk": "Зимовий комплект Tennier ECWCS Gen III Level 7 армії США (куртка + штани), сірий, L/R, оригінал"
+     "name_uk": "Зимовий комплект Tennier ECWCS Gen III Level 7 армії США (куртка + штани), сірий, L/R, оригінал",
+     "prom": [
+      {
+       "uid": "3247928809",
+       "ident": "BAL-2000000182292",
+       "code": "2000000182322",
+       "name_ru": "Зимний комплект Tennier ECWCS Gen III Level 7 армии США (куртка + штаны), серый, оригинал",
+       "name_uk": "Зимовий комплект Tennier ECWCS Gen III Level 7 армії США (куртка + штани), сірий, оригінал"
+      }
+     ]
     },
     "2000000182445": {
      "size": "L/L",
