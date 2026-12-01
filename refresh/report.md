@@ -1,55 +1,16 @@
-# Stock refresh 2026-12-01 19:29 (Kyiv) — SMALL check (in-stock items only)
+# Stock refresh 2026-12-01 23:29 (Kyiv) — BIG check
 
-- Offers: 1021; status counts: {'5': 322, '+': 398, '3': 298, '-': 3}
-- get_product lookups: 206; skipped as out of stock by sweep: 68
-- Changed since last run: 39
-- On MyDrop but out of stock (no size with stock): 102
-- Codes not found on MyDrop (written as out of stock «-»): 0
+- Offers: 1021; status counts: {'5': 322, '+': 405, '3': 291, '-': 3}
+- get_product lookups: 332; skipped as out of stock by sweep: 207
+- Changed since last run: 0
+- On MyDrop but out of stock (no size with stock): 287
+- Codes not found on MyDrop (written as out of stock «-»): 3
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
 - Sets with hidden parts (112): browser data 0.2 h old — used
 
 ## Changes
 
-- 2202-6331-00: + 428 → + 427
-- 0807-0121-S: + 1 → + 2
-- 0807-0121-L: + 3 → + 2
-- 5703-0612-S: + 11 → + 12
-- 5703-0613-M: + 2 → + 1
-- 2401-0121-M: + 22 → + 21
-- 2401-0122-M: + 4 → + 16
-- 2401-0122-XL: + 16 → + 27
-- 112516-2-К: + 4 → + 3
-- 111220-2-К: + 22 → + 20
-- 112016-2-К: + 4 → + 3
-- 5702-0603-M: + 4 → + 5
-- 0804-0121-00: + 19 → + 18
-- 2611-0121-00: + 11 → + 10
-- 2812-0124-00: + 18 → + 19
-- 2305-0121-00: + 33 → + 31
-- 2306-0121-00: + 32 → + 31
-- 0308-0122-00: + 13 → + 12
-- 0305-0122-00: + 6 → + 5
-- 2601-0212-00: + 5 → + 4
-- 2801-0211-00: + 29 → + 31
-- 2801-0212-00: + 34 → + 39
-- 1025: + 6 → + 5
-- 3008-S: + 19 → + 18
-- 4088-М: + 4 → + 3
-- 4088-П: + 4 → + 3
-- 4088-К: + 4 → + 3
-- 4088-Ч: + 4 → + 3
-- 82004-2-К: + 4 → + 3
-- 82002-2-К: + 4 → + 3
-- 82003-2-К: + 4 → + 3
-- 17034-2-К: + 4 → + 3
-- 17035-2-К: + 4 → + 3
-- 17004: + 1 → 3 None
-- 17005-2-К: + 1 → 3 None
-- 17023-2-К: + 1 → 3 None
-- 17022-2-К: + 1 → 3 None
-- 17004-2-К: + 1 → 3 None
-- 17021-2-К: + 1 → 3 None
 
 ## Kits in stock from their parts (kits.json)
 
@@ -89,10 +50,14 @@
 - 86000-2-К: + 3
 - 86001-2-К: + 3
 - 89000-2-К: + 3
+- 90000-2-К: + 1
 - 92000: + 1
 - 92001: + 1
 - 92002: + 1
 - 92003: + 1
+- 90001-2-К: + 1
+- 90002-2-К: + 1
+- 90003-2-К: + 1
 - 4105: + 9
 - 4104: + 10
 - 17031-2-К: + 2
@@ -154,4 +119,4 @@
 
 ## Not found on MyDrop
 
-
+2808-0116-00 1028 0305-0201-00
