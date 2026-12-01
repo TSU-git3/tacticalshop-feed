@@ -1,9 +1,15 @@
-# Ballistic stock check 2026-12-01 07:49 Kyiv
+# Ballistic stock check 2026-12-01 11:49 Kyiv
 
-Codes: 245 · read: 245 · CSV: «!» 141, «+» 50, «-» 29 · buy prices known: 243
+Codes: 245 · read: 245 · CSV: «!» 140, «+» 51, «-» 29 · buy prices known: 243
 
 ## Stock changes since last run
-2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 18, 13950] → ['+', 19]
+2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 19, 13950] → ['+', 17]
+2000000144894 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 17, 13950] → ['+', 18]
+7700000027771 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 65, 1099] → ['+', 267]
+2000000238562 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Short: ['+', 13, 1099] → ['+', 25]
+2000000203362 Балістичні окуляри Wiley X Saber Advanced, чо…, -: ['+', 7, 3780] → ['+', 6]
+7700000028273 Балістичні тактичні окуляри Wiley X Valor, чо…, -: ['+', 10, 6435] → ['+', 9]
+2000000109879 Утеплена тактична куртка Snugpak Arrowhead WG…, M: ['+', 3, 8978] → ['+', 2]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -60,5 +66,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 43
 
-## Prom cabinet result (2026-12-01 07:50 Kyiv)
+## Prom cabinet result (2026-12-01 11:50 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
