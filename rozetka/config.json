@@ -595,7 +595,8 @@
   ],
   "_why": {
    "KIB2611012100": "owner 9 Nov 2026: remove the cross-sell sentence (armour pack sold separately / with the seat) — packs are not on Rozetka; pack size kept",
-   "BAL2000000181615 BAL2000000181608": "Import 29 Nov 2026: last paragraph links to our own Prom pages (sister bag, MSS group); on Rozetka the links are stripped and «Інші моделі: спальні мішки та спальні системи» leads nowhere. SEO may restore the sister-bag sentence. SEO 29 Nov 2026: sister-bag sentence restored as plain text (links and «Інші моделі» out); «військовий / для військових» out of both texts, UA + RU (owner 19 Nov: no «військов-» in Rozetka names and texts)."
+   "BAL2000000181615 BAL2000000181608": "Import 29 Nov 2026: last paragraph links to our own Prom pages (sister bag, MSS group); on Rozetka the links are stripped and «Інші моделі: спальні мішки та спальні системи» leads nowhere. SEO may restore the sister-bag sentence. SEO 29 Nov 2026: sister-bag sentence restored as plain text (links and «Інші моделі» out); «військовий / для військових» out of both texts, UA + RU (owner 19 Nov: no «військов-» in Rozetka names and texts).",
+   "BAL Level 7 + Carinthia MIG 4.0 (69 offers, 1 Dec 2026)": "Rozetka manager 1 Dec 2026 on the category move: remove every tactical / army / military mention from names, descriptions and photos, then they rebind to «Одяг для мисливців і рибалок». Owner 1 Dec: ECWCS stays (model name), «тактичн-» just dropped from names (names.json), the 3 military-looking people photos out (photo_exclude.json). Also «Extreme» → «Extended» Cold Weather Clothing System (verified wrong expansion)."
   },
   "BAL2000000181615": [
    [
@@ -647,6 +648,1420 @@
    [
     "Для военных, охотников, рыбаков и походов",
     "Для охотников, рыбаков и походов"
+   ]
+  ],
+  "BAL2000000144887": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000211244": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000211251": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000157702": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000123172": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000123189": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000123196": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000144870": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000144894": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000144900": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000144917": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000219271": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000219288": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7 Parka</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7 Parka</strong>"
+   ],
+   [
+    "(Extreme Cold Weather Clothing System)",
+    "(Extended Cold Weather Clothing System)"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки для погонів та іменних патчів.",
+    "панелі-липучки для нашивок."
+   ],
+   [
+    "панели-липучки для погон и именных патчей.",
+    "панели-липучки для нашивок."
+   ]
+  ],
+  "BAL2000000070919": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000212319": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000212326": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000069036": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000068992": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000070858": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000070780": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000069005": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000070773": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000069012": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000070889": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ]
+  ],
+  "BAL2000000148540": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000176819": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000184708": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000184715": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000148526": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000148533": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000148557": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000157719": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000148564": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000148571": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000148588": [
+   [
+    "<strong>Зимові тактичні штани Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимові штани Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимние тактические штаны Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимние штаны Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ]
+  ],
+  "BAL2000000182292": [
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки на куртці для погонів та іменних патчів;",
+    "панелі-липучки на куртці для нашивок;"
+   ],
+   [
+    "панели-липучки на куртке для погон и именных патчей;",
+    "панели-липучки на куртке для нашивок;"
+   ]
+  ],
+  "BAL2000000172156": [
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки на куртці для погонів та іменних патчів;",
+    "панелі-липучки на куртці для нашивок;"
+   ],
+   [
+    "панели-липучки на куртке для погон и именных патчей;",
+    "панели-липучки на куртке для нашивок;"
+   ]
+  ],
+  "BAL2000000182308": [
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки на куртці для погонів та іменних патчів;",
+    "панелі-липучки на куртці для нашивок;"
+   ],
+   [
+    "панели-липучки на куртке для погон и именных патчей;",
+    "панели-липучки на куртке для нашивок;"
+   ]
+  ],
+  "BAL2000000182384": [
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки на куртці для погонів та іменних патчів;",
+    "панелі-липучки на куртці для нашивок;"
+   ],
+   [
+    "панели-липучки на куртке для погон и именных патчей;",
+    "панели-липучки на куртке для нашивок;"
+   ]
+  ],
+  "BAL2000000182322": [
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки на куртці для погонів та іменних патчів;",
+    "панелі-липучки на куртці для нашивок;"
+   ],
+   [
+    "панели-липучки на куртке для погон и именных патчей;",
+    "панели-липучки на куртке для нашивок;"
+   ]
+  ],
+  "BAL2000000182445": [
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки на куртці для погонів та іменних патчів;",
+    "панелі-липучки на куртці для нашивок;"
+   ],
+   [
+    "панели-липучки на куртке для погон и именных патчей;",
+    "панели-липучки на куртке для нашивок;"
+   ]
+  ],
+  "BAL2000000246222": [
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки на куртці для погонів та іменних патчів;",
+    "панелі-липучки на куртці для нашивок;"
+   ],
+   [
+    "панели-липучки на куртке для погон и именных патчей;",
+    "панели-липучки на куртке для нашивок;"
+   ]
+  ],
+  "BAL2000000246239": [
+   [
+    "Підходить військовим, а також полярникам",
+    "Підходить полярникам"
+   ],
+   [
+    "Подходит военным, а также полярникам",
+    "Подходит полярникам"
+   ],
+   [
+    "панелі-липучки на куртці для погонів та іменних патчів;",
+    "панелі-липучки на куртці для нашивок;"
+   ],
+   [
+    "панели-липучки на куртке для погон и именных патчей;",
+    "панели-липучки на куртке для нашивок;"
+   ]
+  ],
+  "BAL2000000065489": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000212340": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000184722": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000066561": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000065885": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000065908": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000066035": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000066059": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000069647": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000065496": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000069494": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі велкро на грудях для ID-патчів і нашивок;",
+    "панелі велкро на грудях для нашивок;"
+   ],
+   [
+    "панели велкро на груди для ID-патчей и нашивок;",
+    "панели велкро на груди для нашивок;"
+   ]
+  ],
+  "BAL2000000252650": [
+   [
+    "<strong>Зимовий тактичний комплект Carinthia MIG 4.0</strong>",
+    "<strong>Зимовий комплект Carinthia MIG 4.0</strong>"
+   ],
+   [
+    "<strong>Зимний тактический комплект Carinthia MIG 4.0</strong>",
+    "<strong>Зимний комплект Carinthia MIG 4.0</strong>"
+   ],
+   [
+    "Розроблений під вимоги військових і спеціальних підрозділів, де головне",
+    "Розроблений для умов, де головне"
+   ],
+   [
+    "Разработан под требования военных и специальных подразделений, где главное",
+    "Разработан для условий, где главное"
+   ],
+   [
+    "Тактичні завдання, зимові навчання, пошуково-рятувальні роботи",
+    "Зимове полювання і риболовля, пошуково-рятувальні роботи"
+   ],
+   [
+    "Тактические задачи, зимние учения, поисково-спасательные работы",
+    "Зимняя охота и рыбалка, поисково-спасательные работы"
+   ]
+  ],
+  "BAL2000000214993": [
+   [
+    "<strong>Зимовий тактичний комплект Carinthia MIG 4.0</strong>",
+    "<strong>Зимовий комплект Carinthia MIG 4.0</strong>"
+   ],
+   [
+    "<strong>Зимний тактический комплект Carinthia MIG 4.0</strong>",
+    "<strong>Зимний комплект Carinthia MIG 4.0</strong>"
+   ],
+   [
+    "Розроблений під вимоги військових і спеціальних підрозділів, де головне",
+    "Розроблений для умов, де головне"
+   ],
+   [
+    "Разработан под требования военных и специальных подразделений, где главное",
+    "Разработан для условий, где главное"
+   ],
+   [
+    "Тактичні завдання, зимові навчання, пошуково-рятувальні роботи",
+    "Зимове полювання і риболовля, пошуково-рятувальні роботи"
+   ],
+   [
+    "Тактические задачи, зимние учения, поисково-спасательные работы",
+    "Зимняя охота и рыбалка, поисково-спасательные работы"
+   ]
+  ],
+  "BAL2000000215006": [
+   [
+    "<strong>Зимовий тактичний комплект Carinthia MIG 4.0</strong>",
+    "<strong>Зимовий комплект Carinthia MIG 4.0</strong>"
+   ],
+   [
+    "<strong>Зимний тактический комплект Carinthia MIG 4.0</strong>",
+    "<strong>Зимний комплект Carinthia MIG 4.0</strong>"
+   ],
+   [
+    "Розроблений під вимоги військових і спеціальних підрозділів, де головне",
+    "Розроблений для умов, де головне"
+   ],
+   [
+    "Разработан под требования военных и специальных подразделений, где главное",
+    "Разработан для условий, где главное"
+   ],
+   [
+    "Тактичні завдання, зимові навчання, пошуково-рятувальні роботи",
+    "Зимове полювання і риболовля, пошуково-рятувальні роботи"
+   ],
+   [
+    "Тактические задачи, зимние учения, поисково-спасательные работы",
+    "Зимняя охота и рыбалка, поисково-спасательные работы"
+   ]
+  ],
+  "BAL2000000252643": [
+   [
+    "<strong>Зимовий тактичний комплект Carinthia MIG 4.0</strong>",
+    "<strong>Зимовий комплект Carinthia MIG 4.0</strong>"
+   ],
+   [
+    "<strong>Зимний тактический комплект Carinthia MIG 4.0</strong>",
+    "<strong>Зимний комплект Carinthia MIG 4.0</strong>"
+   ],
+   [
+    "Розроблений під вимоги військових і спеціальних підрозділів, де головне",
+    "Розроблений для умов, де головне"
+   ],
+   [
+    "Разработан под требования военных и специальных подразделений, где главное",
+    "Разработан для условий, где главное"
+   ],
+   [
+    "Тактичні завдання, зимові навчання, пошуково-рятувальні роботи",
+    "Зимове полювання і риболовля, пошуково-рятувальні роботи"
+   ],
+   [
+    "Тактические задачи, зимние учения, поисково-спасательные работы",
+    "Зимняя охота и рыбалка, поисково-спасательные работы"
+   ]
+  ],
+  "BAL2000000252667": [
+   [
+    "<strong>Зимовий тактичний комплект Carinthia MIG 4.0</strong>",
+    "<strong>Зимовий комплект Carinthia MIG 4.0</strong>"
+   ],
+   [
+    "<strong>Зимний тактический комплект Carinthia MIG 4.0</strong>",
+    "<strong>Зимний комплект Carinthia MIG 4.0</strong>"
+   ],
+   [
+    "Розроблений під вимоги військових і спеціальних підрозділів, де головне",
+    "Розроблений для умов, де головне"
+   ],
+   [
+    "Разработан под требования военных и специальных подразделений, где главное",
+    "Разработан для условий, где главное"
+   ],
+   [
+    "Тактичні завдання, зимові навчання, пошуково-рятувальні роботи",
+    "Зимове полювання і риболовля, пошуково-рятувальні роботи"
+   ],
+   [
+    "Тактические задачи, зимние учения, поисково-спасательные работы",
+    "Зимняя охота и рыбалка, поисково-спасательные работы"
+   ]
+  ],
+  "BAL2000000224800": [
+   [
+    "— і на службі, і для цивільних завдань у холодному кліматі.",
+    "— і для роботи, і для відпочинку в холодному кліматі."
+   ],
+   [
+    "— и на службе, и для гражданских задач в холодном климате.",
+    "— и для работы, и для отдыха в холодном климате."
+   ]
+  ],
+  "BAL2000000224794": [
+   [
+    "— і на службі, і для цивільних завдань у холодному кліматі.",
+    "— і для роботи, і для відпочинку в холодному кліматі."
+   ],
+   [
+    "— и на службе, и для гражданских задач в холодном климате.",
+    "— и для работы, и для отдыха в холодном климате."
+   ]
+  ],
+  "BAL2000000224817": [
+   [
+    "— і на службі, і для цивільних завдань у холодному кліматі.",
+    "— і для роботи, і для відпочинку в холодному кліматі."
+   ],
+   [
+    "— и на службе, и для гражданских задач в холодном климате.",
+    "— и для работы, и для отдыха в холодном климате."
+   ]
+  ],
+  "BAL2000000211206": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі Velcro для патчів та ідентифікації.",
+    "панелі Velcro для нашивок."
+   ],
+   [
+    "панели Velcro для патчей и идентификации.",
+    "панели Velcro для нашивок."
+   ],
+   [
+    "<p>Для військових, зимових експедицій",
+    "<p>Для зимових експедицій"
+   ],
+   [
+    "<p>Для военных, зимних экспедиций",
+    "<p>Для зимних экспедиций"
+   ]
+  ],
+  "BAL2000000222004": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі Velcro для патчів та ідентифікації.",
+    "панелі Velcro для нашивок."
+   ],
+   [
+    "панели Velcro для патчей и идентификации.",
+    "панели Velcro для нашивок."
+   ],
+   [
+    "<p>Для військових, зимових експедицій",
+    "<p>Для зимових експедицій"
+   ],
+   [
+    "<p>Для военных, зимних экспедиций",
+    "<p>Для зимних экспедиций"
+   ]
+  ],
+  "BAL2000000221175": [
+   [
+    "<strong>Зимова тактична куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимова куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Tennier ECWCS Gen III Level 7</strong>",
+    "<strong>Зимняя куртка Tennier ECWCS Gen III Level 7</strong>"
+   ],
+   [
+    "панелі Velcro для патчів та ідентифікації.",
+    "панелі Velcro для нашивок."
+   ],
+   [
+    "панели Velcro для патчей и идентификации.",
+    "панели Velcro для нашивок."
+   ],
+   [
+    "<p>Для військових, зимових експедицій",
+    "<p>Для зимових експедицій"
+   ],
+   [
+    "<p>Для военных, зимних экспедиций",
+    "<p>Для зимних экспедиций"
+   ]
+  ],
+  "BAL2000000215341": [
+   [
+    "<strong>Зимова тактична куртка Carinthia MIG 4.0 G-Loft</strong>",
+    "<strong>Зимова куртка Carinthia MIG 4.0 G-Loft</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Carinthia MIG 4.0 G-Loft</strong>",
+    "<strong>Зимняя куртка Carinthia MIG 4.0 G-Loft</strong>"
+   ],
+   [
+    ", розроблена у тісній співпраці зі спеціальними підрозділами.",
+    "."
+   ],
+   [
+    ", разработанная в тесном сотрудничестве со специальными подразделениями.",
+    "."
+   ],
+   [
+    " Тканина має просочення, яке зменшує інфрачервону помітність користувача для приладів нічного бачення.",
+    ""
+   ],
+   [
+    " Ткань имеет пропитку, которая уменьшает инфракрасную заметность пользователя для приборов ночного видения.",
+    ""
+   ],
+   [
+    "для нашивок і шевронів;",
+    "для нашивок;"
+   ],
+   [
+    "для нашивок и шевронов;",
+    "для нашивок;"
+   ]
+  ],
+  "BAL2000000215327": [
+   [
+    "<strong>Зимова тактична куртка Carinthia MIG 4.0 G-Loft</strong>",
+    "<strong>Зимова куртка Carinthia MIG 4.0 G-Loft</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Carinthia MIG 4.0 G-Loft</strong>",
+    "<strong>Зимняя куртка Carinthia MIG 4.0 G-Loft</strong>"
+   ],
+   [
+    ", розроблена у тісній співпраці зі спеціальними підрозділами.",
+    "."
+   ],
+   [
+    ", разработанная в тесном сотрудничестве со специальными подразделениями.",
+    "."
+   ],
+   [
+    " Тканина має просочення, яке зменшує інфрачервону помітність користувача для приладів нічного бачення.",
+    ""
+   ],
+   [
+    " Ткань имеет пропитку, которая уменьшает инфракрасную заметность пользователя для приборов ночного видения.",
+    ""
+   ],
+   [
+    "для нашивок і шевронів;",
+    "для нашивок;"
+   ],
+   [
+    "для нашивок и шевронов;",
+    "для нашивок;"
+   ]
+  ],
+  "BAL2000000215334": [
+   [
+    "<strong>Зимова тактична куртка Carinthia MIG 4.0 G-Loft</strong>",
+    "<strong>Зимова куртка Carinthia MIG 4.0 G-Loft</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Carinthia MIG 4.0 G-Loft</strong>",
+    "<strong>Зимняя куртка Carinthia MIG 4.0 G-Loft</strong>"
+   ],
+   [
+    ", розроблена у тісній співпраці зі спеціальними підрозділами.",
+    "."
+   ],
+   [
+    ", разработанная в тесном сотрудничестве со специальными подразделениями.",
+    "."
+   ],
+   [
+    " Тканина має просочення, яке зменшує інфрачервону помітність користувача для приладів нічного бачення.",
+    ""
+   ],
+   [
+    " Ткань имеет пропитку, которая уменьшает инфракрасную заметность пользователя для приборов ночного видения.",
+    ""
+   ],
+   [
+    "для нашивок і шевронів;",
+    "для нашивок;"
+   ],
+   [
+    "для нашивок и шевронов;",
+    "для нашивок;"
+   ]
+  ],
+  "BAL2000000218489": [
+   [
+    "<strong>Зимова тактична куртка Carinthia MIG 4.0 G-Loft</strong>",
+    "<strong>Зимова куртка Carinthia MIG 4.0 G-Loft</strong>"
+   ],
+   [
+    "<strong>Зимняя тактическая куртка Carinthia MIG 4.0 G-Loft</strong>",
+    "<strong>Зимняя куртка Carinthia MIG 4.0 G-Loft</strong>"
+   ],
+   [
+    ", розроблена у тісній співпраці зі спеціальними підрозділами.",
+    "."
+   ],
+   [
+    ", разработанная в тесном сотрудничестве со специальными подразделениями.",
+    "."
+   ],
+   [
+    " Тканина має просочення, яке зменшує інфрачервону помітність користувача для приладів нічного бачення.",
+    ""
+   ],
+   [
+    " Ткань имеет пропитку, которая уменьшает инфракрасную заметность пользователя для приборов ночного видения.",
+    ""
+   ],
+   [
+    "для нашивок і шевронів;",
+    "для нашивок;"
+   ],
+   [
+    "для нашивок и шевронов;",
+    "для нашивок;"
    ]
   ]
  },
