@@ -1,16 +1,38 @@
-# Stock refresh 2026-12-01 07:29 (Kyiv) — BIG check
+# Stock refresh 2026-12-01 11:29 (Kyiv) — SMALL check (in-stock items only)
 
-- Offers: 1021; status counts: {'5': 357, '+': 413, '3': 248, '-': 3}
-- get_product lookups: 332; skipped as out of stock by sweep: 207
-- Changed since last run: 0
-- On MyDrop but out of stock (no size with stock): 287
-- Codes not found on MyDrop (written as out of stock «-»): 3
+- Offers: 1021; status counts: {'5': 357, '+': 409, '3': 252, '-': 3}
+- get_product lookups: 215; skipped as out of stock by sweep: 90
+- Changed since last run: 22
+- On MyDrop but out of stock (no size with stock): 139
+- Codes not found on MyDrop (written as out of stock «-»): 0
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
-- Sets with hidden parts (112): browser data 0.3 h old — used
+- Sets with hidden parts (112): browser data 0.2 h old — used
 
 ## Changes
 
+- 2202-6331-00: + 426 → + 428
+- 2202-6321-00: + 87 → + 85
+- 0802-0121-S: + 19 → + 20
+- 2401-0121-M: + 21 → + 22
+- 2401-0121-XL: + 5 → + 3
+- 112201-2-К: + 1 → 3 None
+- 0804-0126-00: + 3 → + 2
+- 2321-0121-00: + 264 → + 267
+- 2321-0122-00: + 67 → + 66
+- 2321-0125-00: + 6 → + 3
+- 2201-0123-00: + 2 → + 1
+- 2306-0121-00: + 31 → + 32
+- 2606-0211-11: + 11 → + 10
+- 2609-0214-00: + 10 → + 9
+- 2601-0121-00: + 1 → + 2
+- 2601-0211-00: + 6 → + 5
+- 2802-0211-00: + 8 → + 6
+- 2801-0211-00: + 35 → + 31
+- 82001-2-К: + 4 → + 3
+- 17026-2-К: + 1 → 3 None
+- 17011-2-К: + 1 → 3 None
+- 17024-2-К: + 1 → 3 None
 
 ## Kits in stock from their parts (kits.json)
 
@@ -49,7 +71,7 @@
 - 4088-К: + 4
 - 4088-Ч: + 4
 - 82004-2-К: + 4
-- 82001-2-К: + 4
+- 82001-2-К: + 3
 - 82002-2-К: + 4
 - 82003-2-К: + 4
 - 82007-2-К: + 2
@@ -116,9 +138,6 @@
 - 17022-2-К: + 1
 - 17004-2-К: + 1
 - 17021-2-К: + 1
-- 17026-2-К: + 1
-- 17011-2-К: + 1
-- 17024-2-К: + 1
 - 17016-2-К: + 10
 - 17010-2-К: + 4
 - 17029-2-К: + 4
@@ -159,4 +178,4 @@
 
 ## Not found on MyDrop
 
-2808-0116-00 1028 0305-0201-00
+
