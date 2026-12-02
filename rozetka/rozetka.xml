@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 21:16">
+<yml_catalog date="2026-12-02 21:18">
 <shop>
 <name>Tactical Shop Ukraine</name>
 <company>Tactical Shop Ukraine</company>
@@ -3152,7 +3152,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000148540" available="true">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -3185,7 +3185,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000176819" available="true">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -3218,7 +3218,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000184708" available="true">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -3251,7 +3251,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000184715" available="true">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -3284,7 +3284,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000148526" available="true">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -3317,7 +3317,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000148533" available="false">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -3350,7 +3350,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000148557" available="true">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -3383,7 +3383,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000157719" available="true">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -3416,7 +3416,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000148564" available="true">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -3449,7 +3449,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000148571" available="true">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -3482,7 +3482,7 @@
 Система одягу: ECWCS Gen III Level 7</param>
 </offer>
 <offer id="BAL2000000148588" available="true">
-<price>11799</price>
+<price>11899</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674369</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612003.jpg</picture>
@@ -4308,7 +4308,7 @@
 Капюшон: Так</param>
 </offer>
 <offer id="BAL2000000224800" available="true">
-<price>26379</price>
+<price>26699</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674310</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612007.jpg</picture>
@@ -4339,7 +4339,7 @@
 Капюшон: Так</param>
 </offer>
 <offer id="BAL2000000224794" available="true">
-<price>26379</price>
+<price>26699</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674310</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612007.jpg</picture>
@@ -4370,7 +4370,7 @@
 Капюшон: Так</param>
 </offer>
 <offer id="BAL2000000224817" available="true">
-<price>26379</price>
+<price>26699</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674310</categoryId>
 <picture>https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/rozetka/bal612007.jpg</picture>
