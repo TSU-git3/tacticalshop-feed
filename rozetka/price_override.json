@@ -2,11 +2,15 @@
  "_note": "Owner's Rozetka prices that replace the formula. offers: offer id -> price; bal_products: Ballistic product id -> price for all its sizes. SEO's later competitor revisions go here too.",
  "offers": {},
  "bal_products": {
-  "14261": 14999,
-  "27294": 14999
+  "14261": 15899,
+  "27294": 15439,
+  "23191": 26499,
+  "26345": 29599
  },
  "_why": {
-  "14261": "owner 8 Nov 2026: Tennier ECWCS Gen III Level 7 Parka (grey, Prom p3247928774) 14,999 on Rozetka, all sizes; formula gave 15,009",
-  "27294": "owner 9 Nov 2026: Tennier ECWCS Gen III Level 7 jacket coyote 14,999 on Rozetka, like the grey one; formula gave 15,009"
+  "14261": "owner 8 Nov 2026: 14,999 (formula 15,009); owner 2 Dec 2026: 15,899 = cheapest genuine Rozetka seller 16,461 −3 %, rounded down to …99 (floor that keeps the Prom margin 14,959)",
+  "27294": "owner 9 Nov 2026: 14,999; 2 Dec 2026: back to the formula 15,439 (no other Rozetka seller; 14,999 netted ~400 ₴ less than Prom)",
+  "23191": "owner 2 Dec 2026: grey set 26,499 all sizes = Rozetka seller 27,400 −3 %, …99 (formula 24,659–24,899)",
+  "26345": "owner 2 Dec 2026: Carinthia MIG 4.0 olive set 29,599 = Rozetka seller 30,533 −3 %, …99 (formula 27,749)"
  }
 }
