@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 21:18">
+<yml_catalog date="2026-12-02 21:25">
 <shop>
 <name>Tactical Shop Ukraine</name>
 <company>Tactical Shop Ukraine</company>
@@ -4625,7 +4625,7 @@
 Капюшон: Так</param>
 </offer>
 <offer id="BAL2000000181615" available="true">
-<price>13269</price>
+<price>12289</price>
 <currencyId>UAH</currencyId>
 <categoryId>82531</categoryId>
 <picture>https://images.prom.ua/7928813241_zimovij-vijskovij-spalnij.jpg</picture>
@@ -4662,7 +4662,7 @@
 <param name="Країна реєстрації бренду">Австрія</param>
 </offer>
 <offer id="BAL2000000181608" available="true">
-<price>12439</price>
+<price>11559</price>
 <currencyId>UAH</currencyId>
 <categoryId>82531</categoryId>
 <picture>https://images.prom.ua/7928813247_zimovij-vijskovij-spalnij.jpg</picture>
