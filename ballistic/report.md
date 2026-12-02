@@ -1,11 +1,9 @@
-# Ballistic stock check 2026-12-01 23:49 Kyiv
+# Ballistic stock check 2026-12-02 03:50 Kyiv
 
-Codes: 245 · read: 245 · CSV: «!» 136, «+» 53, «-» 31 · buy prices known: 243
+Codes: 245 · read: 245 · CSV: «!» 136, «+» 54, «-» 30 · buy prices known: 243
 
 ## Stock changes since last run
-2000000182292 Зимовий комплект Tennier ECWCS Gen III Level …, S/R: ['+', 1, 23220] → ['-', 0]
-2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 31, 1099] → ['+', 32]
-2000000181615 Зимовий військовий спальний мішок Carinthia D…, L: ['+', 11, 11199] → ['+', 10]
+2000000182292 Зимовий комплект Tennier ECWCS Gen III Level …, S/R: ['-', 0, 23220] → ['+', 1]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -62,5 +60,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 44
 
-## Prom cabinet result (2026-12-01 23:50 Kyiv)
+## Prom cabinet result (2026-12-02 03:51 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
