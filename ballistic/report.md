@@ -1,19 +1,9 @@
-# Ballistic stock check 2026-12-02 19:49 Kyiv
+# Ballistic stock check 2026-12-02 23:49 Kyiv
 
 Codes: 245 · read: 245 · CSV: «!» 136, «+» 49, «-» 35 · buy prices known: 243
 
 ## Stock changes since last run
-2000000144900 Зимова тактична куртка Tennier ECWCS Gen III …, XL/R: ['+', 1, 13950] → ['-', 0]
-2000000148526 Зимові тактичні штани Tennier ECWCS Gen III L…, S/R: ['+', 28, 10999] → ['+', 27]
-2000000157719 Зимові тактичні штани Tennier ECWCS Gen III L…, L/R: ['+', 9, 10999] → ['+', 7]
-2000000148564 Зимові тактичні штани Tennier ECWCS Gen III L…, L/L: ['+', 7, 10999] → ['+', 5]
-2000000211206 Зимова тактична куртка Tennier ECWCS Gen III …, M/R: ['+', 8, 14399] → ['+', 7]
-7700000027771 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 266, 1099] → ['+', 264]
-2000000150420 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 55, 1099] → ['+', 53]
-2000000203317 Балістичні окуляри Wiley X Saber Advanced, чо…, -: ['+', 9, 2790] → ['+', 8]
-7700000026477 Двоточковий збройовий ремінь Viking Tactics W…, -: ['+', 4, 3375] → ['+', 3]
-2000000250281 Софтшел куртка ECWCS Gen III Level 5 Soft She…, L/L: ['+', 1, 12199] → ['-', 0]
-2000000217789 Комплект термобілизни Rothco ECWCS Gen III Le…, M: ['+', 6, 5439] → ['+', 5]
+none
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -70,5 +60,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 44
 
-## Prom cabinet result (2026-12-02 19:51 Kyiv)
+## Prom cabinet result (2026-12-02 23:50 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
