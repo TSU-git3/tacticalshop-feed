@@ -1,9 +1,27 @@
-# Ballistic stock check 2026-12-02 07:49 Kyiv
+# Ballistic stock check 2026-12-02 11:49 Kyiv
 
-Codes: 245 · read: 245 · CSV: «!» 136, «+» 54, «-» 30 · buy prices known: 243
+Codes: 245 · read: 245 · CSV: «!» 136, «+» 51, «-» 33 · buy prices known: 243
 
 ## Stock changes since last run
-none
+2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 14, 13950] → ['+', 13]
+2000000144894 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 16, 13950] → ['+', 14]
+2000000144917 Зимова тактична куртка Tennier ECWCS Gen III …, XL/L: ['+', 1, 13950] → ['-', 0]
+2000000184708 Зимові тактичні штани Tennier ECWCS Gen III L…, XS/R: ['+', 6, 10999] → ['+', 5]
+2000000182292 Зимовий комплект Tennier ECWCS Gen III Level …, S/R: ['+', 1, 23220] → ['-', 0]
+2000000172156 Зимовий комплект Tennier ECWCS Gen III Level …, S/L: ['+', 21, 23220] → ['+', 19]
+2000000182322 Зимовий комплект Tennier ECWCS Gen III Level …, L/R: ['+', 13, 23220] → ['+', 11]
+2000000246239 Зимовий комплект Tennier ECWCS Gen III Level …, XL/L: ['+', 2, 23220] → ['+', 1]
+2000000066561 Зимова тактична куртка Tennier ECWCS Gen III …, S/S: ['+', 2, 13999] → ['+', 1]
+2000000065885 Зимова тактична куртка Tennier ECWCS Gen III …, S/R: ['+', 1, 13999] → ['-', 0]
+2000000066035 Зимова тактична куртка Tennier ECWCS Gen III …, M/R: ['+', 35, 13999] → ['+', 33]
+2000000066059 Зимова тактична куртка Tennier ECWCS Gen III …, M/L: ['+', 12, 13999] → ['+', 10]
+2000000069647 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 2, 13999] → ['+', 1]
+2000000065496 Зимова тактична куртка Tennier ECWCS Gen III …, XL/R: ['+', 4, 13999] → ['+', 3]
+2000000238562 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Short: ['+', 25, 1099] → ['+', 24]
+2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 32, 1099] → ['+', 30]
+2000000150420 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 56, 1099] → ['+', 55]
+2000000091549 Walker's Razor Slim Quad…, Camouflage: ['+', 5, 4500] → ['+', 4]
+2000000224824 Мембранна куртка ECWCS Gen II Level 6 Gore-Te…, L/S: ['+', 1, 6750] → ['+', 2]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -60,5 +78,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 44
 
-## Prom cabinet result (2026-12-02 07:50 Kyiv)
+## Prom cabinet result (2026-12-02 11:50 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
