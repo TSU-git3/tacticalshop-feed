@@ -1,5 +1,5 @@
 {
- "note": "Ballistic (ballistic.com.ua) Level 7 products on Prom. Prices = Ballistic RRP (owner, 24 Oct 2026). Codes = Ballistic article (Код_товару); Prom Ідентифікатор_товару = BAL-<code>. | sizes[*].name_ru/name_uk = names as imported to Prom (Prom refuses link rows without Назва_позиції, 25 Oct 2026); in_csv=false keeps a listing out of prom/ballistic_stock.csv until its Excel import is confirmed (FR 27502/29895). | price_fixed = owner's fixed selling price (braces 1099, 30 Oct 2026); selling price = max(РРЦ, market target, price_fixed). Braces stay in_csv=false until their Excel import is confirmed. | ESS glasses (owner, 10–11 Nov 2026): keys ess-*, one product per Ballistic page, sizes = articles (frame colour); size price_fixed = selling price from the Prom-median rule; size «prom» = Prom listings of that article (twins), matched by Унікальний_ідентифікатор, listing in_csv=false until the one-row link test passes; in_xml=false (not in stock.xml); vg null (standalone listings). | Batch 3 (owner, 11 Nov 2026): Revision / Wiley X glasses, Viking Tactics / Blue Force Gear slings, ECWCS Level 5/6, Snugpak — keys b3-*, one product per Ballistic page; glasses sizes Small/Large of Sawfly clear and Large of StingerHawk clear+amber are separate Ballistic pages (b3-1s, b3-1l, b3-5l); UDC colours on one page (b3-24). Snugpak shows no РРЦ: size «price» = Ballistic price, «price_fixed» = Prom-median price. in_xml false, not in Rozetka. | Thermal sets (owner, 23 Nov 2026): Rothco ECWCS Gen III Level II Mid-Weight (key thermo-rothco-l2, vg 612033, price_fixed 5439 = owner's price) and XGO Heavyweight Phase 4 FR (thermo-xgo-ph4-fr, vg 612034, РРЦ) — group «Термобілизна»; not in market.py; not in Rozetka. | Sleeping bags (owner, 27 Nov 2026): Carinthia Defence 6 (key 23877, article 2000000181615) and Defence 4 (23878, 2000000181608) — standalone listings (vg null) in the Prom group «Спальні мішки та спальні системи армії США MSS» 137122692; price = Carinthia auto rule (market.py, cheapest rival −1 %, never under РРЦ) — owner 27 Nov 2026 18:54 London: raise to 11,199 (Defence 6) / 10,499 (Defence 4) = size price_fixed (the market check can raise above it, never lower it); both in_csv from the start (owner: «add to prom and csv»); not in Rozetka. | MSS variants (owner, 30 Nov 2026): keys mss-acu-full (2000000001302 → variant v3295882177 of the full set p2371063936), mss-acu-no-sack (2000000199993 → v3295882178 of p2371063936), bivy-acu (2000000008073 → v3293316044 of the bivy p2378696476) — Ballistic stock sold as variants of the shop's own MSS listings; product in_csv=false (a link-CSV row for a variant without its base row splits it off, GPN 27 Nov 2026); stock goes to the Prom cabinet (size «cabinet», ballistic/cabinet.js, RUNBOOK step 5b), never the price; price_fixed = the owner's prices 18,990 / 14,490 / 3,590 (above РРЦ 18,000 / 13,500 / 2,250); not in market.py, not in Rozetka. The bivy page also lists Woodland 7700000027139 (not on Prom — expected under «not on Prom»). | 23191 grey set (owner, 30 Nov 2026): the main switch by import failed (Prom ignores row order), so the owner had L/R v3247928813 deleted and the base p3247928809 turned into L/R (code 2000000182322; its hidden Ідентифікатор_товару stays BAL-2000000182292, the cabinet can't change it) plus a new S/R variant v3296490969 (no Ідентифікатор_товару). Both sizes are matched by Prom ID in «prom» so the link CSV can't put S/R's stock on the L/R base. | Plate carriers (owner, 3 Dec 2026; SEO request in vault inbox/to_import): M-Tac Cuirass Tiger FAST Elite (mtac-25221, p3300815222) and FAST Elite 2 клас (mtac-25460, p3300815223), Crye JPC (crye-4605 multicam + crye-4605-coyote, group 612035, p3300815224-228) and JPC 2.0 (crye-7354, group 612036, p3300815229-231); Prom group «Плитоноски» 157907966; price = РРЦ per option (Ballistic median rule, 3 Dec: fewer than 3 comparable sellers). Imported HIDDEN 3 Dec 2026 until SEO publishes: product and listing in_csv=false — a link row with Наявність would publish a hidden listing again; set in_csv=true only after SEO says published. Not on Rozetka, not in market.py.",
+ "note": "Ballistic (ballistic.com.ua) Level 7 products on Prom. Prices = Ballistic RRP (owner, 24 Oct 2026). Codes = Ballistic article (Код_товару); Prom Ідентифікатор_товару = BAL-<code>. | sizes[*].name_ru/name_uk = names as imported to Prom (Prom refuses link rows without Назва_позиції, 25 Oct 2026); in_csv=false keeps a listing out of prom/ballistic_stock.csv until its Excel import is confirmed (FR 27502/29895). | price_fixed = owner's fixed selling price (braces 1099, 30 Oct 2026); selling price = max(РРЦ, market target, price_fixed). Braces stay in_csv=false until their Excel import is confirmed. | ESS glasses (owner, 10–11 Nov 2026): keys ess-*, one product per Ballistic page, sizes = articles (frame colour); size price_fixed = selling price from the Prom-median rule; size «prom» = Prom listings of that article (twins), matched by Унікальний_ідентифікатор, listing in_csv=false until the one-row link test passes; in_xml=false (not in stock.xml); vg null (standalone listings). | Batch 3 (owner, 11 Nov 2026): Revision / Wiley X glasses, Viking Tactics / Blue Force Gear slings, ECWCS Level 5/6, Snugpak — keys b3-*, one product per Ballistic page; glasses sizes Small/Large of Sawfly clear and Large of StingerHawk clear+amber are separate Ballistic pages (b3-1s, b3-1l, b3-5l); UDC colours on one page (b3-24). Snugpak shows no РРЦ: size «price» = Ballistic price, «price_fixed» = Prom-median price. in_xml false, not in Rozetka. | Thermal sets (owner, 23 Nov 2026): Rothco ECWCS Gen III Level II Mid-Weight (key thermo-rothco-l2, vg 612033, price_fixed 5439 = owner's price) and XGO Heavyweight Phase 4 FR (thermo-xgo-ph4-fr, vg 612034, РРЦ) — group «Термобілизна»; not in market.py; not in Rozetka. | Sleeping bags (owner, 27 Nov 2026): Carinthia Defence 6 (key 23877, article 2000000181615) and Defence 4 (23878, 2000000181608) — standalone listings (vg null) in the Prom group «Спальні мішки та спальні системи армії США MSS» 137122692; price = Carinthia auto rule (market.py, cheapest rival −1 %, never under РРЦ) — owner 27 Nov 2026 18:54 London: raise to 11,199 (Defence 6) / 10,499 (Defence 4) = size price_fixed (the market check can raise above it, never lower it); both in_csv from the start (owner: «add to prom and csv»); not in Rozetka. | MSS variants (owner, 30 Nov 2026): keys mss-acu-full (2000000001302 → variant v3295882177 of the full set p2371063936), mss-acu-no-sack (2000000199993 → v3295882178 of p2371063936), bivy-acu (2000000008073 → v3293316044 of the bivy p2378696476) — Ballistic stock sold as variants of the shop's own MSS listings; product in_csv=false (a link-CSV row for a variant without its base row splits it off, GPN 27 Nov 2026); stock goes to the Prom cabinet (size «cabinet», ballistic/cabinet.js, RUNBOOK step 5b), never the price; price_fixed = the owner's prices 18,990 / 14,490 / 3,590 (above РРЦ 18,000 / 13,500 / 2,250); not in market.py, not in Rozetka. The bivy page also lists Woodland 7700000027139 (not on Prom — expected under «not on Prom»). | 23191 grey set (owner, 30 Nov 2026): the main switch by import failed (Prom ignores row order), so the owner had L/R v3247928813 deleted and the base p3247928809 turned into L/R (code 2000000182322; its hidden Ідентифікатор_товару stays BAL-2000000182292, the cabinet can't change it) plus a new S/R variant v3296490969 (no Ідентифікатор_товару). Both sizes are matched by Prom ID in «prom» so the link CSV can't put S/R's stock on the L/R base. | Plate carriers (owner, 3 Dec 2026; SEO request in vault inbox/to_import): M-Tac Cuirass Tiger FAST Elite (mtac-25221, p3300815222) and FAST Elite 2 клас (mtac-25460, p3300815223), Crye JPC (crye-4605 multicam + crye-4605-coyote, group 612035, p3300815224-228) and JPC 2.0 (crye-7354, group 612036, p3300815229-231); Prom group «Плитоноски» 157907966; price = РРЦ per option (Ballistic median rule, 3 Dec: fewer than 3 comparable sellers). Imported HIDDEN 3 Dec 2026 until SEO publishes: product and listing in_csv=false — a link row with Наявність would publish a hidden listing again; set in_csv=true only after SEO says published. Not on Rozetka, not in market.py. | Agilite (owner, 3 Dec 2026: «also add agilite plates» = Ballistic's Agilite plate carriers + 4 carrier accessories the owner picked): keys agilite-<Ballistic slug>, standalone listings p3300851850-855 (vg null); price = РРЦ, except K19 3.0 = 16,719 (owner: RRP rounded to 9 = size price_fixed); imported HIDDEN until SEO publishes, product + listing in_csv=false; not on Rozetka, not in market.py.",
  "products": {
   "14261": {
    "url": "/ecwcs-gen-iii-level-7-parka-oryhinal-ssha-zymova-taktychna-kurtka-small-regular/",
@@ -4500,6 +4500,163 @@
        "code": "2000000116167",
        "name_ru": "Плитоноска Crye Precision JPC 2.0 Jumpable Plate Carrier облегчённая, мультикам, M",
        "name_uk": "Плитоноска Crye Precision JPC 2.0 Jumpable Plate Carrier полегшена, мультикам, M",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "agilite-k-zero-sf": {
+   "url": "/plytonoska-agilite-k-zero-sf-plate-carrier/",
+   "name_ua": "Плитоноска Agilite K-Zero SF Plate Carrier з камербандом Micro Warfighter, мультикам",
+   "brand": "Agilite",
+   "line": "carriers",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000249148": {
+     "size": "Універсальний",
+     "label": "CUR",
+     "price": 20835,
+     "prom": [
+      {
+       "uid": "3300851850",
+       "ident": "BAL-2000000249148",
+       "code": "2000000249148",
+       "name_ru": "Плитоноска Agilite K-Zero SF Plate Carrier с камербандом Micro Warfighter, мультикам",
+       "name_uk": "Плитоноска Agilite K-Zero SF Plate Carrier з камербандом Micro Warfighter, мультикам",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "agilite-k19-3.0": {
+   "url": "/plytonoska-agilite-k19-plate-carrier-3.0/",
+   "name_ua": "Плитоноска Agilite K19 Plate Carrier 3.0, мультикам, M/L",
+   "brand": "Agilite",
+   "line": "carriers",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000249131": {
+     "size": "M/L",
+     "label": "CUR",
+     "price": 16718,
+     "prom": [
+      {
+       "uid": "3300851851",
+       "ident": "BAL-2000000249131",
+       "code": "2000000249131",
+       "name_ru": "Плитоноска Agilite K19 Plate Carrier 3.0, мультикам, M/L",
+       "name_uk": "Плитоноска Agilite K19 Plate Carrier 3.0, мультикам, M/L",
+       "in_csv": false
+      }
+     ],
+     "price_fixed": 16719
+    }
+   }
+  },
+  "agilite-modulnyi-elastychnyi-kamerband-agilite": {
+   "url": "/modulnyi-elastychnyi-kamerband-agilite/",
+   "name_ua": "Камербанд для плитоноски Agilite Modular Elastic Cummerbund, еластичний, MOLLE, мультикам",
+   "brand": "Agilite",
+   "line": "carriers",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000249094": {
+     "size": "Універсальний",
+     "label": "CUR",
+     "price": 4703,
+     "prom": [
+      {
+       "uid": "3300851852",
+       "ident": "BAL-2000000249094",
+       "code": "2000000249094",
+       "name_ru": "Камербанд для плитоноски Agilite Modular Elastic Cummerbund, эластичный, MOLLE, мультикам",
+       "name_uk": "Камербанд для плитоноски Agilite Modular Elastic Cummerbund, еластичний, MOLLE, мультикам",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "agilite-pidsumky-dlia-bichnykh-plastyn-agilite-f": {
+   "url": "/pidsumky-dlia-bichnykh-plastyn-agilite-flank-side-plate-carriers/",
+   "name_ua": "Підсумки для бічних бронеплит Agilite Flank Side Plate Carriers, пара, мультикам",
+   "brand": "Agilite",
+   "line": "carriers",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000245270": {
+     "size": "Універсальний",
+     "label": "CUR",
+     "price": 4703,
+     "prom": [
+      {
+       "uid": "3300851853",
+       "ident": "BAL-2000000245270",
+       "code": "2000000245270",
+       "name_ru": "Подсумки для боковых бронеплит Agilite Flank Side Plate Carriers, пара, мультикам",
+       "name_uk": "Підсумки для бічних бронеплит Agilite Flank Side Plate Carriers, пара, мультикам",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "agilite-zadnia-panel-agilite-micro-map": {
+   "url": "/zadnia-panel-agilite-micro-map/",
+   "name_ua": "Задня панель для плитоноски Agilite Micro MAP, 3–8 л, MOLLE, мультикам",
+   "brand": "Agilite",
+   "line": "carriers",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000245324": {
+     "size": "Універсальний",
+     "label": "CUR",
+     "price": 9720,
+     "prom": [
+      {
+       "uid": "3300851854",
+       "ident": "BAL-2000000245324",
+       "code": "2000000245324",
+       "name_ru": "Задняя панель для плитоноски Agilite Micro MAP, 3–8 л, MOLLE, мультикам",
+       "name_uk": "Задня панель для плитоноски Agilite Micro MAP, 3–8 л, MOLLE, мультикам",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "agilite-plakard-agilite-pincer-multi-caliber-z-p": {
+   "url": "/plakard-agilite-pincer-multi-caliber-z-potriinym-pidsumkom-dlia-mahazyniv-riznykh-kalibriv/",
+   "name_ua": "Плакард Agilite Pincer Multi-Caliber з потрійним підсумком для магазинів 5.56 / 7.62х39 / PCC, мультикам",
+   "brand": "Agilite",
+   "line": "carriers",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000249391": {
+     "size": "Універсальний",
+     "label": "CUR",
+     "price": 4523,
+     "prom": [
+      {
+       "uid": "3300851855",
+       "ident": "BAL-2000000249391",
+       "code": "2000000249391",
+       "name_ru": "Плакард Agilite Pincer Multi-Caliber с тройным подсумком для магазинов 5.56 / 7.62х39 / PCC, мультикам",
+       "name_uk": "Плакард Agilite Pincer Multi-Caliber з потрійним підсумком для магазинів 5.56 / 7.62х39 / PCC, мультикам",
        "in_csv": false
       }
      ]

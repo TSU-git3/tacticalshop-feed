@@ -49,6 +49,11 @@ writes «published» in vault inbox/to_import. Price = РРЦ per option. The co
 (harmless). JPC 2.0 coyote 7700000023148 (size unknown on Ballistic) is not on Prom → shows under «not on Prom», expected.
 Not on Rozetka, not in market.py.
 
+Agilite (owner, 3 Dec 2026): plate carriers K-Zero SF (p3300851850) and K19 3.0 M/L (p3300851851, owner's price 16,719 =
+size price_fixed, RRP rounded to 9) + cummerbund (…852), Flank side-plate pouches (…853), Micro MAP back panel (…854),
+Pincer Multi-Caliber placard (…855); standalone listings, catalog keys agilite-*. Imported HIDDEN like the plate carriers above:
+in_csv false until SEO says published. Not on Rozetka, not in market.py.
+
 ESS glasses (owner, 10–11 Nov 2026): 16 Ballistic pages (catalog keys ess-*), 17 articles, 17 Prom listings — since the ESS
 split of 15 Nov 2026 every article has its OWN listing (Код_товару = the Ballistic article, Ідентифікатор_товару BAL-<article>;
 new listings p3277386160–169). The 13 older listings that carried our own articles (incl. the three «twin» pairs) left the
