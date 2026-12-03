@@ -1,34 +1,16 @@
-# Stock refresh 2026-12-02 23:29 (Kyiv) — BIG check
+# Stock refresh 2026-12-03 03:29 (Kyiv) — SMALL check (in-stock items only)
 
 - Offers: 1021; status counts: {'5': 322, '+': 434, '3': 262, '-': 3}
-- get_product lookups: 332; skipped as out of stock by sweep: 207
-- Changed since last run: 18
-- On MyDrop but out of stock (no size with stock): 287
-- Codes not found on MyDrop (written as out of stock «-»): 3
+- get_product lookups: 215; skipped as out of stock by sweep: 87
+- Changed since last run: 0
+- On MyDrop but out of stock (no size with stock): 125
+- Codes not found on MyDrop (written as out of stock «-»): 0
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
 - Sets with hidden parts (112): browser data 0.2 h old — used
 
 ## Changes
 
-- 110109: 3 None → + 1
-- 115544-2-К: 3 None → + 2
-- 110110-2-К: 3 None → + 2
-- 111230-2-К: 3 None → + 2
-- 112201-2-К: 3 None → + 2
-- 2609-0211-00: + 26 → + 20
-- 17030-2-К: 3 None → + 2
-- 17031: 3 None → + 1
-- 17041-2-К: 3 None → + 2
-- 17043: 3 None → + 1
-- 17026-2-К: 3 None → + 2
-- 17011-2-К: 3 None → + 2
-- 17008-2-К: 3 None → + 2
-- 17024-2-К: 3 None → + 1
-- 17010-2-К: + 3 → + 2
-- 17029-2-К: + 3 → + 2
-- 17009-2-К: + 3 → + 2
-- 17027-2-К: + 3 → + 2
 
 ## Kits in stock from their parts (kits.json)
 
@@ -162,4 +144,4 @@
 
 ## Not found on MyDrop
 
-2808-0116-00 1028 0305-0201-00
+
