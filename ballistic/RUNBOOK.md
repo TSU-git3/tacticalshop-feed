@@ -39,6 +39,16 @@ SEO: HugeProfit's TI BIVY NEW 6687336 must never be linked to v3293316044. The b
 7700000027139 — not on Prom, so it shows under «not on Prom» (expected). Skipped by the owner: Ballistic grade 2 set
 7700000019592.
 
+Plate carriers (owner, 3 Dec 2026 — SEO request in vault inbox/to_import): M-Tac Cuirass Tiger FAST Elite (key mtac-25221,
+p3300815222) and FAST Elite 2 клас (mtac-25460, p3300815223) — one option each (M/L, ESAPI Medium plates); Crye JPC
+(crye-4605 multicam S/M/L/XL + crye-4605-coyote L, variant group 612035, p3300815224–228) and JPC 2.0 (crye-7354 M/L/XL,
+612036, p3300815229–231); Prom group «Плитоноски» 157907966. Imported 3 Dec 2026 and HIDDEN until SEO's names, texts and
+first-photo cards are in: product + listing «in_csv»: false, so they are read and go to ballistic.xml / state.json but NOT
+into prom/ballistic_stock.csv (a link row with Наявність publishes a hidden listing again). Set in_csv true only after SEO
+writes «published» in vault inbox/to_import. Price = РРЦ per option. The coyote page's size buttons return the same article
+(harmless). JPC 2.0 coyote 7700000023148 (size unknown on Ballistic) is not on Prom → shows under «not on Prom», expected.
+Not on Rozetka, not in market.py.
+
 ESS glasses (owner, 10–11 Nov 2026): 16 Ballistic pages (catalog keys ess-*), 17 articles, 17 Prom listings — since the ESS
 split of 15 Nov 2026 every article has its OWN listing (Код_товару = the Ballistic article, Ідентифікатор_товару BAL-<article>;
 new listings p3277386160–169). The 13 older listings that carried our own articles (incl. the three «twin» pairs) left the
