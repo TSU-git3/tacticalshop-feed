@@ -1,4 +1,4 @@
-# Ballistic stock check 2026-12-03 03:49 Kyiv
+# Ballistic stock check 2026-12-03 07:49 Kyiv
 
 Codes: 245 · read: 245 · CSV: «!» 136, «+» 49, «-» 35 · buy prices known: 243
 
@@ -59,6 +59,3 @@ none
 2000000001302 → variant 3295882177 of p2371063936: «Готово до відправки» 3
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 44
-
-## Prom cabinet result (2026-12-03 03:50 Kyiv)
-CABINET error · not run: the cabinet script was blocked by this session's permission check · MSS variants not updated (state: 3 / 1 / 44, all «+»)
