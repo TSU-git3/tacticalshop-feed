@@ -1,54 +1,30 @@
-# Stock refresh 2026-12-03 15:29 (Kyiv) — BIG check
+# Stock refresh 2026-12-03 19:29 (Kyiv) — SMALL check (in-stock items only)
 
-- Offers: 1021; status counts: {'5': 321, '+': 434, '3': 263, '-': 3}
-- get_product lookups: 332; skipped as out of stock by sweep: 207
-- Changed since last run: 38
-- On MyDrop but out of stock (no size with stock): 287
-- Codes not found on MyDrop (written as out of stock «-»): 3
+- Offers: 1021; status counts: {'5': 320, '+': 436, '3': 262, '-': 3}
+- get_product lookups: 214; skipped as out of stock by sweep: 87
+- Changed since last run: 14
+- On MyDrop but out of stock (no size with stock): 125
+- Codes not found on MyDrop (written as out of stock «-»): 0
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
-- Sets with hidden parts (112): browser data 4.2 h old — used
+- Sets with hidden parts (112): browser data 0.2 h old — used
 
 ## Changes
 
-- 2205-0121-00: + 10 → + 42
-- 2202-6331-00: + 425 → + 426
-- 2809-0110-XL: + 4 → + 3
-- 115544-2-К: + 2 → 3 None
-- 110108-2-К: + 3 → + 4
-- 20408-ЛО: 5 None → + 1
-- 20510-ЛО: + 1 → + 2
-- 2405-0101-M: + 8 → + 9
-- 2404-0101-M: + 22 → + 23
-- 5704-0611-M: 3 None → + 2
-- 2316-0121-00: + 67 → + 68
-- 2401-0121-M: + 21 → + 26
-- 111230-2-К: + 2 → 3 None
-- 111430-2-К: + 3 → + 5
-- 5702-0603-XL: + 5 → + 6
-- 2321-0121-00: + 271 → + 293
-- 2812-0121-00: 3 None → + 2
-- 2302-0121-00: + 17 → + 20
-- 2306-0122-00: + 12 → + 23
-- 2606-0121-09: + 6 → + 5
-- 2609-0211-00: + 20 → + 24
-- 2609-0214-00: + 9 → + 15
-- 2608-0212-00: + 9 → + 14
-- 2601-0212-00: + 3 → + 2
-- 4104: + 8 → + 9
-- 17042-2-К: + 3 → + 4
-- 17057-2-К: + 1 → + 2
-- 17056-2-К: + 1 → + 2
-- 17014-2-К: + 3 → + 5
-- 17013-2-К: + 3 → + 5
-- 17012-2-К: + 3 → + 5
-- 17016-2-К: + 3 → + 5
-- 17032-2-К: + 3 → + 5
-- 17046-2-К: + 3 → + 4
-- 17047-2-К: + 3 → + 5
-- 17050-2-К: + 3 → + 5
-- 17052-2-К: + 3 → + 5
-- 17053-2-К: + 3 → + 5
+- 2202-6331-00: + 426 → + 424
+- 1003-0216-00: + 5 → + 3
+- 20225-К: + 10 → + 9
+- 20225-М: 5 None → + 2
+- 20205-П: + 5 → + 6
+- 5704-0611-M: + 2 → + 4
+- 111530-2-К: + 1 → + 11
+- 2321-0122-00: + 50 → + 90
+- 3207-6366-00: 3 None → + 10
+- 2302-0121-00: + 20 → + 40
+- 2305-0124-00: + 21 → + 19
+- 112530: + 6 → + 7
+- 2608-0212-00: + 14 → + 19
+- 2801-0211-00: + 28 → + 27
 
 ## Kits in stock from their parts (kits.json)
 
@@ -182,4 +158,4 @@
 
 ## Not found on MyDrop
 
-2808-0116-00 1028 0305-0201-00
+
