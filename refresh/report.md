@@ -1,13 +1,13 @@
-# Stock refresh 2026-12-03 03:29 (Kyiv) — SMALL check (in-stock items only)
+# Stock refresh 2026-12-03 07:30 (Kyiv) — BIG check
 
 - Offers: 1021; status counts: {'5': 322, '+': 434, '3': 262, '-': 3}
-- get_product lookups: 215; skipped as out of stock by sweep: 87
+- get_product lookups: 332; skipped as out of stock by sweep: 207
 - Changed since last run: 0
-- On MyDrop but out of stock (no size with stock): 125
-- Codes not found on MyDrop (written as out of stock «-»): 0
+- On MyDrop but out of stock (no size with stock): 287
+- Codes not found on MyDrop (written as out of stock «-»): 3
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
-- Sets with hidden parts (112): browser data 0.2 h old — used
+- Sets with hidden parts (112): browser data 0.3 h old — used
 
 ## Changes
 
@@ -144,4 +144,4 @@
 
 ## Not found on MyDrop
 
-
+2808-0116-00 1028 0305-0201-00
