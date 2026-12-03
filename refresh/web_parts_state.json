@@ -1,6 +1,6 @@
 {
 "_about": "Stock of MyDrop set parts the connector cannot read (hidden products), read from the set pages in a signed-in browser (refresh/WEBPARTS_RUNBOOK.md). build_feed.py uses it only while it is under 8 hours old.",
-"at": "2026-12-03T09:15:11.752Z",
+"at": "2026-12-03T17:14:47.954Z",
 "parts": {
 "h:393377": [
 "3",
@@ -56,7 +56,7 @@ null
 ],
 "h:2535216": [
 "+",
-6
+22
 ],
 "h:2585430": [
 "+",
