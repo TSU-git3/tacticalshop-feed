@@ -1,6 +1,6 @@
 {
 "note": "GPN (GUN POWER NATION) tuning rows as they are on Prom (key = Prom ID): code, UA name, price, Prom group, presence and quantity from the Prom cabinet; photos from the shop's Prom feed (17 Nov); group = variant group. Every row has its own code on Prom since 27 Nov 2026 (gun-power.com.ua variation codes; 8569-01…06 and …-SPLASH are the shop's own) — no rows are held back.",
-"read": "2026-11-27 ~21:02 Kyiv: names, prices, groups, codes, presence and quantity from the Prom cabinet read-back after the code / stock fix import (codes = gun-power.com.ua variation codes, stock = the maker check of 27 Nov under the owner's 23 Nov rule). Photos: snapshot of 2026-11-17.",
+"read": "2026-11-27 ~21:02 Kyiv: names, prices, groups, codes, presence and quantity from the Prom cabinet read-back after the code / stock fix import (codes = gun-power.com.ua variation codes, stock = the maker check of 27 Nov under the owner's 23 Nov rule). Photos: snapshot of 2026-11-17. | 2026-12-04 ~14:05 Kyiv: + MAMBA 6400 (AR) / 6440 (AK), 12 rows imported hidden (Prom IDs 3302298518–529), made to order 5 days, photos = tacticalshop-images/gpn links (slug \"url\").",
 "cats": {
 "110406874": [
 "Догляд за зброєю та тюнінг",
@@ -11737,6 +11737,254 @@
 ],
 "presence": "+",
 "qty": 5
+},
+"3302298518": {
+"code": "6400-01CBLK",
+"name": "Глушник MAMBA для AR-15 калібр 5.56, різьба 1/2×28 GUN POWER NATION, Cerakote armor black, чохол мультикам",
+"price": 14500,
+"cat": "158898857",
+"group": "630501",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_01.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_02.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_03.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_04.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_05.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_06.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_07.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_10.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298519": {
+"code": "6400-01CCOY",
+"name": "Глушник MAMBA для AR-15 калібр 5.56, різьба 1/2×28 GUN POWER NATION, Cerakote coyote tan, чохол мультикам",
+"price": 14500,
+"cat": "158898857",
+"group": "630501",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_11.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_12.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_13.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_14.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_15.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_16.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298520": {
+"code": "6400-01CODG",
+"name": "Глушник MAMBA для AR-15 калібр 5.56, різьба 1/2×28 GUN POWER NATION, Cerakote OD green, чохол мультикам",
+"price": 14500,
+"cat": "158898857",
+"group": "630501",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_17.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_18.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_19.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_20.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_21.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298521": {
+"code": "6400-02CBLK",
+"name": "Глушник MAMBA для AR-15 калібр 5.56, різьба 1/2×28 GUN POWER NATION, Cerakote armor black, чохол чорний",
+"price": 14500,
+"cat": "158898857",
+"group": "630501",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_01.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_02.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_03.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_04.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_05.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_06.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_07.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_10.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298522": {
+"code": "6400-02CCOY",
+"name": "Глушник MAMBA для AR-15 калібр 5.56, різьба 1/2×28 GUN POWER NATION, Cerakote coyote tan, чохол чорний",
+"price": 14500,
+"cat": "158898857",
+"group": "630501",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_11.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_12.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_13.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_14.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_15.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_16.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298523": {
+"code": "6400-02CODG",
+"name": "Глушник MAMBA для AR-15 калібр 5.56, різьба 1/2×28 GUN POWER NATION, Cerakote OD green, чохол чорний",
+"price": 14500,
+"cat": "158898857",
+"group": "630501",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_17.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_18.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_19.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_20.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_21.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298524": {
+"code": "6440-01CBLK",
+"name": "Глушник MAMBA для АК калібр 5.45, різьба М24×1,5 GUN POWER NATION, Cerakote armor black, чохол мультикам",
+"price": 14500,
+"cat": "158898857",
+"group": "630502",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_01.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_02.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_03.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_04.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_05.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_06.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_07.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298525": {
+"code": "6440-01CCOY",
+"name": "Глушник MAMBA для АК калібр 5.45, різьба М24×1,5 GUN POWER NATION, Cerakote coyote tan, чохол мультикам",
+"price": 14500,
+"cat": "158898857",
+"group": "630502",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_01.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_02.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_03.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_04.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_05.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_06.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_07.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298526": {
+"code": "6440-01CODG",
+"name": "Глушник MAMBA для АК калібр 5.45, різьба М24×1,5 GUN POWER NATION, Cerakote OD green, чохол мультикам",
+"price": 14500,
+"cat": "158898857",
+"group": "630502",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_01.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_02.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_03.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_04.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_05.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_06.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_07.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298527": {
+"code": "6440-02CBLK",
+"name": "Глушник MAMBA для АК калібр 5.45, різьба М24×1,5 GUN POWER NATION, Cerakote armor black, чохол чорний",
+"price": 14500,
+"cat": "158898857",
+"group": "630502",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_01.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_02.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_03.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_04.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_05.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_06.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_07.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298528": {
+"code": "6440-02CCOY",
+"name": "Глушник MAMBA для АК калібр 5.45, різьба М24×1,5 GUN POWER NATION, Cerakote coyote tan, чохол чорний",
+"price": 14500,
+"cat": "158898857",
+"group": "630502",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_01.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_02.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_03.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_04.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_05.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_06.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_07.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg"
+],
+"presence": "order",
+"qty": 0
+},
+"3302298529": {
+"code": "6440-02CODG",
+"name": "Глушник MAMBA для АК калібр 5.45, різьба М24×1,5 GUN POWER NATION, Cerakote OD green, чохол чорний",
+"price": 14500,
+"cat": "158898857",
+"group": "630502",
+"slug": "url",
+"pics": [
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_08.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_01.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_02.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_03.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_04.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_05.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_06.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6440_07.jpg",
+"https://raw.githubusercontent.com/TSU-git3/tacticalshop-images/main/gpn/6400_09.jpg"
+],
+"presence": "order",
+"qty": 0
 }
 }
 }

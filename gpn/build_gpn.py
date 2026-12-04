@@ -37,6 +37,8 @@ def hp_name(name):
 
 
 def pic_urls(it):
+    if it['slug'] == 'url':   # full photo links (e.g. tacticalshop-images re-hosts, MAMBA 4 Dec 2026)
+        return list(it['pics'])
     if it['slug'] == '*':
         return ['https://images.prom.ua/' + p for p in it['pics']]
     return ['https://images.prom.ua/%s_%s' % (p, it['slug']) for p in it['pics']]
