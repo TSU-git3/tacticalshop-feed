@@ -1,9 +1,16 @@
-# Ballistic stock check 2026-12-04 07:50 Kyiv
+# Ballistic stock check 2026-12-04 11:50 Kyiv
 
 Codes: 261 · read: 261 · CSV: «!» 136, «+» 49, «-» 35 · buy prices known: 259
 
 ## Stock changes since last run
-none
+2000000148557 Зимові тактичні штани Tennier ECWCS Gen III L…, M/L: ['+', 23, 10999] → ['+', 24]
+2000000224817 Зимовий комплект Tennier ECWCS Gen III Level …, L/R: ['+', 2, 24599] → ['+', 1]
+2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 30, 1099] → ['+', 28]
+7700000022462 ESS ремінець страхувальний…, —: ['+', 11, 405] → ['+', 12]
+2000000223926 ESS Credence…, Mirrored Brass: ['+', 3, 5850] → ['+', 4]
+2000000203362 Балістичні окуляри Wiley X Saber Advanced, чо…, -: ['+', 4, 3780] → ['+', 5]
+2000000203324 Балістичні окуляри Wiley X Saber Advanced, ол…, -: ['+', 7, 4590] → ['+', 8]
+2000000181615 Зимовий військовий спальний мішок Carinthia D…, L: ['+', 8, 11199] → ['+', 9]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -33,7 +40,7 @@ b3-35 2000000197289 «Large Regular» Розпродано
 b3-35 2000000172354 «X-Large Regular» Розпродано
 b3-36 2000000050393 «Small Regular» Розпродано
 b3-36 2000000055312 «Large Long» Розпродано
-b3-36 2000000261195 «X-Large Long» Розпродано
+b3-36 2000000261195 «X-Large Long» В наявності: 1
 b3-37 2000000122991 «Small Long» Розпродано
 b3-37 2000000123073 «Medium Long» Розпродано
 b3-37 2000000123103 «X-Large Long» Розпродано
@@ -61,5 +68,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 44
 
-## Prom cabinet result (2026-12-04 07:51 Kyiv)
+## Prom cabinet result (2026-12-04 11:51 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
