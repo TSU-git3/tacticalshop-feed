@@ -1,21 +1,16 @@
-# Ballistic stock check 2026-12-05 15:50 Kyiv
+# Ballistic stock check 2026-12-05 19:49 Kyiv
 
-Codes: 261 · read: 261 · CSV: «!» 139, «+» 46, «-» 35 · buy prices known: 259
+Codes: 271 · read: 271 · CSV: «!» 141, «+» 50, «-» 39 · buy prices known: 269
 
 ## Stock changes since last run
-2000000123189 Зимова тактична куртка Tennier ECWCS Gen III …, S/L: ['+', 3, 13950] → ['-', 0]
-2000000144894 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 16, 13950] → ['+', 17]
-2000000182292 Зимовий комплект Tennier ECWCS Gen III Level …, S/R: ['-', 0, 23220] → ['+', 2]
-2000000182322 Зимовий комплект Tennier ECWCS Gen III Level …, L/R: ['+', 12, 23220] → ['+', 5]
-2000000182445 Зимовий комплект Tennier ECWCS Gen III Level …, L/L: ['-', 0, 23220] → ['+', 3]
-2000000246222 Зимовий комплект Tennier ECWCS Gen III Level …, XL/R: ['+', 4, 23220] → ['+', 2]
-2000000246239 Зимовий комплект Tennier ECWCS Gen III Level …, XL/L: ['+', 3, 23220] → ['+', 5]
-2000000252643 Зимовий тактичний комплект Carinthia MIG 4.0 …, XL: ['+', 6, 25875] → ['+', 5]
-2000000150406 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Short: ['+', 51, 1099] → ['+', 50]
-2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 28, 1099] → ['+', 27]
-2000000035437 ESS Rollbar APEL…, Smoke Gray: ['+', 28, 4275] → ['+', 27]
-2000000203416 Балістична маска Wiley X Spear, оправа Tan, 3…, -: ['+', 6, 6750] → ['+', 5]
-2000000008073 Зовнішній всепогодний чохол Gore-Tex Bivy Cam…, ACU: ['+', 44, 3590] → ['+', 43]
+2000000066059 Зимова тактична куртка Tennier ECWCS Gen III …, M/L: ['+', 13, 13999] → ['+', 12]
+2000000252643 Зимовий тактичний комплект Carinthia MIG 4.0 …, XL: ['+', 5, 25875] → ['+', 4]
+2000000222004 Зимова тактична куртка Tennier ECWCS Gen III …, S/R: ['+', 5, 14399] → ['+', 3]
+2000000242903 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 27, 1099] → ['+', 26]
+2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 27, 1099] → ['+', 26]
+2000000150420 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 51, 1099] → ['+', 52]
+2000000222288 ESS 5B Polarized…, Polarized Mirrored Gray: ['+', 4, 8325] → ['+', 3]
+2000000217789 Комплект термобілизни Rothco ECWCS Gen III Le…, M: ['+', 5, 5439] → ['+', 4]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -74,5 +69,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 43
 
-## Prom cabinet result (2026-12-05 15:51 Kyiv)
-CABINET ok · 3 variants · 1 changed · 2 already right · 2000000008073 avail+ready 44 > avail+ready 43
+## Prom cabinet result (2026-12-05 19:51 Kyiv)
+CABINET ok · 3 variants · 0 changed · 3 already right
