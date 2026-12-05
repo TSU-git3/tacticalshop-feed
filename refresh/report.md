@@ -1,21 +1,39 @@
-# Stock refresh 2026-12-05 11:28 (Kyiv) — SMALL check (in-stock items only)
+# Stock refresh 2026-12-05 15:29 (Kyiv) — BIG check
 
-- Offers: 1021; status counts: {'5': 319, '+': 452, '3': 249, '-': 1}
-- get_product lookups: 223; skipped as out of stock by sweep: 94
-- Changed since last run: 5
-- On MyDrop but out of stock (no size with stock): 136
-- Codes not found on MyDrop (written as out of stock «-»): 0
+- Offers: 1021; status counts: {'5': 319, '+': 446, '3': 255, '-': 1}
+- get_product lookups: 333; skipped as out of stock by sweep: 208
+- Changed since last run: 23
+- On MyDrop but out of stock (no size with stock): 288
+- Codes not found on MyDrop (written as out of stock «-»): 1
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
 - Sets with hidden parts (112): browser data 0.2 h old — used
 
 ## Changes
 
-- 1002-0123-00: + 2 → 3 None
-- 5702-0604-S: + 4 → + 3
-- 2812-0123-00: + 1 → 3 None
-- 3207-6370-00: + 13 → + 12
-- 2604-0211-00: + 12 → + 11
+- 2202-6331-00: + 424 → + 422
+- 1002-0122-00: + 25 → + 24
+- 111430-2-К: + 18 → + 16
+- 5702-0601-S: + 5 → + 4
+- 5702-0604-S: + 3 → + 2
+- 2321-0121-00: + 293 → + 291
+- 0803-0121-00: + 14 → + 13
+- 2201-0126-00: + 12 → + 11
+- 2302-0124-00: + 4 → + 2
+- 2305-0121-00: + 21 → + 20
+- 2306-0124-00: + 36 → + 35
+- 2606-0121-09: + 5 → + 4
+- 2803-0122-00: + 1 → 3 None
+- 2603-0211-00: + 4 → + 3
+- 2801-0211-00: + 25 → + 24
+- 3205-0110-00: + 1 → 3 None
+- 45006: + None → 3 None
+- 17044: + 1 → 3 None
+- 17044-2-К: + 1 → 3 None
+- 17047: + 6 → + 5
+- 17047-2-К: + 6 → + 5
+- 17053: + 6 → + 5
+- 45006-2-К: + None → 3 None
 
 ## Kits in stock from their parts (kits.json)
 
@@ -105,7 +123,6 @@
 - 17021: + 7
 - 17022: + 7
 - 17023: + 7
-- 45006: + (no number)
 - 45009: + (no number)
 - 55002: + 1
 - 66000: + 1
@@ -127,14 +144,12 @@
 - 81211-2-К: + 1
 - 17032: + 9
 - 17032-2-К: + 10
-- 17044: + 1
-- 17044-2-К: + 1
 - 17045: + 2
 - 17045-2-К: + 2
 - 17046: + 4
 - 17046-2-К: + 4
-- 17047: + 6
-- 17047-2-К: + 6
+- 17047: + 5
+- 17047-2-К: + 5
 - 17050: + 9
 - 17050-2-К: + 14
 - 17051: + 1
@@ -142,12 +157,11 @@
 - 17052-2-К: + 8
 - 17052: + 8
 - 17053-2-К: + 6
-- 17053: + 6
+- 17053: + 5
 - 17054-2-К: + 1
 - 17054: + 1
 - 17055-2-К: + 2
 - 17055: + 2
-- 45006-2-К: + (no number)
 - 66000-2-К: + 1
 - 55002-2-К: + 1
 - 45009-2-К: + (no number)
@@ -160,4 +174,4 @@
 
 ## Not found on MyDrop
 
-
+2808-0116-00
