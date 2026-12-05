@@ -40,7 +40,7 @@ TENNIER = r'tennier.*(level|layer|левел)\s*7|(level|layer|левел)\s*7.*
 CARINTHIA_MIG = r'(carinthia|карентія|карінтія).*mig\s*4'
 LISTINGS = {  # Ballistic page id -> (kind, model regex, colour)
     '14261': ('jacket', TENNIER, 'grey'), '16728': ('trousers', TENNIER, 'multicam'), '16856': ('trousers', TENNIER, 'grey'),
-    '23191': ('set', TENNIER, 'grey'), '16720': ('jacket', TENNIER, 'multicam'), '27130': ('set', TENNIER, 'coyote'),
+    '23191': ('set', TENNIER, 'grey'), '16720': ('jacket', TENNIER, 'multicam'), '27130': ('set', TENNIER, 'coyote'), '16717': ('set', TENNIER, 'multicam'),
     '27294': ('jacket', TENNIER, 'coyote'), '26345': ('set', CARINTHIA_MIG, 'olive'), '26425': ('jacket', CARINTHIA_MIG, 'multicam'),
     '27502': ('set', r'carinthia.*(slj|fjt|flame|вогнест|\bfr\b)', 'olive'),
     '29895': ('jacket', r'carinthia.*(slj|flame|вогнест|\bfr\b)', 'olive'),
