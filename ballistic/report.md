@@ -1,12 +1,19 @@
-# Ballistic stock check 2026-12-06 15:49 Kyiv
+# Ballistic stock check 2026-12-06 19:49 Kyiv
 
-Codes: 271 · read: 271 · CSV: «!» 140, «+» 50, «-» 40 · buy prices known: 269
+Codes: 271 · read: 271 · CSV: «!» 154, «+» 54, «-» 52 · buy prices known: 269
 
 ## Stock changes since last run
-2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 15, 13950] → ['+', 14]
-2000000144894 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 17, 13950] → ['+', 16]
-7700000022103 Howard Leight Impact Sport olive…, Olive: ['+', 4, 2925] → ['+', 3]
-2000000172200 Софтшел комплект Tennier ECWCS Gen III Level …, S/R: ['+', 9, 22199] → ['+', 8]
+2000000144917 Зимова тактична куртка Tennier ECWCS Gen III …, XL/L: ['+', 1, 13950] → ['-', 0]
+2000000148526 Зимові тактичні штани Tennier ECWCS Gen III L…, S/R: ['+', 28, 10999] → ['+', 27]
+2000000211206 Зимова тактична куртка Tennier ECWCS Gen III …, M/R: ['+', 7, 14399] → ['+', 6]
+7700000027771 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 266, 1099] → ['+', 265]
+2000000210391 Sordin Supreme Pro-X Slim…, Olive: ['+', 5, 14175] → ['+', 4]
+2000000172200 Софтшел комплект Tennier ECWCS Gen III Level …, S/R: ['+', 8, 22199] → ['+', 6]
+2000000181615 Зимовий військовий спальний мішок Carinthia D…, L: ['+', 9, 11199] → ['+', 8]
+2000000001302 Спальна система Modular Sleep System (MSS) AC…, ACU: ['+', 3, 18990] → ['+', 2]
+2000000249148 Плитоноска Agilite K-Zero SF Plate Carrier з …, Універсальний: ['+', 4, 20835] → ['-', 0]
+2000000249131 Плитоноска Agilite K19 Plate Carrier 3.0, мул…, M/L: ['+', 6, 16719] → ['+', 1]
+2000000245324 Задня панель для плитоноски Agilite Micro MAP…, Універсальний: ['+', 4, 9720] → ['-', 0]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -61,9 +68,9 @@ none
 none
 
 ## Prom cabinet targets (MSS variants, stock only — RUNBOOK step 5b)
-2000000001302 → variant 3295882177 of p2371063936: «Готово до відправки» 3
+2000000001302 → variant 3295882177 of p2371063936: «В наявності» 2
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 43
 
-## Prom cabinet result (2026-12-06 15:50 Kyiv)
-CABINET ok · 3 variants · 0 changed · 3 already right
+## Prom cabinet result (2026-12-06 19:50 Kyiv)
+CABINET ok · 3 variants · 1 changed · 2 already right · 2000000001302 avail+ready 3 > avail 2
