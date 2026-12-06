@@ -7,7 +7,8 @@ The scheduled task requires the owner's computer (Chrome open and signed in to b
 Braces (owner, 30 Oct 2026): «Оригінальні підтяжки ECWCS і PCU» — 5 colour pages (catalog keys braces-fg / -tan / -grey /
 -coyote / -black), 14 articles, one Prom variant group 612012 (switches Колір + Розмір). Selling price fixed at 1,099 ₴
 (catalog «price_fixed»; never below РРЦ). Coyote and black pages have only Regular — their other size buttons are
-«Схожа модель» links and return the same article (harmless). in_csv=false until the owner confirms the Excel import.
+«Схожа модель» links and return the same article (harmless). In prom/ballistic_stock.csv since 6 Dec 2026 (owner: «Add those to
+stock sync ASAP»): every size matched by Prom ID in «prom» (p3256114571 base Regular FG + v3256114572–584, all 14 rows).
 
 
 Thermal sets (owner, 23 Nov 2026): Rothco ECWCS Gen III Level II Mid-Weight (key thermo-rothco-l2, variant group 612033,
@@ -44,15 +45,14 @@ p3300815222) and FAST Elite 2 клас (mtac-25460, p3300815223) — one option 
 (crye-4605 multicam S/M/L/XL + crye-4605-coyote L, variant group 612035, p3300815224–228) and JPC 2.0 (crye-7354 M/L/XL,
 612036, p3300815229–231); Prom group «Плитоноски» 157907966. Imported 3 Dec 2026 and HIDDEN until SEO's names, texts and
 first-photo cards are in: product + listing «in_csv»: false, so they are read and go to ballistic.xml / state.json but NOT
-into prom/ballistic_stock.csv (a link row with Наявність publishes a hidden listing again). Set in_csv true only after SEO
-writes «published» in vault inbox/to_import. Price = РРЦ per option. The coyote page's size buttons return the same article
+into prom/ballistic_stock.csv (a link row with Наявність publishes a hidden listing again). SEO published them 3 Dec; in_csv true
+since 6 Dec 2026 (owner: «Add those to stock sync ASAP»). Price = РРЦ per option. The coyote page's size buttons return the same article
 (harmless). JPC 2.0 coyote 7700000023148 (size unknown on Ballistic) is not on Prom → shows under «not on Prom», expected.
 Not on Rozetka, not in market.py.
 
 Agilite (owner, 3 Dec 2026): plate carriers K-Zero SF (p3300851850) and K19 3.0 M/L (p3300851851, owner's price 16,719 =
 size price_fixed, RRP rounded to 9) + cummerbund (…852), Flank side-plate pouches (…853), Micro MAP back panel (…854),
-Pincer Multi-Caliber placard (…855); standalone listings, catalog keys agilite-*. Imported HIDDEN like the plate carriers above:
-in_csv false until SEO says published. Not on Rozetka, not in market.py.
+Pincer Multi-Caliber placard (…855); standalone listings, catalog keys agilite-*. Imported hidden, published by SEO 3 Dec; in_csv true since 6 Dec 2026. Not on Rozetka, not in market.py.
 
 ESS glasses (owner, 10–11 Nov 2026): 16 Ballistic pages (catalog keys ess-*), 17 articles, 17 Prom listings — since the ESS
 split of 15 Nov 2026 every article has its OWN listing (Код_товару = the Ballistic article, Ідентифікатор_товару BAL-<article>;

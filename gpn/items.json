@@ -1,6 +1,6 @@
 {
 "note": "GPN (GUN POWER NATION) tuning rows as they are on Prom (key = Prom ID): code, UA name, price, Prom group, presence and quantity from the Prom cabinet; photos from the shop's Prom feed (17 Nov); group = variant group. Every row has its own code on Prom since 27 Nov 2026 (gun-power.com.ua variation codes; 8569-01…06 and …-SPLASH are the shop's own) — no rows are held back.",
-"read": "2026-11-27 ~21:02 Kyiv: names, prices, groups, codes, presence and quantity from the Prom cabinet read-back after the code / stock fix import (codes = gun-power.com.ua variation codes, stock = the maker check of 27 Nov under the owner's 23 Nov rule). Photos: snapshot of 2026-11-17. | 2026-12-04 ~14:05 Kyiv: + MAMBA 6400 (AR) / 6440 (AK), 12 rows imported hidden (Prom IDs 3302298518–529), made to order 5 days, photos = tacticalshop-images/gpn links (slug \"url\").",
+"read": "2026-11-27 ~21:02 Kyiv: names, prices, groups, codes, presence and quantity from the Prom cabinet read-back after the code / stock fix import (codes = gun-power.com.ua variation codes, stock = the maker check of 27 Nov under the owner's 23 Nov rule). Photos: snapshot of 2026-11-17. | 2026-12-04 ~14:05 Kyiv: + MAMBA 6400 (AR) / 6440 (AK), 12 rows imported hidden (Prom IDs 3302298518–529), made to order 5 days, photos = tacticalshop-images/gpn links (slug \"url\"). | 2026-12-06 ~16:50 London: 9408-01ABLK moved from p3278202680 (deleted 28 Nov) to v3294555067 of p3278202684 (SEO re-created it 28 Nov; cabinet: «+» 5, 1,700 ₴).",
 "cats": {
 "110406874": [
 "Догляд за зброєю та тюнінг",
@@ -5798,7 +5798,7 @@
 "presence": "+",
 "qty": 5
 },
-"3278202680": {
+"3294555067": {
 "code": "9408-01ABLK",
 "name": "Перемикач вогню для АК GUN POWER NATION, анод чорний, v 1.0",
 "price": 1700,
