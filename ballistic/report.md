@@ -1,9 +1,15 @@
-# Ballistic stock check 2026-12-06 07:49 Kyiv
+# Ballistic stock check 2026-12-06 11:49 Kyiv
 
-Codes: 271 · read: 271 · CSV: «!» 141, «+» 50, «-» 39 · buy prices known: 269
+Codes: 271 · read: 271 · CSV: «!» 140, «+» 50, «-» 40 · buy prices known: 269
 
 ## Stock changes since last run
-none
+2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 16, 13950] → ['+', 15]
+2000000144900 Зимова тактична куртка Tennier ECWCS Gen III …, XL/R: ['+', 1, 13950] → ['-', 0]
+2000000148526 Зимові тактичні штани Tennier ECWCS Gen III L…, S/R: ['+', 29, 10999] → ['+', 28]
+2000000222004 Зимова тактична куртка Tennier ECWCS Gen III …, S/R: ['+', 3, 14399] → ['+', 2]
+7700000027771 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 267, 1099] → ['+', 266]
+2000000217796 Комплект термобілизни Rothco ECWCS Gen III Le…, XL: ['+', 7, 5439] → ['+', 6]
+2000000068046 Зимовий комплект Tennier ECWCS Gen III Level …, L/R: ['+', 5, 23769] → ['+', 4]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -62,5 +68,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 43
 
-## Prom cabinet result (2026-12-06 07:50 Kyiv)
+## Prom cabinet result (2026-12-06 11:50 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
