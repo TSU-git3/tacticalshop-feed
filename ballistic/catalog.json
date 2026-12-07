@@ -4983,6 +4983,384 @@
     }
    },
    "in_csv": true
+  },
+  "peltor-rangeguard": {
+   "url": "/aktyvnye-naushnyky-peltor-sport-rangeguard/",
+   "name_ua": "Активні навушники для стрільби 3M Peltor Sport RangeGuard, сірі, NRR 21 дБ, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuffs",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "7700000021618": {
+     "size": "Сірий",
+     "label": "Сірий",
+     "price": 3825,
+     "price_fixed": 3825,
+     "prom": [
+      {
+       "uid": "3305337931",
+       "ident": "BAL-7700000021618",
+       "code": "7700000021618",
+       "name_ru": "Активные наушники для стрельбы 3M Peltor Sport RangeGuard, серые, NRR 21 дБ, оригинал",
+       "name_uk": "Активні навушники для стрільби 3M Peltor Sport RangeGuard, сірі, NRR 21 дБ, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-sport-tac100": {
+   "url": "/aktyvnye-naushnyky-peltor-sport-tactical-100/",
+   "name_ua": "Активні навушники для стрільби 3M Peltor Sport Tactical 100, чорні, NRR 22 дБ, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuffs",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000027906": {
+     "size": "Чорний",
+     "label": "Чорний",
+     "price": 5175,
+     "price_fixed": 5175,
+     "prom": [
+      {
+       "uid": "3305337932",
+       "ident": "BAL-2000000027906",
+       "code": "2000000027906",
+       "name_ru": "Активные наушники для стрельбы 3M Peltor Sport Tactical 100, черные, NRR 22 дБ, оригинал",
+       "name_uk": "Активні навушники для стрільби 3M Peltor Sport Tactical 100, чорні, NRR 22 дБ, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-comtac-xpi": {
+   "url": "/aktyvnye-naushnyky-3m-peltor-comtac-xpi/",
+   "name_ua": "Активні тактичні навушники 3M Peltor ComTac XPI, олива, NRR 25 дБ, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuffs",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000025742": {
+     "size": "Olive",
+     "label": "Olive",
+     "price": 19800,
+     "price_fixed": 19800,
+     "prom": [
+      {
+       "uid": "3305337933",
+       "ident": "BAL-2000000025742",
+       "code": "2000000025742",
+       "name_ru": "Активные тактические наушники 3M Peltor ComTac XPI, олива, NRR 25 дБ, оригинал",
+       "name_uk": "Активні тактичні навушники 3M Peltor ComTac XPI, олива, NRR 25 дБ, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-comtac-vi-nib-hd": {
+   "url": "/aktyvnye-naushnyky-3m-peltor-comtac-vi-nib-hearing-defender/11977/",
+   "name_ua": "Активні тактичні навушники 3M Peltor ComTac VI NIB Hearing Defender, олива, NRR 23 дБ, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuffs",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000100050": {
+     "size": "Olive",
+     "label": "Olive",
+     "price": 37800,
+     "price_fixed": 37800,
+     "prom": [
+      {
+       "uid": "3305337934",
+       "ident": "BAL-2000000100050",
+       "code": "2000000100050",
+       "name_ru": "Активные тактические наушники 3M Peltor ComTac VI NIB Hearing Defender, олива, NRR 23 дБ, оригинал",
+       "name_uk": "Активні тактичні навушники 3M Peltor ComTac VI NIB Hearing Defender, олива, NRR 23 дБ, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-comtac-xpi-dual": {
+   "url": "/aktyvna-harnitura-3m-peltor-comtac-xpi-dual/",
+   "name_ua": "Активна тактична гарнітура 3M Peltor ComTac XPI Dual на 2 радіостанції, олива, NRR 25 дБ, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuffs",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000134017": {
+     "size": "Olive",
+     "label": "Olive",
+     "price": 58500,
+     "price_fixed": 58500,
+     "prom": [
+      {
+       "uid": "3305337935",
+       "ident": "BAL-2000000134017",
+       "code": "2000000134017",
+       "name_ru": "Активная тактическая гарнитура 3M Peltor ComTac XPI Dual на 2 рации, олива, NRR 25 дБ, оригинал",
+       "name_uk": "Активна тактична гарнітура 3M Peltor ComTac XPI Dual на 2 радіостанції, олива, NRR 25 дБ, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-comtac-viii-nato": {
+   "url": "/aktyvna-harnitura-3m-peltor-comtac-viii-nato/",
+   "name_ua": "Активна тактична гарнітура 3M Peltor ComTac VIII NATO J11, олива, SNR 29 дБ, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuffs",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000176161": {
+     "size": "Olive",
+     "label": "Olive",
+     "price": 30150,
+     "price_fixed": 30150,
+     "prom": [
+      {
+       "uid": "3305337936",
+       "ident": "BAL-2000000176161",
+       "code": "2000000176161",
+       "name_ru": "Активная тактическая гарнитура 3M Peltor ComTac VIII NATO J11, олива, SNR 29 дБ, оригинал",
+       "name_uk": "Активна тактична гарнітура 3M Peltor ComTac VIII NATO J11, олива, SNR 29 дБ, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-comtac-v-dual": {
+   "url": "/aktyvna-harnitura-3m-peltor-comtac-v-dual/24568/",
+   "name_ua": "Активна тактична гарнітура 3M Peltor ComTac V Dual на 2 радіостанції, олива, NRR 20 дБ, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuffs",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000195124": {
+     "size": "Olive",
+     "label": "Olive",
+     "price": 38250,
+     "price_fixed": 38250,
+     "prom": [
+      {
+       "uid": "3305337937",
+       "ident": "BAL-2000000195124",
+       "code": "2000000195124",
+       "name_ru": "Активная тактическая гарнитура 3M Peltor ComTac V Dual на 2 рации, олива, NRR 20 дБ, оригинал",
+       "name_uk": "Активна тактична гарнітура 3M Peltor ComTac V Dual на 2 радіостанції, олива, NRR 20 дБ, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-comtac-vi-j11": {
+   "url": "/aktyvna-harnitura-3m-peltor-comtac-vi-peltor/",
+   "name_ua": "Активна тактична гарнітура 3M Peltor ComTac VI NIB, роз'єм PELTOR J11, олива, NRR 20 дБ, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuffs",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000217857": {
+     "size": "Olive",
+     "label": "Olive",
+     "price": 57600,
+     "price_fixed": 57600,
+     "prom": [
+      {
+       "uid": "3305337938",
+       "ident": "BAL-2000000217857",
+       "code": "2000000217857",
+       "name_ru": "Активная тактическая гарнитура 3M Peltor ComTac VI NIB, разъём PELTOR J11, олива, NRR 20 дБ, оригинал",
+       "name_uk": "Активна тактична гарнітура 3M Peltor ComTac VI NIB, роз'єм PELTOR J11, олива, NRR 20 дБ, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-ptt-nato": {
+   "url": "/knopka-ptt-peltor-pod-radyostantsyy-nato-prc-mbitr/",
+   "name_ua": "Кнопка PTT 3M Peltor FL5601-02 для радіостанцій NATO (PRC / MBITR), оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuff-accessories",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "7700000021694": {
+     "size": "Чорний",
+     "label": "Чорний",
+     "price": 4050,
+     "price_fixed": 4050,
+     "prom": [
+      {
+       "uid": "3305337939",
+       "ident": "BAL-7700000021694",
+       "code": "7700000021694",
+       "name_ru": "Кнопка PTT 3M Peltor FL5601-02 для радиостанций NATO (PRC / MBITR), оригинал",
+       "name_uk": "Кнопка PTT 3M Peltor FL5601-02 для радіостанцій NATO (PRC / MBITR), оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-ptt-fl5063": {
+   "url": "/knopka-ptt-3m-peltor-fl5063-02-pid-motorola-mototrbo-do-harnitury-peltor/",
+   "name_ua": "Кнопка PTT 3M Peltor FL5063-02 для радіостанцій Motorola Mototrbo DP4400 / DP4600 / DP4800, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuff-accessories",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000248226": {
+     "size": "Чорний",
+     "label": "Чорний",
+     "price": 11250,
+     "price_fixed": 11250,
+     "prom": [
+      {
+       "uid": "3305337940",
+       "ident": "BAL-2000000248226",
+       "code": "2000000248226",
+       "name_ru": "Кнопка PTT 3M Peltor FL5063-02 для радиостанций Motorola Mototrbo DP4400 / DP4600 / DP4800, оригинал",
+       "name_uk": "Кнопка PTT 3M Peltor FL5063-02 для радіостанцій Motorola Mototrbo DP4400 / DP4600 / DP4800, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-ptt-fl5000": {
+   "url": "/knopka-ptt-3m-peltor-fl5000-dlia-radiostantsii-motorola-r7/",
+   "name_ua": "Кнопка PTT 3M Peltor FL5000 для радіостанцій Motorola R7 / MXP600, роз'єм J11 NATO, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuff-accessories",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000255019": {
+     "size": "Чорний",
+     "label": "Чорний",
+     "price": 33075,
+     "price_fixed": 33075,
+     "prom": [
+      {
+       "uid": "3305337941",
+       "ident": "BAL-2000000255019",
+       "code": "2000000255019",
+       "name_ru": "Кнопка PTT 3M Peltor FL5000 для радиостанций Motorola R7 / MXP600, разъём J11 NATO, оригинал",
+       "name_uk": "Кнопка PTT 3M Peltor FL5000 для радіостанцій Motorola R7 / MXP600, роз'єм J11 NATO, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-headband-mic-mount": {
+   "url": "/element-kreplenyia-oholovia-dlia-naushnykov-peltor-comtac-swattac/",
+   "name_ua": "Вузол кріплення оголів'я з посадкою під мікрофон для навушників Peltor ComTac / SwatTac, 3M Peltor, 1 шт",
+   "brand": "3M Peltor",
+   "line": "earmuff-accessories",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "7700000021533": {
+     "size": "Чорний",
+     "label": "Чорний",
+     "price": 135,
+     "price_fixed": 135,
+     "prom": [
+      {
+       "uid": "3305337942",
+       "ident": "BAL-7700000021533",
+       "code": "7700000021533",
+       "name_ru": "Узел крепления оголовья с посадкой под микрофон для наушников Peltor ComTac / SwatTac, 3M Peltor, 1 шт",
+       "name_uk": "Вузол кріплення оголів'я з посадкою під мікрофон для навушників Peltor ComTac / SwatTac, 3M Peltor, 1 шт",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-mic-clip-a44": {
+   "url": "/element-kreplenyia-oholovia-peltor-comtac-swattac-dlia-mykrofona/",
+   "name_ua": "Кріплення мікрофона на оголів'я навушників Peltor ComTac, XP, XPI, SwatTac, 3M Peltor A44-F/1, 1 шт",
+   "brand": "3M Peltor",
+   "line": "earmuff-accessories",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000010847": {
+     "size": "Чорний",
+     "label": "Чорний",
+     "price": 450,
+     "price_fixed": 450,
+     "prom": [
+      {
+       "uid": "3305337943",
+       "ident": "BAL-2000000010847",
+       "code": "2000000010847",
+       "name_ru": "Крепление микрофона на оголовье наушников Peltor ComTac, XP, XPI, SwatTac, 3M Peltor A44-F/1, 1 шт",
+       "name_uk": "Кріплення мікрофона на оголів'я навушників Peltor ComTac, XP, XPI, SwatTac, 3M Peltor A44-F/1, 1 шт",
+       "in_csv": false
+      }
+     ]
+    }
+   }
+  },
+  "peltor-headband-pad-f09": {
+   "url": "/humova-nakladka-na-oholivia-dlia-navushnykiv-3m-peltor/",
+   "name_ua": "Гумова накладка на оголів'я навушників і гарнітур Peltor ComTac, 3M Peltor F09, оригінал",
+   "brand": "3M Peltor",
+   "line": "earmuff-accessories",
+   "vg": null,
+   "in_csv": false,
+   "pics": [],
+   "sizes": {
+    "2000000214146": {
+     "size": "Чорний",
+     "label": "Чорний",
+     "price": 180,
+     "price_fixed": 180,
+     "prom": [
+      {
+       "uid": "3305337944",
+       "ident": "BAL-2000000214146",
+       "code": "2000000214146",
+       "name_ru": "Резиновая накладка на оголовье наушников и гарнитур Peltor ComTac, 3M Peltor F09, оригинал",
+       "name_uk": "Гумова накладка на оголів'я навушників і гарнітур Peltor ComTac, 3M Peltor F09, оригінал",
+       "in_csv": false
+      }
+     ]
+    }
+   }
   }
  }
 }

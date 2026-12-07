@@ -73,6 +73,17 @@ show under «not on Prom», expected); the Tacti-Grip page also shows black 2000
 Pro-X Neckband and M32 PLUS are one page each with swatches. In ballistic.xml since 14 Nov 2026, not in Rozetka. One-row link test: p3270707847
 (Razor Slim FDE), pushed 11 Nov 2026 ~15:00 Kyiv, passed (Prom 16:05 London: 90 of 90, no duplicate); all 24 in the CSV since 11 Nov 2026 19:08 Kyiv.
 
+3M Peltor (owner, 7 Dec 2026: «add all 3M Peltor active earmuffs and accessories», then «Add stock sync»): 14 Ballistic pages,
+one article each (catalog keys peltor-*; «line» earmuffs / earmuff-accessories), 14 Prom listings p3305337931–944 (Код_товару =
+the Ballistic article, Ідентифікатор_товару BAL-<article>). Headsets / earmuffs in the new Prom group «3M Peltor» g159475858,
+PTT buttons and parts in «Аксесуари для активних навушників» 110359816. Imported 7 Dec 2026 and HIDDEN until SEO's names, texts
+and first-photo cards are in: product + listing «in_csv»: false (read, in state.json and ballistic.xml, NOT in
+prom/ballistic_stock.csv — a link row with Наявність publishes a hidden listing again). When SEO says they are published: set
+in_csv true on the product and its «prom» listing, `python3 ballistic/build_ballistic.py csv`, push outside a stock window.
+Selling price = РРЦ (price_fixed = РРЦ at import; ESS rule of 15 Nov 2026). Not in market.py, not in Rozetka. Left off on
+purpose (only reported if they ever appear): Sport Tactical 500 and the M171/2 windshield (Ballistic shows one price and no
+РРЦ), ComTac III Dual Neckband (1 piece on 7 Dec).
+
 Schedule (owner, 25 Oct 2026: same time frame as the Kiborg/Militex checks): starts 03:35, 07:35, 11:35, 15:35, 19:35,
 23:35 Kyiv — 8 minutes after the Kiborg BIG/SMALL start (xx:27), which usually pushes by ~xx:30 — and MUST be pushed by
 04:00, 08:00, 12:00, 16:00, 20:00, 00:00 (the same delivery times as Kiborg). If the push is rejected, follow step 6
