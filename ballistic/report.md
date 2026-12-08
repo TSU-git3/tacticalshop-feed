@@ -1,16 +1,10 @@
-# Ballistic stock check 2026-12-08 03:51 Kyiv
+# Ballistic stock check 2026-12-08 07:50 Kyiv
 
 Codes: 285 · read: 285 · CSV: «!» 154, «+» 56, «-» 50 · buy prices known: 283
 
 ## Stock changes since last run
-2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 10, 13950] → ['+', 9]
-2000000148526 Зимові тактичні штани Tennier ECWCS Gen III L…, S/R: ['+', 26, 10999] → ['+', 24]
-2000000242903 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 24, 1099] → ['+', 23]
-2000000150406 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Short: ['+', 50, 1099] → ['+', 48]
-2000000049984 ESS Crossbow Suppressor 2X…, 2 лінзи: ['+', 6, 5850] → ['+', 5]
-2000000223926 ESS Credence…, Mirrored Brass: ['+', 4, 5850] → ['+', 3]
-2000000204635 Earmor M32 PLUS…, Foliage Green: ['+', 4, 3555] → ['+', 3]
-7700000021533 Вузол кріплення оголів'я з посадкою під мікро…, Чорний: ['+', 8, 135] → ['+', 4]
+2000000181615 Зимовий військовий спальний мішок Carinthia D…, L: ['+', 8, 11199] → ['+', 7]
+7700000021533 Вузол кріплення оголів'я з посадкою під мікро…, Чорний: ['+', 4, 135] → ['+', 8]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -72,5 +66,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 43
 
-## Prom cabinet result (2026-12-08 03:52 Kyiv)
+## Prom cabinet result (2026-12-08 07:51 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
