@@ -1,10 +1,19 @@
-# Ballistic stock check 2026-12-08 07:50 Kyiv
+# Ballistic stock check 2026-12-08 11:51 Kyiv
 
 Codes: 285 · read: 285 · CSV: «!» 154, «+» 56, «-» 50 · buy prices known: 283
 
 ## Stock changes since last run
-2000000181615 Зимовий військовий спальний мішок Carinthia D…, L: ['+', 8, 11199] → ['+', 7]
-7700000021533 Вузол кріплення оголів'я з посадкою під мікро…, Чорний: ['+', 4, 135] → ['+', 8]
+2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 9, 13950] → ['+', 6]
+2000000182322 Зимовий комплект Tennier ECWCS Gen III Level …, L/R: ['+', 7, 23220] → ['+', 11]
+2000000065489 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 13, 13999] → ['+', 12]
+2000000238562 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Short: ['+', 26, 1099] → ['+', 25]
+2000000242903 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 23, 1099] → ['+', 22]
+2000000150420 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 49, 1099] → ['+', 48]
+2000000033532 Walker's Razor Slim…, Чорний: ['+', 7, 3600] → ['+', 6]
+7700000022103 Howard Leight Impact Sport olive…, Olive: ['+', 2, 2925] → ['+', 1]
+2000000244730 Earmor M32 PLUS…, Coyote Brown: ['+', 5, 3555] → ['+', 4]
+2000000249469 Софтшел штани ECWCS Gen III Level 5 Soft Shel…, S/S: ['+', 15, 4500] → ['+', 14]
+2000000174075 Мембранна куртка ECWCS Gen II Level 6 Gore-Te…, M/R: ['+', 14, 6750] → ['+', 13]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -66,5 +75,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 43
 
-## Prom cabinet result (2026-12-08 07:51 Kyiv)
+## Prom cabinet result (2026-12-08 11:52 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
