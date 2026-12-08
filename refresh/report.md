@@ -1,43 +1,20 @@
-# Stock refresh 2026-12-08 19:32 (Kyiv) — SMALL check (in-stock items only)
+# Stock refresh 2026-12-08 23:33 (Kyiv) — BIG check
 
-- Offers: 1021; status counts: {'5': 325, '+': 428, '3': 266, '-': 2}
-- get_product lookups: 215; skipped as out of stock by sweep: 86
-- Changed since last run: 24
-- On MyDrop but out of stock (no size with stock): 126
-- Codes not found on MyDrop (written as out of stock «-»): 0
+- Offers: 1021; status counts: {'5': 323, '+': 432, '3': 263, '-': 3}
+- get_product lookups: 332; skipped as out of stock by sweep: 208
+- Changed since last run: 0
+- On MyDrop but out of stock (no size with stock): 284
+- Codes not found on MyDrop (written as out of stock «-»): 2
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
 - Sets with hidden parts (112): browser data 0.3 h old — used
 
 ## Changes
 
-- 20200-ДЛ: + None → 5 None
-- 0802-0121-L: + 4 → + 3
-- 2405-0101-M: + 5 → + 4
-- 2404-0101-M: + 22 → + 21
-- 1002-0121-00: + 21 → + 20
-- 111530-2-К: + 37 → + 22
-- 2321-0121-00: + 265 → + 261
-- 2302-0121-00: + 40 → + 39
-- 2306-0121-00: + 16 → + 15
-- 111430: + 7 → + 6
-- 2606-0214-11: + 20 → + 18
-- 2803-0121-00: + 9 → + 8
-- 0302-0124-00: + 26 → + 51
-- 0305-0122-00: + 5 → + 4
-- 1025: + 5 → + 4
-- 3008-L: + 4 → + 3
-- 4104: + 5 → + 4
-- 17012: + 7 → + 6
-- 17013: + 7 → + 6
-- 17014: + 7 → + 6
-- 17016: + 7 → + 6
-- 17032: + 7 → + 6
-- 17050: + 7 → + 6
-- 17052: + 7 → + 6
 
 ## Kits in stock from their parts (kits.json)
 
+- 1028: + (no number)
 - 1025: + 4
 - 82001: + 3
 - 82002: + 4
@@ -169,4 +146,4 @@
 
 ## Not found on MyDrop
 
-
+2808-0116-00 1012
