@@ -1,10 +1,10 @@
-# Stock refresh 2026-12-08 23:33 (Kyiv) — BIG check
+# Stock refresh 2026-12-09 03:32 (Kyiv) — SMALL check (in-stock items only)
 
-- Offers: 1021; status counts: {'5': 323, '+': 432, '3': 263, '-': 3}
-- get_product lookups: 332; skipped as out of stock by sweep: 208
+- Offers: 1021; status counts: {'5': 324, '+': 431, '3': 264, '-': 2}
+- get_product lookups: 217; skipped as out of stock by sweep: 87
 - Changed since last run: 0
-- On MyDrop but out of stock (no size with stock): 284
-- Codes not found on MyDrop (written as out of stock «-»): 2
+- On MyDrop but out of stock (no size with stock): 128
+- Codes not found on MyDrop (written as out of stock «-»): 0
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
 - Sets with hidden parts (112): browser data 0.3 h old — used
@@ -146,4 +146,4 @@
 
 ## Not found on MyDrop
 
-2808-0116-00 1012
+
