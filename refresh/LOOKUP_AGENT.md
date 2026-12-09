@@ -10,6 +10,7 @@ Repo root: the directory that contains `refresh/`. Your batch number is N.
    {"pid":"4172414","sku":"<the result's own sku, exactly>","drop":7725,"sizes":[["1004-0101-M-L",5]]}
    - drop = the result's `drop_price` as a number (the shop's buy price; owner, 14 Nov 2026: it goes into the feed). Leave the key out if the result has no drop price.
    - sizes = every entry of the result's `sizes` list as [sku, stock]; [] if the list is empty.
+   - A size whose sku is null or empty: write ["id:<its size_id>", stock, "<its title>"] instead, e.g. ["id:19691780",5,"Хвойний ліс -"]. Never guess a sku for it from the title.
    - stock = the number as given, or the exact text with surrounding spaces trimmed («В наявності», «Очікується надходження»).
    - Copy every sku exactly as given. Never copy descriptions, retail or wholesale prices, or size charts.
    - A call that still fails: {"pid":"<id>","error":"<short reason>"}.

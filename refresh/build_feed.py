@@ -46,6 +46,10 @@ WEB_STATE_PATH = os.path.join(ROOT, 'web_parts_state.json')
 WEB_MAX_AGE_H = 8
 EXTRA_PIDS = sorted(set(EXTRA_PARTS.values()))
 PARTS_STATE_PATH = os.path.join(ROOT, 'kit_parts_state.json')
+try:      # hand-checked MyDrop sizes without an article -> our code (owner, 9 Dec 2026)
+    SKU_ALIAS = json.load(open(os.path.join(ROOT, 'sku_alias.json'), encoding='utf-8'))['alias']
+except (OSError, ValueError, KeyError):
+    SKU_ALIAS = {}
 
 
 TITLES_PATH = os.path.join(ROOT, 'mydrop_titles.json')
@@ -257,6 +261,7 @@ def build():
     out_pids = set(todo['out_of_stock_by_sweep'])
     small = todo.get('mode') == 'small' 
     sizes = {}            # sku -> (stock, pid)
+    nosku = []            # MyDrop sizes with an empty sku: (pid, 'id:<size_id>' or '', title, stock)
     looked = set()
     lookup_drops = {}
     raw = os.path.join(ROOT, 'stock_raw.jsonl')
@@ -272,14 +277,31 @@ def build():
             PIDS.setdefault('parent', {})
             if str(d['sku']).strip() in PRODUCTS:
                 PIDS['parent'][str(d['sku']).strip()] = str(d['pid'])
-        for sku, stock in d['sizes']:
-            sizes[str(sku).strip()] = (stock, str(d['pid']))
+        for s in d['sizes']:
+            sku, stock = s[0], s[1]
+            sku = '' if sku is None else str(sku).strip()
+            if not sku or sku in ('None', 'null') or sku.startswith('id:'):
+                # MyDrop size without an article (LOOKUP_AGENT.md writes it as "id:<size_id>")
+                nosku.append((str(d['pid']), sku if sku.startswith('id:') else '', s[2] if len(s) > 2 else '', stock))
+                continue
+            sizes[sku] = (stock, str(d['pid']))
     need = set(todo['todo'])
     missing = need - looked
     if len(missing) > 0.1 * max(1, len(need)):
         sys.exit(f'ABORT: only {len(need) - len(missing)} of {len(need)} products looked up — stock.xml NOT changed. Missing ids: {sorted(missing)[:50]}')
     cmap = PIDS.get('map', {})
     pmap = PIDS.get('parent', {})
+    # MyDrop sizes that lost their article: only hand-checked size ids in refresh/sku_alias.json count (owner, 9 Dec 2026);
+    # never matched by title. Everything else is listed in report.md for the owner.
+    alias_used, nosku_open = [], []
+    for pid, sid, title, stock in nosku:
+        a = SKU_ALIAS.get(sid) if sid else None
+        if a and a.get('pid') == pid and a.get('code') in PRODUCTS and a['code'] not in sizes:
+            sizes[a['code']] = (stock, pid)
+            alias_used.append((a['code'], pid, sid, title, stock))
+        else:
+            nosku_open.append((pid, sid, title, stock))
+    gone = sorted(c for c in PRODUCTS if c not in KITS and c not in sizes and cmap.get(c) in looked)
     prev = {}
     try:
         prev = json.load(open(os.path.join(ROOT, 'last_state.json'), encoding='utf-8'))
@@ -342,8 +364,16 @@ def build():
            f'- Codes not found on MyDrop (written as out of stock «-»): {len(unmapped)}',
            f'- Product ids dropped from the list (matched none of our codes): {len(dropped)}',
            f'- Owner price overrides applied (refresh/price_override.json): {sum(c in PRODUCTS for c in PRICE_OVERRIDE)} of {len(PRICE_OVERRIDE)}',
-           web_line(), '',
+           web_line(),
+           f'- MyDrop sizes without an article (sku empty): {len(alias_used) + len(nosku_open)} — '
+           f'{len(alias_used)} matched by refresh/sku_alias.json, {len(nosku_open)} NOT matched; '
+           f'our codes missing from their looked-up MyDrop product (written as made to order): {len(gone)}', '',
            '## Changes', ''] + [f'- {c}: {a[0]} {a[1]} → {b[0]} {b[1]}' for c, a, b in changes[:300]] + \
+          ['', '## MyDrop sizes without an article (sku empty) — tell the owner about every NOT matched line', ''] + \
+          [f'- matched: {c} ← product {p}, size {s} «{t}», stock {st}' for c, p, s, t, st in alias_used] + \
+          [f'- **NOT matched: product {p}, size {s or "(no id)"} «{t}», stock {st}**' for p, s, t, st in nosku_open] + \
+          ['', '## Our codes missing from their looked-up MyDrop product (written as made to order) — tell the owner', ''] + \
+          [f'- **{c}** (product {cmap.get(c)})' for c in gone] + \
           ['', '## Kits in stock from their parts (kits.json)', ''] + kit_lines + \
           ['', '## Name check — listing type vs MyDrop title (fix any line in bold before it sells)', ''] + name_check(cmap, pmap) + \
           ['', '## Not found on MyDrop', '', ' '.join(unmapped)]
@@ -573,7 +603,10 @@ def write_xml(result):
         if a == '+':
             avail, status = 'true', 'в наявності'
         elif a.isdigit():
-            avail, status, q = 'true', f'під замовлення {a} дн.', None
+            # quantity 0: HugeProfit keeps the last quantity when the tag is missing, so made-to-order items showed
+            # phantom stock there (found 8 Dec 2026: 161 codes / 237 units); owner 20 Oct: made to order = out of
+            # stock in HugeProfit; owner 9 Dec: «Fix what has to be fixed». Prom is not affected (prom_stock.csv).
+            avail, status, q = 'true', f'під замовлення {a} дн.', 0
         else:
             avail, status, q = 'false', 'немає в наявності', 0
         uid = umap.get(code, {}).get('uid', '')

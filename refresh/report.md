@@ -1,15 +1,28 @@
-# Stock refresh 2026-12-09 19:32 (Kyiv) — SMALL check (in-stock items only)
+# Stock refresh 2026-12-09 21:51 (Kyiv) — manual run in chat: 3 products re-read (MyDrop sizes without an article)
 
-- Offers: 1021; status counts: {'5': 325, '+': 420, '3': 274, '-': 2}
-- get_product lookups: 220; skipped as out of stock by sweep: 87
-- Changed since last run: 0
-- On MyDrop but out of stock (no size with stock): 129
+- Offers: 1021; status counts: {'5': 323, '+': 423, '3': 273, '-': 2}
+- get_product lookups: 3; skipped as out of stock by sweep: 0
+- Changed since last run: 3
+- On MyDrop but out of stock (no size with stock): 0
 - Codes not found on MyDrop (written as out of stock «-»): 0
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
-- Sets with hidden parts (112): browser data 0.3 h old — used
+- Sets with hidden parts (112): browser data 2.6 h old — used
+- MyDrop sizes without an article (sku empty): 3 — 3 matched by refresh/sku_alias.json, 0 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 0
 
 ## Changes
+
+- 20225-М-О: 5 None → + 1
+- 20610-ХЛ: 5 None → + 5
+- 0308-0121-00: 3 None → + 14
+
+## MyDrop sizes without an article (sku empty) — tell the owner about every NOT matched line
+
+- matched: 0308-0121-00 ← product 702077, size id:19691773 «Мультикам», stock 14
+- matched: 20610-ХЛ ← product 1896725, size id:19691780 «Хвойний ліс -», stock 5
+- matched: 20225-М-О ← product 4126211, size id:19691787 «Мультикам -», stock 1
+
+## Our codes missing from their looked-up MyDrop product (written as made to order) — tell the owner
 
 
 ## Kits in stock from their parts (kits.json)

@@ -1,0 +1,8 @@
+{
+"_note": "MyDrop sizes that lost their article (sku null) -> our code. Key = 'id:<MyDrop size_id>' as written by LOOKUP_AGENT.md. Used by build_feed.py build only when the look-up of that exact MyDrop product returns this size_id and our code is not among its skus. Only sizes checked by hand (title + product + stock) with the owner's OK; never add an entry from a scheduled run. Remove an entry once MyDrop shows the article again.",
+"alias": {
+"id:19691773": {"code": "0308-0121-00", "pid": "702077", "title": "Мультикам", "checked": "9 Dec 2026 ~22:00 Kyiv: single-size product, product sku 0308-0121-00, stock 14; owner 9 Dec «Fix what has to be fixed»"},
+"id:19691780": {"code": "20610-ХЛ", "pid": "1896725", "title": "Хвойний ліс -", "checked": "8 + 9 Dec 2026: 20610 product, the only Хвойний ліс size, stock 5; owner 9 Dec «Fix what has to be fixed»"},
+"id:19691787": {"code": "20225-М-О", "pid": "4126211", "title": "Мультикам -", "checked": "8 + 9 Dec 2026: 20225-О product, the only Мультикам size, stock 1; owner 9 Dec «Fix what has to be fixed»"}
+}
+}
