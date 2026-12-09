@@ -168,3 +168,12 @@ Outputs (same data):
   its stock goes through step 5b. Never add a «prom» listing with in_csv true for such a variant.
 - `ballistic/uid_map.json` = article → Prom Унікальний_ідентифікатор; filled from the owner's export after the first import.
 - **Buy prices (owner, 14 Nov 2026 — replaces «no partner prices in this repo»):** the owner wants his buy price (собівартість) in the HugeProfit XMLs and chose to publish it in this public repo. The collector reads the price shown before «РРЦ» (or the single price on pages without РРЦ) as the 6th field of each line; `build` keeps it in `ballistic/cost.json` (an article not read keeps its last value) and `ballistic.xml` carries it as `<netprice>` when it is below the selling price. Still nothing else private: no account data, no order data.
+
+Pouches (owner, 9 Dec 2026: «add more pouches … GiG, M-Tac, Balak Wear, ataka, agilite … at least 3 in stock»): 76 Ballistic
+pages (catalog keys pouch-<Ballistic page id>, line «pouches»), 91 articles — regular pouches and the medical (tourniquet /
+IFAK) pouches. Colours of one model are ONE Prom listing with the «Колір» switch (variant groups 612038–612048); colours are
+the swatches of the page (sizes keyed by article, size = colour word). Prom IDs p3309064765–855 (size «prom» uid). Price =
+RRP per article. Imported 9 Dec 2026 and HIDDEN until SEO's names, texts and first-photo cards are in: product + listing
+«in_csv»: false (read, in state.json, NOT in prom/ballistic_stock.csv; a link row with Наявність would publish them again).
+in_xml false. Not on Rozetka, not in market.py. When SEO publishes: set in_csv true on the product and every «prom» listing,
+run `python3 ballistic/build_ballistic.py csv`, push outside a stock window.
