@@ -1,13 +1,13 @@
-# Stock refresh 2026-12-09 07:32 (Kyiv) — BIG check
+# Stock refresh 2026-12-09 11:32 (Kyiv) — SMALL check (in-stock items only)
 
-- Offers: 1021; status counts: {'5': 324, '+': 431, '3': 264, '-': 2}
-- get_product lookups: 332; skipped as out of stock by sweep: 208
+- Offers: 1021; status counts: {'5': 324, '+': 369, '3': 326, '-': 2}
+- get_product lookups: 216; skipped as out of stock by sweep: 50
 - Changed since last run: 0
-- On MyDrop but out of stock (no size with stock): 287
-- Codes not found on MyDrop (written as out of stock «-»): 2
+- On MyDrop but out of stock (no size with stock): 90
+- Codes not found on MyDrop (written as out of stock «-»): 0
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
-- Sets with hidden parts (112): browser data 4.3 h old — used
+- Sets with hidden parts (112): browser data 8.3 h old — STALE (over 8 h), sets kept made to order — is the owner's computer on?
 
 ## Changes
 
@@ -16,7 +16,7 @@
 
 - 1028: + (no number)
 - 1025: + 4
-- 82001: + 3
+- 82001: + 2
 - 82002: + 4
 - 82003: + 4
 - 82004: + 4
@@ -35,18 +35,17 @@
 - 3011-M: + 4
 - 3008-L: + 3
 - 3011-L: + 4
-- 3006-M: + 1
 - 8037: + (no number)
 - 4088-М: + 1
 - 4088-П: + 1
 - 4088-Х: + 1
 - 4088-К: + 1
 - 4088-Ч: + 1
-- 82004-2-К: + 2
-- 82001-2-К: + 2
-- 82002-2-К: + 2
-- 82003-2-К: + 2
-- 82007-2-К: + 2
+- 82004-2-К: + 1
+- 82001-2-К: + 1
+- 82002-2-К: + 1
+- 82003-2-К: + 1
+- 82007-2-К: + 1
 - 86000-2-К: + 3
 - 86001-2-К: + 3
 - 89000-2-К: + 3
@@ -67,7 +66,7 @@
 - 17031-2-К: + 2
 - 17031: + 1
 - 17034: + 4
-- 17034-2-К: + 2
+- 17034-2-К: + 1
 - 17035-2-К: + 1
 - 17037: + 1
 - 17040: + 1
@@ -80,65 +79,6 @@
 - 17057-2-К: + 6
 - 17057: + 3
 - 17056-2-К: + 2
-- 17001: + 1
-- 17007: + 1
-- 17006: + 3
-- 17005: + 5
-- 17010: + 2
-- 17012: + 6
-- 17013: + 6
-- 17014: + 6
-- 17016: + 6
-- 17018: + 3
-- 17019: + 3
-- 17020: + 3
-- 17021: + 7
-- 17022: + 7
-- 17023: + 7
-- 45009: + (no number)
-- 55002: + 1
-- 66000: + 1
-- 85002: + (no number)
-- 85003: + (no number)
-- 85004: + (no number)
-- 17014-2-К: + 12
-- 17013-2-К: + 10
-- 17001-2-К: + 1
-- 17012-2-К: + 8
-- 17026-2-К: + 3
-- 17011-2-К: + 11
-- 17008-2-К: + 11
-- 17024-2-К: + 5
-- 17016-2-К: + 13
-- 17010-2-К: + 2
-- 17029-2-К: + 2
-- 17009-2-К: + 2
-- 17027-2-К: + 2
-- 17032: + 6
-- 17032-2-К: + 10
-- 17045: + 2
-- 17045-2-К: + 2
-- 17046: + 3
-- 17046-2-К: + 3
-- 17047: + 6
-- 17047-2-К: + 6
-- 17050: + 6
-- 17050-2-К: + 13
-- 17051: + 1
-- 17051-2-К: + 2
-- 17052-2-К: + 8
-- 17052: + 6
-- 17053-2-К: + 6
-- 17053: + 6
-- 17054-2-К: + 1
-- 17054: + 1
-- 17055-2-К: + 2
-- 17055: + 2
-- 66000-2-К: + 1
-- 55002-2-К: + 1
-- 45009-2-К: + (no number)
-- 18000: + 2
-- 18000-2-К: + 4
 
 ## Name check — listing type vs MyDrop title (fix any line in bold before it sells)
 
@@ -146,4 +86,4 @@
 
 ## Not found on MyDrop
 
-2808-0116-00 1012
+
