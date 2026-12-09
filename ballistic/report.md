@@ -1,25 +1,9 @@
-# Ballistic stock check 2026-12-08 19:50 Kyiv
+# Ballistic stock check 2026-12-09 03:50 Kyiv
 
 Codes: 285 · read: 285 · CSV: «!» 154, «+» 56, «-» 50 · buy prices known: 283
 
 ## Stock changes since last run
-2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 5, 13950] → ['+', 4]
-2000000148526 Зимові тактичні штани Tennier ECWCS Gen III L…, S/R: ['+', 24, 10999] → ['+', 23]
-2000000148557 Зимові тактичні штани Tennier ECWCS Gen III L…, M/L: ['+', 24, 10999] → ['+', 23]
-2000000148571 Зимові тактичні штани Tennier ECWCS Gen III L…, XL/R: ['+', 11, 10999] → ['+', 10]
-2000000182322 Зимовий комплект Tennier ECWCS Gen III Level …, L/R: ['+', 6, 23220] → ['+', 7]
-2000000065489 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 12, 13999] → ['+', 11]
-2000000242903 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 22, 1099] → ['+', 21]
-2000000150406 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Short: ['+', 48, 1099] → ['+', 45]
-2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 20, 1099] → ['+', 17]
-2000000150420 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 47, 1099] → ['+', 46]
-2000000079189 ESS CDI Max…, Terrain Tan: ['+', 5, 5400] → ['+', 3]
-2000000035437 ESS Rollbar APEL…, Smoke Gray: ['+', 26, 4275] → ['+', 25]
-7700000022479 Балістичні тактичні окуляри Revision Sawfly, …, Regular: ['+', 10, 2700] → ['+', 9]
-2000000203386 Тактичні окуляри Wiley X Recon зі знімними щи…, -: ['+', 5, 7650] → ['+', 4]
-7700000012012 Софтшел штани ECWCS Gen III Level 5 Soft Shel…, M/R: ['+', 223, 4500] → ['+', 222]
-2000000172255 Софтшел комплект Tennier ECWCS Gen III Level …, L/L: ['+', 6, 22199] → ['+', 5]
-2000000067933 Зимовий комплект Tennier ECWCS Gen III Level …, M/R: ['+', 2, 23769] → ['+', 1]
+none
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -81,5 +65,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 43
 
-## Prom cabinet result (2026-12-08 19:51 Kyiv)
+## Prom cabinet result (2026-12-09 03:52 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
