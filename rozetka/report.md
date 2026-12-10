@@ -1,4 +1,4 @@
-# Rozetka feed report — 2026-12-09 23:33 (Kyiv)
+# Rozetka feed report — 2026-12-10 11:32 (Kyiv)
 
 - Feed: written to rozetka/rozetka.xml; ready to publish: **yes**
 - Offers: 141 (66 available); by line {'kib': 70, 'bal': 71}
