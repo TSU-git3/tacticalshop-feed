@@ -1836,7 +1836,7 @@
     "2000000225067": {
      "size": "Olive",
      "label": "Olive",
-     "price": 27900,
+     "price": 26460,
      "price_fixed": 27900,
      "prom": [
       {
@@ -3374,7 +3374,7 @@
     "2000000222813": {
      "size": "L/R",
      "label": "Large Regular",
-     "price": 11700,
+     "price": 10350,
      "price_fixed": 12199,
      "prom": [
       {
@@ -5456,7 +5456,7 @@
     "2000000067902": {
      "size": "мультикам",
      "label": "Multicam",
-     "price": 1148,
+     "price": 1233,
      "prom": [
       {
        "uid": "3309064768",
@@ -7094,7 +7094,7 @@
     "2000000212333": {
      "size": "койот",
      "label": "Coyote Brown",
-     "price": 2030,
+     "price": 2354,
      "prom": [
       {
        "uid": "3309064834",
