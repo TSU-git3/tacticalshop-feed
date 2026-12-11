@@ -1,4 +1,4 @@
-# Rozetka feed report — 2026-12-11 11:56 (Kyiv)
+# Rozetka feed report — 2026-12-11 13:15 (Kyiv)
 
 - Feed: written to rozetka/rozetka.xml; ready to publish: **yes**
 - Offers: 141 (68 available); by line {'kib': 70, 'bal': 71}
@@ -51,9 +51,9 @@
 - BAL2000000224800: 26699 (override (listing); Prom 24599)
 - BAL2000000224794: 26699 (override (listing); Prom 24599)
 - BAL2000000224817: 26699 (override (listing); Prom 24599)
-- BAL2000000211206: 15439 (override (listing); Prom 14399)
-- BAL2000000222004: 15439 (override (listing); Prom 14399)
-- BAL2000000221175: 15439 (override (listing); Prom 14399)
+- BAL2000000211206: 15439 (override (listing); Prom 14899)
+- BAL2000000222004: 15439 (override (listing); Prom 14899)
+- BAL2000000221175: 15439 (override (listing); Prom 14899)
 - BAL2000000181615: 12289 (override (listing); Prom 11199)
 - BAL2000000181608: 11559 (override (listing); Prom 10499)
 
