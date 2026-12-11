@@ -1,9 +1,9 @@
-# Ballistic stock check 2026-12-11 03:58 Kyiv
+# Ballistic stock check 2026-12-11 09:59 Kyiv
 
 Codes: 376 · read: 376 · CSV: «!» 150, «+» 58, «-» 52 · buy prices known: 374
 
 ## Stock changes since last run
-7700000027771 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 258, 1099] → ['+', 257]
+7700000027771 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 257, 1099] → ['+', 258]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -89,5 +89,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 43
 
-## Prom cabinet result (2026-12-11 03:59 Kyiv)
+## Prom cabinet result (2026-12-11 10:00 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
