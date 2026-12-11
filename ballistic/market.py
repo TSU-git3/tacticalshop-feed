@@ -9,6 +9,7 @@ below our РРЦ keeps us at РРЦ. Re-checked twice a week (scheduled task, ow
 
   python3 ballistic/market.py js            -> collector JS (market_collect.js) for a prom.ua tab
   python3 ballistic/market.py match         -> matcher JS (market_match.js); dumps MKSTART {json} MKEND into the page
+  python3 ballistic/market.py punisher      -> carriers + pouches: Punisher match (РРЦ stand-in), no Prom read
   python3 ballistic/market.py apply RAW.txt -> RAW = get_page_text of that dump; writes ballistic/market_prices.json
                                                + ballistic/market_report.md; then run `build_ballistic.py prices`
 
@@ -48,6 +49,13 @@ LISTINGS = {  # Ballistic page id -> (kind, model regex, colour)
     '23877': ('sleeping_bag', r'(carinthia|карентія|карінтія|каринтия|каринтія).*defen[cs]e\s*6', 'olive'),
     '23878': ('sleeping_bag', r'(carinthia|карентія|карінтія|каринтия|каринтія).*defen[cs]e\s*4(?!\s*\d)', 'olive'),
 }
+# Owner, 11 Dec 2026: plate carriers + Agilite accessories (catalog line «carriers») and pouches (line «pouches») are
+# price-matched to punisher.com.ua. Punisher sits behind a Cloudflare human check, so the twice-weekly check uses
+# Ballistic РРЦ as the stand-in for Punisher's price (owner's choice; 11 Dec read: Punisher = РРЦ on 105 of 106 rows,
+# the K19 3.0 «РРЦ rounded to 9» was the only difference). Rule: selling price = РРЦ; never under РРЦ; no fixed price
+# above it. A live Punisher read (owner ticks the Cloudflare box in his Chrome) goes to ballistic/punisher_prices.json.
+PUNISHER_LINES = ('carriers', 'pouches')
+PUNP = os.path.join(HERE, 'punisher_prices.json')
 EXCLUDE = r'б/у|б\.у\.|вживан|уцінк|уценк|second|level\s*[56]\b|\bhig\b|ecig|isg|esg'
 
 
@@ -83,6 +91,34 @@ def match_js():
     for k, v in (('__L__', L), ('__KIND__', KIND), ('__COL__', COLOURS), ('__EXC__', EXCLUDE), ('__OUR__', OUR_SHOP)):
         t = t.replace(k, json.dumps(v, ensure_ascii=False))
     print(t)
+
+
+def punisher(cat=None, write=True):
+    """Punisher price match (owner, 11 Dec 2026) for catalog lines PUNISHER_LINES: selling price = РРЦ (stand-in for
+    Punisher). Removes any price_fixed on these lines, lists rows where the last live Punisher read differs from РРЦ,
+    returns (report lines, removed count). Called by `apply` (twice-weekly check) and `python3 ballistic/market.py punisher`."""
+    own = cat is None
+    full = load(CATP)
+    cat = full['products'] if own else cat
+    pun = (load(PUNP, {}) or {}).get('prices', {})
+    rep, changed = ['## Punisher price match (carriers + pouches; Punisher = Ballistic РРЦ stand-in, owner 11 Dec 2026)'], 0
+    n = 0
+    for pid, p in cat.items():
+        if p.get('line') not in PUNISHER_LINES:
+            continue
+        for lvl in [p] + list(p['sizes'].values()):
+            if lvl.get('price_fixed'):
+                rrp = lvl.get('price') or statistics.mode(x['price'] for x in p['sizes'].values())
+                rep.append(f'- {pid} {p["name_ua"][:60]}: fixed {lvl["price_fixed"]} removed → РРЦ {rrp}')
+                lvl.pop('price_fixed'); changed += 1
+        for art, sz in p['sizes'].items():
+            n += 1
+            if art in pun and pun[art] != sz['price']:
+                rep.append(f'- {pid} {art}: Punisher {pun[art]} (read {(load(PUNP, {}) or {}).get("checked")}) ≠ РРЦ {sz["price"]} — selling РРЦ')
+    rep.insert(1, f'{n} rows; {changed} fixed price(s) removed; selling price = РРЦ.')
+    if own and write and changed:
+        json.dump(full, open(CATP, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return rep, changed
 
 
 def apply(raw):
@@ -129,6 +165,11 @@ def apply(raw):
         rep += [f'## {pid} {p["name_ua"]}', f'РРЦ {rrp} → selling target: {target or "РРЦ"} ({why})',
                 *[f'- {o[0]:.0f} {o[1]} (p{o[2]}) {o[3]}' for o in out[pid]['offers']],
                 *[f'- colour not in name: {o[0]:.0f} {o[1]} (p{o[2]}) {o[3]}' for o in out[pid]['review']], '']
+    full = load(CATP)
+    prep, pchanged = punisher(full['products'])
+    if pchanged:
+        json.dump(full, open(CATP, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    rep += prep + ['']
     json.dump({'note': 'Prom competitor targets (see ballistic/market.py)', 'checked': now_kyiv(), 'colour_checked': checked,
                'colour_notes': old.get('colour_notes', {}), 'listings': out},
               open(MARKETP, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -142,6 +183,8 @@ if __name__ == '__main__':
         js()
     elif cmd == 'match':
         match_js()
+    elif cmd == 'punisher':
+        print('\n'.join(punisher()[0]))
     elif cmd == 'apply' and len(sys.argv) > 2:
         apply(sys.argv[2])
     else:
