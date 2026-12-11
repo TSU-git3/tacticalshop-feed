@@ -843,9 +843,13 @@ def write_prom_csv(result):
     names / phrases / HTML fields belong to the SEO project and are never written here."""
     import csv
     umap = json.load(open(os.path.join(PROM_DIR, 'uid_map.json'), encoding='utf-8'))['map']
+    # prom/csv_hold.json (11 Dec 2026, owner's OK): codes left out of the link CSV while SEO rebuilds
+    # their listings (class-pair merge). Edited only in a normal chat; scheduled runs just read it.
+    hold_path = os.path.join(PROM_DIR, 'csv_hold.json')
+    hold = set(json.load(open(hold_path, encoding='utf-8'))['codes']) if os.path.exists(hold_path) else set()
     rows = []
     for code, u in umap.items():
-        if code not in result:
+        if code not in result or code in hold:
             continue
         a, q = result[code]
         if a == '+':
