@@ -1,5 +1,5 @@
 {
- "note": "Ballistic (ballistic.com.ua) Level 7 products on Prom. Prices = Ballistic RRP (owner, 24 Oct 2026). Codes = Ballistic article (Код_товару); Prom Ідентифікатор_товару = BAL-<code>. | sizes[*].name_ru/name_uk = names as imported to Prom (Prom refuses link rows without Назва_позиції, 25 Oct 2026); in_csv=false keeps a listing out of prom/ballistic_stock.csv until its Excel import is confirmed (FR 27502/29895). | price_fixed = owner's fixed selling price (braces 1099, 30 Oct 2026); selling price = max(РРЦ, market target, price_fixed). Braces stay in_csv=false until their Excel import is confirmed. | ESS glasses (owner, 10–11 Nov 2026): keys ess-*, one product per Ballistic page, sizes = articles (frame colour); size price_fixed = selling price from the Prom-median rule; size «prom» = Prom listings of that article (twins), matched by Унікальний_ідентифікатор, listing in_csv=false until the one-row link test passes; in_xml=false (not in stock.xml); vg null (standalone listings). | Batch 3 (owner, 11 Nov 2026): Revision / Wiley X glasses, Viking Tactics / Blue Force Gear slings, ECWCS Level 5/6, Snugpak — keys b3-*, one product per Ballistic page; glasses sizes Small/Large of Sawfly clear and Large of StingerHawk clear+amber are separate Ballistic pages (b3-1s, b3-1l, b3-5l); UDC colours on one page (b3-24). Snugpak shows no РРЦ: size «price» = Ballistic price, «price_fixed» = Prom-median price. in_xml false, not in Rozetka. | Thermal sets (owner, 23 Nov 2026): Rothco ECWCS Gen III Level II Mid-Weight (key thermo-rothco-l2, vg 612033, price_fixed 5439 = owner's price) and XGO Heavyweight Phase 4 FR (thermo-xgo-ph4-fr, vg 612034, РРЦ) — group «Термобілизна»; not in market.py; not in Rozetka. | Sleeping bags (owner, 27 Nov 2026): Carinthia Defence 6 (key 23877, article 2000000181615) and Defence 4 (23878, 2000000181608) — standalone listings (vg null) in the Prom group «Спальні мішки та спальні системи армії США MSS» 137122692; price = Carinthia auto rule (market.py, cheapest rival −1 %, never under РРЦ) — owner 27 Nov 2026 18:54 London: raise to 11,199 (Defence 6) / 10,499 (Defence 4) = size price_fixed (the market check can raise above it, never lower it); both in_csv from the start (owner: «add to prom and csv»); not in Rozetka. | MSS variants (owner, 30 Nov 2026): keys mss-acu-full (2000000001302 → variant v3295882177 of the full set p2371063936), mss-acu-no-sack (2000000199993 → v3295882178 of p2371063936), bivy-acu (2000000008073 → v3293316044 of the bivy p2378696476) — Ballistic stock sold as variants of the shop's own MSS listings; product in_csv=false (a link-CSV row for a variant without its base row splits it off, GPN 27 Nov 2026); stock goes to the Prom cabinet (size «cabinet», ballistic/cabinet.js, RUNBOOK step 5b), never the price; price_fixed = the owner's prices 18,990 / 14,490 / 3,590 (above РРЦ 18,000 / 13,500 / 2,250); not in market.py, not in Rozetka. The bivy page also lists Woodland 7700000027139 (not on Prom — expected under «not on Prom»). | 23191 grey set (owner, 30 Nov 2026): the main switch by import failed (Prom ignores row order), so the owner had L/R v3247928813 deleted and the base p3247928809 turned into L/R (code 2000000182322; its hidden Ідентифікатор_товару stays BAL-2000000182292, the cabinet can't change it) plus a new S/R variant v3296490969 (no Ідентифікатор_товару). Both sizes are matched by Prom ID in «prom» so the link CSV can't put S/R's stock on the L/R base. | Plate carriers (owner, 3 Dec 2026; SEO request in vault inbox/to_import): M-Tac Cuirass Tiger FAST Elite (mtac-25221, p3300815222) and FAST Elite 2 клас (mtac-25460, p3300815223), Crye JPC (crye-4605 multicam + crye-4605-coyote, group 612035, p3300815224-228) and JPC 2.0 (crye-7354, group 612036, p3300815229-231); Prom group «Плитоноски» 157907966; price = РРЦ per option (Ballistic median rule, 3 Dec: fewer than 3 comparable sellers). Imported HIDDEN 3 Dec 2026 until SEO publishes: product and listing in_csv=false — a link row with Наявність would publish a hidden listing again; set in_csv=true only after SEO says published. Not on Rozetka, not in market.py. | Agilite (owner, 3 Dec 2026: «also add agilite plates» = Ballistic's Agilite plate carriers + 4 carrier accessories the owner picked): keys agilite-<Ballistic slug>, standalone listings p3300851850-855 (vg null); price = РРЦ, except K19 3.0 = 16,719 (owner: RRP rounded to 9 = size price_fixed); imported HIDDEN until SEO publishes, product + listing in_csv=false; not on Rozetka, not in market.py. | 16717 Tennier Level 7 multicam set (owner, 5 Dec 2026): vg 612037, Prom p3303556870 (base L/R) + v3303556871-879, group 157945845; price_fixed 23,769 (owner: РРЦ 23,760 rounded to 9), in market.py (can raise, never lower); matched by Prom ID in «prom»; in_csv from the start; not on Rozetka. | 6 Dec 2026 (owner: «Add those to stock sync ASAP and update stock on prom straight away»): plate carriers mtac-*/crye-* and agilite-* in_csv true (SEO published them 3 Dec); braces-* in_csv true, each size matched by Prom ID in «prom» (group 612012 = p3256114571 base Regular FG + v3256114572–584, all 14 rows so the group stays whole; Ідентифікатор_товару not read, left empty). | Pouches (owner, 9 Dec 2026): GiG Military, M-Tac, Balak Wear, А.Т.А.К.А., Agilite pouches incl. medical, keys pouch-<Ballistic page id>; colours = sizes keyed by article (one listing, «Колір» switch; vg 612038–612048), price = RRP; imported HIDDEN until SEO publishes — product + listing in_csv false; in_xml false.",
+ "note": "Ballistic (ballistic.com.ua) Level 7 products on Prom. Prices = Ballistic RRP (owner, 24 Oct 2026). Codes = Ballistic article (Код_товару); Prom Ідентифікатор_товару = BAL-<code>. | sizes[*].name_ru/name_uk = names as imported to Prom (Prom refuses link rows without Назва_позиції, 25 Oct 2026); in_csv=false keeps a listing out of prom/ballistic_stock.csv until its Excel import is confirmed (FR 27502/29895). | price_fixed = owner's fixed selling price (braces 1099, 30 Oct 2026); selling price = max(РРЦ, market target, price_fixed). Braces stay in_csv=false until their Excel import is confirmed. | ESS glasses (owner, 10–11 Nov 2026): keys ess-*, one product per Ballistic page, sizes = articles (frame colour); size price_fixed = selling price from the Prom-median rule; size «prom» = Prom listings of that article (twins), matched by Унікальний_ідентифікатор, listing in_csv=false until the one-row link test passes; in_xml=false (not in stock.xml); vg null (standalone listings). | Batch 3 (owner, 11 Nov 2026): Revision / Wiley X glasses, Viking Tactics / Blue Force Gear slings, ECWCS Level 5/6, Snugpak — keys b3-*, one product per Ballistic page; glasses sizes Small/Large of Sawfly clear and Large of StingerHawk clear+amber are separate Ballistic pages (b3-1s, b3-1l, b3-5l); UDC colours on one page (b3-24). Snugpak shows no РРЦ: size «price» = Ballistic price, «price_fixed» = Prom-median price. in_xml false, not in Rozetka. | Thermal sets (owner, 23 Nov 2026): Rothco ECWCS Gen III Level II Mid-Weight (key thermo-rothco-l2, vg 612033, price_fixed 5439 = owner's price) and XGO Heavyweight Phase 4 FR (thermo-xgo-ph4-fr, vg 612034, РРЦ) — group «Термобілизна»; not in market.py; not in Rozetka. | Sleeping bags (owner, 27 Nov 2026): Carinthia Defence 6 (key 23877, article 2000000181615) and Defence 4 (23878, 2000000181608) — standalone listings (vg null) in the Prom group «Спальні мішки та спальні системи армії США MSS» 137122692; price = Carinthia auto rule (market.py, cheapest rival −1 %, never under РРЦ) — owner 27 Nov 2026 18:54 London: raise to 11,199 (Defence 6) / 10,499 (Defence 4) = size price_fixed (the market check can raise above it, never lower it); both in_csv from the start (owner: «add to prom and csv»); not in Rozetka. | MSS variants (owner, 30 Nov 2026): keys mss-acu-full (2000000001302 → variant v3295882177 of the full set p2371063936), mss-acu-no-sack (2000000199993 → v3295882178 of p2371063936), bivy-acu (2000000008073 → v3293316044 of the bivy p2378696476) — Ballistic stock sold as variants of the shop's own MSS listings; product in_csv=false (a link-CSV row for a variant without its base row splits it off, GPN 27 Nov 2026); stock goes to the Prom cabinet (size «cabinet», ballistic/cabinet.js, RUNBOOK step 5b), never the price; price_fixed = the owner's prices 18,990 / 14,490 / 3,590 (above РРЦ 18,000 / 13,500 / 2,250); not in market.py, not in Rozetka. The bivy page also lists Woodland 7700000027139 (not on Prom — expected under «not on Prom»). | 23191 grey set (owner, 30 Nov 2026): the main switch by import failed (Prom ignores row order), so the owner had L/R v3247928813 deleted and the base p3247928809 turned into L/R (code 2000000182322; its hidden Ідентифікатор_товару stays BAL-2000000182292, the cabinet can't change it) plus a new S/R variant v3296490969 (no Ідентифікатор_товару). Both sizes are matched by Prom ID in «prom» so the link CSV can't put S/R's stock on the L/R base. | Plate carriers (owner, 3 Dec 2026; SEO request in vault inbox/to_import): M-Tac Cuirass Tiger FAST Elite (mtac-25221, p3300815222) and FAST Elite 2 клас (mtac-25460, p3300815223), Crye JPC (crye-4605 multicam + crye-4605-coyote, group 612035, p3300815224-228) and JPC 2.0 (crye-7354, group 612036, p3300815229-231); Prom group «Плитоноски» 157907966; price = РРЦ per option (Ballistic median rule, 3 Dec: fewer than 3 comparable sellers). Imported HIDDEN 3 Dec 2026 until SEO publishes: product and listing in_csv=false — a link row with Наявність would publish a hidden listing again; set in_csv=true only after SEO says published. Not on Rozetka, not in market.py. | Agilite (owner, 3 Dec 2026: «also add agilite plates» = Ballistic's Agilite plate carriers + 4 carrier accessories the owner picked): keys agilite-<Ballistic slug>, standalone listings p3300851850-855 (vg null); price = РРЦ, except K19 3.0 = 16,719 (owner: RRP rounded to 9 = size price_fixed); imported HIDDEN until SEO publishes, product + listing in_csv=false; not on Rozetka, not in market.py. | 16717 Tennier Level 7 multicam set (owner, 5 Dec 2026): vg 612037, Prom p3303556870 (base L/R) + v3303556871-879, group 157945845; price_fixed 23,769 (owner: РРЦ 23,760 rounded to 9), in market.py (can raise, never lower); matched by Prom ID in «prom»; in_csv from the start; not on Rozetka. | 6 Dec 2026 (owner: «Add those to stock sync ASAP and update stock on prom straight away»): plate carriers mtac-*/crye-* and agilite-* in_csv true (SEO published them 3 Dec); braces-* in_csv true, each size matched by Prom ID in «prom» (group 612012 = p3256114571 base Regular FG + v3256114572–584, all 14 rows so the group stays whole; Ідентифікатор_товару not read, left empty). | Pouches (owner, 9 Dec 2026): GiG Military, M-Tac, Balak Wear, А.Т.А.К.А., Agilite pouches incl. medical, keys pouch-<Ballistic page id>; colours = sizes keyed by article (one listing, «Колір» switch; vg 612038–612048), price = RRP; imported HIDDEN until SEO publishes — product + listing in_csv false; in_xml false. | 12 Dec 2026 (owner: «include all those listings»): the 13 published peltor-* and 74 pouch-* products (89 articles) in_csv true on product + listing (CSV 260 → 362 rows); peltor-comtac-vi-j11 stays in_csv false (hidden on purpose); pouch-26070 / pouch-7191 removed (deleted on Prom 9 Dec).",
  "products": {
   "14261": {
    "url": "/ecwcs-gen-iii-level-7-parka-oryhinal-ssha-zymova-taktychna-kurtka-small-regular/",
@@ -4989,7 +4989,7 @@
    "brand": "3M Peltor",
    "line": "earmuffs",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "7700000021618": {
@@ -5004,7 +5004,7 @@
        "code": "7700000021618",
        "name_ru": "Активные наушники для стрельбы 3M Peltor Sport RangeGuard, серые, NRR 21 дБ, оригинал",
        "name_uk": "Активні навушники для стрільби 3M Peltor Sport RangeGuard, сірі, NRR 21 дБ, оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5016,7 +5016,7 @@
    "brand": "3M Peltor",
    "line": "earmuffs",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "2000000027906": {
@@ -5031,7 +5031,7 @@
        "code": "2000000027906",
        "name_ru": "Активные наушники для стрельбы 3M Peltor Sport Tactical 100, черные, NRR 22 дБ, оригинал",
        "name_uk": "Активні навушники для стрільби 3M Peltor Sport Tactical 100, чорні, NRR 22 дБ, оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5043,7 +5043,7 @@
    "brand": "3M Peltor",
    "line": "earmuffs",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "2000000025742": {
@@ -5058,7 +5058,7 @@
        "code": "2000000025742",
        "name_ru": "Активные тактические наушники 3M Peltor ComTac XPI, олива, NRR 25 дБ, оригинал",
        "name_uk": "Активні тактичні навушники 3M Peltor ComTac XPI, олива, NRR 25 дБ, оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5070,7 +5070,7 @@
    "brand": "3M Peltor",
    "line": "earmuffs",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "2000000100050": {
@@ -5085,7 +5085,7 @@
        "code": "2000000100050",
        "name_ru": "Активные тактические наушники 3M Peltor ComTac VI NIB Hearing Defender, олива, NRR 23 дБ, оригинал",
        "name_uk": "Активні тактичні навушники 3M Peltor ComTac VI NIB Hearing Defender, олива, NRR 23 дБ, оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5097,7 +5097,7 @@
    "brand": "3M Peltor",
    "line": "earmuffs",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "2000000134017": {
@@ -5112,7 +5112,7 @@
        "code": "2000000134017",
        "name_ru": "Активная тактическая гарнитура 3M Peltor ComTac XPI Dual на 2 рации, олива, NRR 25 дБ, оригинал",
        "name_uk": "Активна тактична гарнітура 3M Peltor ComTac XPI Dual на 2 радіостанції, олива, NRR 25 дБ, оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5124,7 +5124,7 @@
    "brand": "3M Peltor",
    "line": "earmuffs",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "2000000176161": {
@@ -5139,7 +5139,7 @@
        "code": "2000000176161",
        "name_ru": "Активная тактическая гарнитура 3M Peltor ComTac VIII NATO J11, олива, SNR 29 дБ, оригинал",
        "name_uk": "Активна тактична гарнітура 3M Peltor ComTac VIII NATO J11, олива, SNR 29 дБ, оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5151,7 +5151,7 @@
    "brand": "3M Peltor",
    "line": "earmuffs",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "2000000195124": {
@@ -5166,7 +5166,7 @@
        "code": "2000000195124",
        "name_ru": "Активная тактическая гарнитура 3M Peltor ComTac V Dual на 2 рации, олива, NRR 20 дБ, оригинал",
        "name_uk": "Активна тактична гарнітура 3M Peltor ComTac V Dual на 2 радіостанції, олива, NRR 20 дБ, оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5205,7 +5205,7 @@
    "brand": "3M Peltor",
    "line": "earmuff-accessories",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "7700000021694": {
@@ -5220,7 +5220,7 @@
        "code": "7700000021694",
        "name_ru": "Кнопка PTT 3M Peltor FL5601-02 для радиостанций NATO (PRC / MBITR), оригинал",
        "name_uk": "Кнопка PTT 3M Peltor FL5601-02 для радіостанцій NATO (PRC / MBITR), оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5232,7 +5232,7 @@
    "brand": "3M Peltor",
    "line": "earmuff-accessories",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "2000000248226": {
@@ -5247,7 +5247,7 @@
        "code": "2000000248226",
        "name_ru": "Кнопка PTT 3M Peltor FL5063-02 для радиостанций Motorola Mototrbo DP4400 / DP4600 / DP4800, оригинал",
        "name_uk": "Кнопка PTT 3M Peltor FL5063-02 для радіостанцій Motorola Mototrbo DP4400 / DP4600 / DP4800, оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5259,7 +5259,7 @@
    "brand": "3M Peltor",
    "line": "earmuff-accessories",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "2000000255019": {
@@ -5274,7 +5274,7 @@
        "code": "2000000255019",
        "name_ru": "Кнопка PTT 3M Peltor FL5000 для радиостанций Motorola R7 / MXP600, разъём J11 NATO, оригинал",
        "name_uk": "Кнопка PTT 3M Peltor FL5000 для радіостанцій Motorola R7 / MXP600, роз'єм J11 NATO, оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5286,7 +5286,7 @@
    "brand": "3M Peltor",
    "line": "earmuff-accessories",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "7700000021533": {
@@ -5301,7 +5301,7 @@
        "code": "7700000021533",
        "name_ru": "Узел крепления оголовья с посадкой под микрофон для наушников Peltor ComTac / SwatTac, 3M Peltor, 1 шт",
        "name_uk": "Вузол кріплення оголів'я з посадкою під мікрофон для навушників Peltor ComTac / SwatTac, 3M Peltor, 1 шт",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5313,7 +5313,7 @@
    "brand": "3M Peltor",
    "line": "earmuff-accessories",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "2000000010847": {
@@ -5328,7 +5328,7 @@
        "code": "2000000010847",
        "name_ru": "Крепление микрофона на оголовье наушников Peltor ComTac, XP, XPI, SwatTac, 3M Peltor A44-F/1, 1 шт",
        "name_uk": "Кріплення мікрофона на оголів'я навушників Peltor ComTac, XP, XPI, SwatTac, 3M Peltor A44-F/1, 1 шт",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5340,7 +5340,7 @@
    "brand": "3M Peltor",
    "line": "earmuff-accessories",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "pics": [],
    "sizes": {
     "2000000214146": {
@@ -5355,7 +5355,7 @@
        "code": "2000000214146",
        "name_ru": "Резиновая накладка на оголовье наушников и гарнитур Peltor ComTac, 3M Peltor F09, оригинал",
        "name_uk": "Гумова накладка на оголів'я навушників і гарнітур Peltor ComTac, 3M Peltor F09, оригінал",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5367,7 +5367,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5382,7 +5382,7 @@
        "code": "2000000028187",
        "name_ru": "Подсумок M-Tac для 2 магазинов АК открытый двойной GEN.3, мультикам",
        "name_uk": "Підсумок M-Tac для 2 магазинів АК відкритий подвійний GEN.3, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5394,7 +5394,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5409,7 +5409,7 @@
        "code": "2000000031323",
        "name_ru": "Подсумок M-Tac для магазина АК открытый Elite Laser Cut, мультикам",
        "name_uk": "Підсумок M-Tac для магазину АК відкритий Elite Laser Cut, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5421,7 +5421,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5436,7 +5436,7 @@
        "code": "2000000039756",
        "name_ru": "Подсумок M-Tac для 2 магазинов АК открытый двойной, черный",
        "name_uk": "Підсумок M-Tac для 2 магазинів АК відкритий подвійний, чорний",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5448,7 +5448,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5463,7 +5463,7 @@
        "code": "2000000067902",
        "name_ru": "Подсумок M-Tac для фляги / бутылки Elite, мультикам",
        "name_uk": "Підсумок M-Tac для фляги / пляшки Elite, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5475,7 +5475,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612038,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5490,7 +5490,7 @@
        "code": "2000000135892",
        "name_ru": "Сумка-напашник M-Tac GEN.II Elite, койот",
        "name_uk": "Сумка-напашник M-Tac GEN.II Elite, койот",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -5505,7 +5505,7 @@
        "code": "2000000105086",
        "name_ru": "Сумка-напашник M-Tac GEN.II Elite, мультикам",
        "name_uk": "Сумка-напашник M-Tac GEN.II Elite, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5517,7 +5517,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612039,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5532,7 +5532,7 @@
        "code": "2000000118352",
        "name_ru": "Сумка-напашник M-Tac Large Elite, койот",
        "name_uk": "Сумка-напашник M-Tac Large Elite, койот",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -5547,7 +5547,7 @@
        "code": "2000000125978",
        "name_ru": "Сумка-напашник M-Tac Large Elite, пиксель ММ14",
        "name_uk": "Сумка-напашник M-Tac Large Elite, піксель ММ14",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5559,7 +5559,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5574,7 +5574,7 @@
        "code": "2000000127996",
        "name_ru": "Сумка для сброса магазинов M-Tac Lite Elite, койот",
        "name_uk": "Сумка для скидання магазинів M-Tac Lite Elite, койот",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5586,7 +5586,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612040,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5601,7 +5601,7 @@
        "code": "2000000035017",
        "name_ru": "Сумка-напашник M-Tac Large Elite Gen.II, пиксель ММ14",
        "name_uk": "Сумка-напашник M-Tac Large Elite Gen.II, піксель ММ14",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -5616,7 +5616,7 @@
        "code": "2000000163666",
        "name_ru": "Сумка-напашник M-Tac Large Elite Gen.II, мультикам",
        "name_uk": "Сумка-напашник M-Tac Large Elite Gen.II, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5628,7 +5628,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5643,7 +5643,7 @@
        "code": "2000000163659",
        "name_ru": "Подсумок M-Tac утилитарный плечевой Elite Gen.II, черный мультикам",
        "name_uk": "Підсумок M-Tac утилітарний плечовий Elite Gen.II, чорний мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5655,7 +5655,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5670,7 +5670,7 @@
        "code": "2000000170428",
        "name_ru": "Админ-подсумок M-Tac Admin Elite, мультикам",
        "name_uk": "Адмін-підсумок M-Tac Admin Elite, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5682,7 +5682,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612041,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5697,7 +5697,7 @@
        "code": "2000000235189",
        "name_ru": "Подсумок M-Tac для осколочной гранаты РГД-5 / Ф-1, пиксель ММ14",
        "name_uk": "Підсумок M-Tac для уламкової гранати РГД-5 / Ф-1, піксель ММ14",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -5712,34 +5712,7 @@
        "code": "2000000198538",
        "name_ru": "Подсумок M-Tac для осколочной гранаты РГД-5 / Ф-1, мультикам",
        "name_uk": "Підсумок M-Tac для уламкової гранати РГД-5 / Ф-1, мультикам",
-       "in_csv": false
-      }
-     ]
-    }
-   }
-  },
-  "pouch-26070": {
-   "url": "/komplekt-orhanaizeriv-m-tac-zip-pocket-set-elite/26194/",
-   "name_ua": "Комплект органайзерів M-Tac Zip Pocket Set Elite, 3 шт",
-   "brand": "M-Tac",
-   "line": "pouches",
-   "vg": null,
-   "in_csv": false,
-   "in_xml": false,
-   "pics": [],
-   "sizes": {
-    "2000000212906": {
-     "size": "олива",
-     "label": "Olive",
-     "price": 1197,
-     "prom": [
-      {
-       "uid": "3309064780",
-       "ident": "BAL-2000000212906",
-       "code": "2000000212906",
-       "name_ru": "Комплект органайзеров M-Tac Zip Pocket Set Elite, 3 шт, олива",
-       "name_uk": "Комплект органайзерів M-Tac Zip Pocket Set Elite, 3 шт, олива",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5751,7 +5724,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5766,7 +5739,7 @@
        "code": "2000000239873",
        "name_ru": "Подсумок M-Tac для патронов 12 калибра горизонтальный Laser Cut, мультикам",
        "name_uk": "Підсумок M-Tac для набоїв 12 калібру горизонтальний Laser Cut, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5778,7 +5751,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5793,7 +5766,7 @@
        "code": "2000000240084",
        "name_ru": "Магазинный подсумок M-Tac для АК открытый GEN.3, мультикам",
        "name_uk": "Магазинний підсумок M-Tac для АК відкритий GEN.3, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5805,7 +5778,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5820,7 +5793,7 @@
        "code": "2000000251868",
        "name_ru": "Подсумок M-Tac для магазина АК / AR открытый Elite Fast, мультикам",
        "name_uk": "Підсумок M-Tac для магазину АК / AR відкритий Elite Fast, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5832,7 +5805,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612042,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5847,7 +5820,7 @@
        "code": "2000000015439",
        "name_ru": "Сумка для сброса магазинов M-Tac Elite, койот",
        "name_uk": "Сумка для скидання магазинів M-Tac Elite, койот",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -5862,7 +5835,7 @@
        "code": "2000000053677",
        "name_ru": "Сумка для сброса магазинов M-Tac Elite, олива",
        "name_uk": "Сумка для скидання магазинів M-Tac Elite, олива",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -5877,7 +5850,7 @@
        "code": "2000000140285",
        "name_ru": "Сумка для сброса магазинов M-Tac Elite, пиксель ММ14",
        "name_uk": "Сумка для скидання магазинів M-Tac Elite, піксель ММ14",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5889,7 +5862,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5904,7 +5877,7 @@
        "code": "2000000044217",
        "name_ru": "Подсумок M-Tac для магазина АК открытый Elite, мультикам",
        "name_uk": "Підсумок M-Tac для магазину АК відкритий Elite, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5916,7 +5889,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612043,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5931,7 +5904,7 @@
        "code": "2000000115214",
        "name_ru": "Подсумок M-Tac для осколочной гранаты Laser Cut, мультикам",
        "name_uk": "Підсумок M-Tac для уламкової гранати Laser Cut, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -5946,7 +5919,7 @@
        "code": "2000000115221",
        "name_ru": "Подсумок M-Tac для осколочной гранаты Laser Cut, олива",
        "name_uk": "Підсумок M-Tac для уламкової гранати Laser Cut, олива",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -5958,7 +5931,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612044,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -5973,7 +5946,7 @@
        "code": "2000000125480",
        "name_ru": "Подсумок M-Tac для рации Motorola 4400 / 4800, мультикам",
        "name_uk": "Підсумок M-Tac для рації Motorola 4400 / 4800, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -5988,7 +5961,7 @@
        "code": "2000000206707",
        "name_ru": "Подсумок M-Tac для рации Motorola 4400 / 4800, пиксель ММ14",
        "name_uk": "Підсумок M-Tac для рації Motorola 4400 / 4800, піксель ММ14",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6000,7 +5973,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6015,34 +5988,7 @@
        "code": "2000000132259",
        "name_ru": "Подсумок M-Tac для короба ПК / ПКМ FAST, мультикам",
        "name_uk": "Підсумок M-Tac для короба ПК / ПКМ FAST, мультикам",
-       "in_csv": false
-      }
-     ]
-    }
-   }
-  },
-  "pouch-7191": {
-   "url": "/orhanaizer-m-tac-utylytarnyi-slim-elite/7191/",
-   "name_ua": "Органайзер M-Tac утилітарний Slim Elite",
-   "brand": "M-Tac",
-   "line": "pouches",
-   "vg": null,
-   "in_csv": false,
-   "in_xml": false,
-   "pics": [],
-   "sizes": {
-    "2000000044415": {
-     "size": "олива",
-     "label": "Olive",
-     "price": 860,
-     "prom": [
-      {
-       "uid": "3309064793",
-       "ident": "BAL-2000000044415",
-       "code": "2000000044415",
-       "name_ru": "Органайзер M-Tac утилитарный Slim Elite, олива",
-       "name_uk": "Органайзер M-Tac утилітарний Slim Elite, олива",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6054,7 +6000,7 @@
    "brand": "Balak Wear",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6069,7 +6015,7 @@
        "code": "2000000207582",
        "name_ru": "Подсумок Balak Wear «Charon» для магазина AR, мультикам",
        "name_uk": "Підсумок Balak Wear «Charon» для магазину AR, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6081,7 +6027,7 @@
    "brand": "Balak Wear",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6096,7 +6042,7 @@
        "code": "2000000207629",
        "name_ru": "Сумка для сброса магазинов Balak Wear Throat, мультикам",
        "name_uk": "Сумка для скидання магазинів Balak Wear Throat, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6108,7 +6054,7 @@
    "brand": "Balak Wear",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6123,7 +6069,7 @@
        "code": "2000000210933",
        "name_ru": "Платформа Balak Wear Fast.Gen2 под 3 магазина AR и АК, мультикам",
        "name_uk": "Платформа Balak Wear Fast.Gen2 під 3 магазини AR та АК, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6135,7 +6081,7 @@
    "brand": "Balak Wear",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6150,7 +6096,7 @@
        "code": "2000000229379",
        "name_ru": "Подсумок Balak Wear для мультитула, мультикам",
        "name_uk": "Підсумок Balak Wear для мультитулу, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6162,7 +6108,7 @@
    "brand": "Balak Wear",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6177,7 +6123,7 @@
        "code": "2000000255408",
        "name_ru": "Подсумок-органайзер Balak Wear для платформы Fast.Gen2, мультикам",
        "name_uk": "Підсумок-органайзер Balak Wear для платформи Fast.Gen2, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6189,7 +6135,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6204,7 +6150,7 @@
        "code": "2000000195018",
        "name_ru": "Подсумок утилитарный GiG Military Small, мультикам",
        "name_uk": "Підсумок утилітарний GiG Military Small, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6216,7 +6162,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6231,7 +6177,7 @@
        "code": "2000000195056",
        "name_ru": "Подсумок утилитарный GiG Military Large, мультикам",
        "name_uk": "Підсумок утилітарний GiG Military Large, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6243,7 +6189,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6258,7 +6204,7 @@
        "code": "2000000195087",
        "name_ru": "Подсумок утилитарный GiG Military X-Large, мультикам",
        "name_uk": "Підсумок утилітарний GiG Military X-Large, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6270,7 +6216,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6285,7 +6231,7 @@
        "code": "2000000195094",
        "name_ru": "Админ-панель GiG Military большая, мультикам",
        "name_uk": "Адмін-панель GiG Military велика, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6297,7 +6243,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6312,7 +6258,7 @@
        "code": "2000000195384",
        "name_ru": "Сумка-напашник GiG Military Wombat PRO L, мультикам",
        "name_uk": "Сумка-напашник GiG Military Wombat PRO L, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6324,7 +6270,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6339,7 +6285,7 @@
        "code": "2000000196565",
        "name_ru": "Подсумок GiG Military для гранаты, мультикам",
        "name_uk": "Підсумок GiG Military для гранати, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6351,7 +6297,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6366,7 +6312,7 @@
        "code": "2000000196572",
        "name_ru": "Подсумок GiG Military для магазина АК эластичный, мультикам",
        "name_uk": "Підсумок GiG Military для магазину АК еластичний, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6378,7 +6324,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6393,7 +6339,7 @@
        "code": "2000000196589",
        "name_ru": "Подсумок GiG Military для рации открытый, мультикам",
        "name_uk": "Підсумок GiG Military для рації відкритий, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6405,7 +6351,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6420,7 +6366,7 @@
        "code": "2000000196596",
        "name_ru": "Сумка для сброса магазинов GiG Military Compact, мультикам",
        "name_uk": "Сумка для скидання магазинів GiG Military Compact, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6432,7 +6378,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6447,7 +6393,7 @@
        "code": "2000000196602",
        "name_ru": "Подсумок GiG Military Rapid для магазина АК открытый, мультикам",
        "name_uk": "Підсумок GiG Military Rapid для магазину АК відкритий, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6459,7 +6405,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6474,7 +6420,7 @@
        "code": "2000000196626",
        "name_ru": "Подсумок GiG Military для 3 магазинов эластичный, мультикам",
        "name_uk": "Підсумок GiG Military для 3 магазинів еластичний, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6486,7 +6432,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6501,7 +6447,7 @@
        "code": "2000000196633",
        "name_ru": "Подсумок GiG Military Stealth D для 2 магазинов открытый, мультикам",
        "name_uk": "Підсумок GiG Military Stealth D для 2 магазинів відкритий, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6513,7 +6459,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6528,7 +6474,7 @@
        "code": "2000000196640",
        "name_ru": "Подсумок GiG Military Stealth DC для 2 магазинов закрытый, мультикам",
        "name_uk": "Підсумок GiG Military Stealth DC для 2 магазинів закритий, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6540,7 +6486,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6555,7 +6501,7 @@
        "code": "2000000196657",
        "name_ru": "Подсумок GiG Military Combat для 3 магазинов, мультикам",
        "name_uk": "Підсумок GiG Military Combat для 3 магазинів, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6567,7 +6513,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6582,7 +6528,7 @@
        "code": "2000000196695",
        "name_ru": "Подсумок-сухарка GiG Military, мультикам",
        "name_uk": "Підсумок-сухарка GiG Military, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6594,7 +6540,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6609,7 +6555,7 @@
        "code": "2000000196749",
        "name_ru": "Админ-подсумок GiG Military под 3 магазина АК / AR, мультикам",
        "name_uk": "Адмін-підсумок GiG Military під 3 магазини АК / AR, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6621,7 +6567,7 @@
    "brand": "А.Т.А.К.А",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6636,7 +6582,7 @@
        "code": "2000000244259",
        "name_ru": "Подсумок А.Т.А.К.А. Fast Mag MK4 для магазина АК / AR, мультикам",
        "name_uk": "Підсумок А.Т.А.К.А. Fast Mag MK4 для магазину АК / AR, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6648,7 +6594,7 @@
    "brand": "А.Т.А.К.А",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6663,7 +6609,7 @@
        "code": "2000000258638",
        "name_ru": "Сумка для сброса магазинов А.Т.А.К.А. МК2 SOF, мультикам",
        "name_uk": "Сумка для скидання магазинів А.Т.А.К.А. МК2 SOF, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6675,7 +6621,7 @@
    "brand": "А.Т.А.К.А",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6690,7 +6636,7 @@
        "code": "2000000258812",
        "name_ru": "Сумка для сброса магазинов А.Т.А.К.А. МК3 SOF Mesh, мультикам",
        "name_uk": "Сумка для скидання магазинів А.Т.А.К.А. МК3 SOF Mesh, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6702,7 +6648,7 @@
    "brand": "А.Т.А.К.А",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6717,7 +6663,7 @@
        "code": "2000000258683",
        "name_ru": "Тактический грузовой модуль А.Т.А.К.А. Кадет-М SOF, мультикам",
        "name_uk": "Модуль вантажний тактичний А.Т.А.К.А. Кадет-М SOF, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6729,7 +6675,7 @@
    "brand": "А.Т.А.К.А",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6744,7 +6690,7 @@
        "code": "2000000258690",
        "name_ru": "Подсумок А.Т.А.К.А. для наушников SPC V2 SOF, мультикам",
        "name_uk": "Підсумок А.Т.А.К.А. для навушників SPC V2 SOF, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6756,7 +6702,7 @@
    "brand": "А.Т.А.К.А",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6771,7 +6717,7 @@
        "code": "2000000258621",
        "name_ru": "Подсумок А.Т.А.К.А. Ветеран для 2 магазинов АК / AR SOF, мультикам",
        "name_uk": "Підсумок А.Т.А.К.А. Ветеран для 2 магазинів АК / AR SOF, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6783,7 +6729,7 @@
    "brand": "А.Т.А.К.А",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6798,7 +6744,7 @@
        "code": "2000000260198",
        "name_ru": "Подсумок универсальный А.Т.А.К.А. EDC 4x3, мультикам",
        "name_uk": "Підсумок універсальний А.Т.А.К.А. EDC 4x3, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6810,7 +6756,7 @@
    "brand": "Agilite",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6825,7 +6771,7 @@
        "code": "2000000245256",
        "name_ru": "Подсумок Agilite AG1 для магазина 5.56, мультикам",
        "name_uk": "Підсумок Agilite AG1 для магазину 5.56, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6837,7 +6783,7 @@
    "brand": "Agilite",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6852,7 +6798,7 @@
        "code": "2000000245294",
        "name_ru": "Подсумок Agilite Pincer для пистолетного магазина, мультикам",
        "name_uk": "Підсумок Agilite Pincer для пістолетного магазину, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6864,7 +6810,7 @@
    "brand": "Agilite",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6879,7 +6825,7 @@
        "code": "2000000249087",
        "name_ru": "Подсумок Agilite AG3 для 3 магазинов 5.56, мультикам",
        "name_uk": "Підсумок Agilite AG3 для 3 магазинів 5.56, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6891,7 +6837,7 @@
    "brand": "Agilite",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6906,7 +6852,7 @@
        "code": "2000000249124",
        "name_ru": "Подсумок для сброса магазинов Agilite Mag-Release, мультикам",
        "name_uk": "Підсумок для скидання магазинів Agilite Mag-Release, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6918,7 +6864,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6933,7 +6879,7 @@
        "code": "2000000040219",
        "name_ru": "Подсумок M-Tac для турникета компактный Gen.3, мультикам",
        "name_uk": "Підсумок M-Tac для турнікета компактний Gen.3, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6945,7 +6891,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6960,7 +6906,7 @@
        "code": "2000000115238",
        "name_ru": "Подсумок M-Tac для турникета эластичный на MOLLE Gen.III, мультикам",
        "name_uk": "Підсумок M-Tac для турнікета еластичний на MOLLE Gen.III, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6972,7 +6918,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -6987,7 +6933,7 @@
        "code": "2000000190648",
        "name_ru": "Медицинский подсумок M-Tac горизонтальный Large Elite, мультикам",
        "name_uk": "Медичний підсумок M-Tac горизонтальний Large Elite, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -6999,7 +6945,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612045,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7014,7 +6960,7 @@
        "code": "2000000204741",
        "name_ru": "Подсумок M-Tac для турникета закрытый, койот",
        "name_uk": "Підсумок M-Tac для турнікета закритий, койот",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -7029,7 +6975,7 @@
        "code": "2000000204758",
        "name_ru": "Подсумок M-Tac для турникета закрытый, мультикам",
        "name_uk": "Підсумок M-Tac для турнікета закритий, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -7044,7 +6990,7 @@
        "code": "2000000204765",
        "name_ru": "Подсумок M-Tac для турникета закрытый, олива",
        "name_uk": "Підсумок M-Tac для турнікета закритий, олива",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -7059,7 +7005,7 @@
        "code": "2000000204734",
        "name_ru": "Подсумок M-Tac для турникета закрытый, черный",
        "name_uk": "Підсумок M-Tac для турнікета закритий, чорний",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7071,7 +7017,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612046,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7086,7 +7032,7 @@
        "code": "2000000206998",
        "name_ru": "Медицинский подсумок M-Tac горизонтальный Elite, мультикам",
        "name_uk": "Медичний підсумок M-Tac горизонтальний Elite, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -7101,7 +7047,7 @@
        "code": "2000000212333",
        "name_ru": "Медицинский подсумок M-Tac горизонтальный Elite, койот",
        "name_uk": "Медичний підсумок M-Tac горизонтальний Elite, койот",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7113,7 +7059,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7128,7 +7074,7 @@
        "code": "2000000213071",
        "name_ru": "Подсумок M-Tac Gen.4 для турникета эластичный на липучке, мультикам",
        "name_uk": "Підсумок M-Tac Gen.4 для турнікета еластичний на липучці, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7140,7 +7086,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612047,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7155,7 +7101,7 @@
        "code": "2000000213514",
        "name_ru": "Медицинский подсумок M-Tac Elite Rip Off Gen.II, мультикам",
        "name_uk": "Медичний підсумок M-Tac Elite Rip Off Gen.II, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -7170,7 +7116,7 @@
        "code": "2000000213507",
        "name_ru": "Медицинский подсумок M-Tac Elite Rip Off Gen.II, койот",
        "name_uk": "Медичний підсумок M-Tac Elite Rip Off Gen.II, койот",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7182,7 +7128,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7197,7 +7143,7 @@
        "code": "2000000211947",
        "name_ru": "Подсумок M-Tac для турникета закрытый Flap, мультикам",
        "name_uk": "Підсумок M-Tac для турнікета закритий Flap, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7209,7 +7155,7 @@
    "brand": "M-Tac",
    "line": "pouches",
    "vg": 612048,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7224,7 +7170,7 @@
        "code": "2000000189086",
        "name_ru": "Медицинский подсумок M-Tac горизонтальный ROLL Elite, пиксель ММ14",
        "name_uk": "Медичний підсумок M-Tac горизонтальний ROLL Elite, піксель ММ14",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -7239,7 +7185,7 @@
        "code": "2000000251851",
        "name_ru": "Медицинский подсумок M-Tac горизонтальный ROLL Elite, Foliage Green",
        "name_uk": "Медичний підсумок M-Tac горизонтальний ROLL Elite, Foliage Green",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     },
@@ -7254,7 +7200,7 @@
        "code": "2000000210520",
        "name_ru": "Медицинский подсумок M-Tac горизонтальный ROLL Elite, койот",
        "name_uk": "Медичний підсумок M-Tac горизонтальний ROLL Elite, койот",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7266,7 +7212,7 @@
    "brand": "Balak Wear",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7281,7 +7227,7 @@
        "code": "2000000207612",
        "name_ru": "Подсумок Balak Wear «Sock» для турникета, мультикам",
        "name_uk": "Підсумок Balak Wear «Sock» для турнікета, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7293,7 +7239,7 @@
    "brand": "Balak Wear",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7308,7 +7254,7 @@
        "code": "2000000229331",
        "name_ru": "Подсумок Balak Wear «Orion» для турникета, мультикам",
        "name_uk": "Підсумок Balak Wear «Orion» для турнікета, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7320,7 +7266,7 @@
    "brand": "Balak Wear",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7335,7 +7281,7 @@
        "code": "2000000229324",
        "name_ru": "Крепление Balak Wear Side Pipe для турникета, мультикам",
        "name_uk": "Кріплення Balak Wear Side Pipe для турнікета, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7347,7 +7293,7 @@
    "brand": "Balak Wear",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7362,7 +7308,7 @@
        "code": "2000000229317",
        "name_ru": "Крепление Balak Wear Pipe для турникета, мультикам",
        "name_uk": "Кріплення Balak Wear Pipe для турнікета, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7374,7 +7320,7 @@
    "brand": "Balak Wear",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7389,7 +7335,7 @@
        "code": "2000000229348",
        "name_ru": "Подсумок для аптечки Balak Wear IFAK Mosquito V2, мультикам",
        "name_uk": "Підсумок для аптечки Balak Wear IFAK Mosquito V2, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7401,7 +7347,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7416,7 +7362,7 @@
        "code": "2000000195025",
        "name_ru": "Подсумок-аптечка горизонтальная GiG Military Quick-Snap, мультикам",
        "name_uk": "Підсумок-аптечка горизонтальна GiG Military Quick-Snap, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7428,7 +7374,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7443,7 +7389,7 @@
        "code": "2000000196541",
        "name_ru": "Подсумок GiG Military для турникета закрытый, мультикам",
        "name_uk": "Підсумок GiG Military для турнікета закритий, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7455,7 +7401,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7470,7 +7416,7 @@
        "code": "2000000196558",
        "name_ru": "Подсумок GiG Military для турникета эластичный, мультикам",
        "name_uk": "Підсумок GiG Military для турнікета еластичний, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7482,7 +7428,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7497,7 +7443,7 @@
        "code": "2000000196671",
        "name_ru": "Подсумок-аптечка GiG Military Quick-Snap, мультикам",
        "name_uk": "Підсумок-аптечка GiG Military Quick-Snap, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7509,7 +7455,7 @@
    "brand": "GiG Military",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7524,7 +7470,7 @@
        "code": "2000000196688",
        "name_ru": "Подсумок-аптечка GiG Military Pro Quick-Snap, мультикам",
        "name_uk": "Підсумок-аптечка GiG Military Pro Quick-Snap, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7536,7 +7482,7 @@
    "brand": "А.Т.А.К.А",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7551,7 +7497,7 @@
        "code": "2000000244297",
        "name_ru": "Медицинский подсумок А.Т.А.К.А. A.M.I.A.K. А2 SOF с быстрым сбросом, мультикам",
        "name_uk": "Медичний підсумок А.Т.А.К.А. A.M.I.A.K. А2 SOF зі швидким скиданням, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7563,7 +7509,7 @@
    "brand": "А.Т.А.К.А",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7578,7 +7524,7 @@
        "code": "2000000258706",
        "name_ru": "Медицинский подсумок А.Т.А.К.А. A.M.I.A.K. XS с быстрым сбросом, мультикам",
        "name_uk": "Медичний підсумок А.Т.А.К.А. A.M.I.A.K. XS зі швидким скиданням, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7590,7 +7536,7 @@
    "brand": "А.Т.А.К.А",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7605,7 +7551,7 @@
        "code": "2000000258799",
        "name_ru": "Подсумок А.Т.А.К.А. для турникета и маркера V2, мультикам",
        "name_uk": "Підсумок А.Т.А.К.А. для турнікета та маркера V2, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }
@@ -7617,7 +7563,7 @@
    "brand": "Agilite",
    "line": "pouches",
    "vg": null,
-   "in_csv": false,
+   "in_csv": true,
    "in_xml": false,
    "pics": [],
    "sizes": {
@@ -7632,7 +7578,7 @@
        "code": "2000000245331",
        "name_ru": "Медицинский подсумок Agilite MD2 Compact, мультикам",
        "name_uk": "Медичний підсумок Agilite MD2 Compact, мультикам",
-       "in_csv": false
+       "in_csv": true
       }
      ]
     }

@@ -78,8 +78,9 @@ one article each (catalog keys peltor-*; «line» earmuffs / earmuff-accessories
 the Ballistic article, Ідентифікатор_товару BAL-<article>). Headsets / earmuffs in the new Prom group «3M Peltor» g159475858,
 PTT buttons and parts in «Аксесуари для активних навушників» 110359816. Imported 7 Dec 2026 and HIDDEN until SEO's names, texts
 and first-photo cards are in: product + listing «in_csv»: false (read, in state.json and ballistic.xml, NOT in
-prom/ballistic_stock.csv — a link row with Наявність publishes a hidden listing again). When SEO says they are published: set
-in_csv true on the product and its «prom» listing, `python3 ballistic/build_ballistic.py csv`, push outside a stock window.
+prom/ballistic_stock.csv — a link row with Наявність publishes a hidden listing again). SEO published 13 of them; **in_csv true
+since 12 Dec 2026** (owner: «include all those listings», after a check found them live with frozen stock). **peltor-comtac-vi-j11
+(p3305337938) stays hidden on purpose and stays in_csv false — never add it.**
 Selling price = РРЦ (price_fixed = РРЦ at import; ESS rule of 15 Nov 2026). Not in market.py, not in Rozetka. Left off on
 purpose (only reported if they ever appear): Sport Tactical 500 and the M171/2 windshield (Ballistic shows one price and no
 РРЦ), ComTac III Dual Neckband (1 piece on 7 Dec).
@@ -175,5 +176,7 @@ IFAK) pouches. Colours of one model are ONE Prom listing with the «Колір»
 the swatches of the page (sizes keyed by article, size = colour word). Prom IDs p3309064765–855 (size «prom» uid). Price =
 RRP per article. Imported 9 Dec 2026 and HIDDEN until SEO's names, texts and first-photo cards are in: product + listing
 «in_csv»: false (read, in state.json, NOT in prom/ballistic_stock.csv; a link row with Наявність would publish them again).
-in_xml false. Not on Rozetka, not in market.py. When SEO publishes: set in_csv true on the product and every «prom» listing,
-run `python3 ballistic/build_ballistic.py csv`, push outside a stock window.
+in_xml false. Not on Rozetka, not in market.py. SEO published them 9 Dec 2026; **in_csv true since 12 Dec 2026** (owner: «include
+all those listings»): 74 pages / 89 articles / 89 Prom rows, each variant group one block with the Prom base first. The two EDC
+organisers pouch-26070 (2000000212906) and pouch-7191 (2000000044415) were deleted on Prom 9 Dec 2026 (owner) and removed from
+the catalog, state.json and cost.json on 12 Dec 2026.
