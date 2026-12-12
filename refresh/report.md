@@ -1,44 +1,30 @@
-# Stock refresh 2026-12-11 23:29 (Kyiv) — BIG check
+# Stock refresh 2026-12-12 03:28 (Kyiv) — SMALL check (in-stock items only)
 
 - Offers: 1193; status counts: {'5': 492, '+': 451, '3': 248, '-': 2}
-- get_product lookups: 332; skipped as out of stock by sweep: 208
-- Changed since last run: 4
-- On MyDrop but out of stock (no size with stock): 285
-- Codes not found on MyDrop (written as out of stock «-»): 2
+- get_product lookups: 229; skipped as out of stock by sweep: 91
+- Changed since last run: 0
+- On MyDrop but out of stock (no size with stock): 136
+- Codes not found on MyDrop (written as out of stock «-»): 0
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 0 of 0
 - Sets with hidden parts (112): browser data 0.2 h old — used
-- MyDrop sizes without an article (sku empty): 7 — 3 matched by refresh/sku_alias.json, 4 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 10
+- MyDrop sizes without an article (sku empty): 5 — 3 matched by refresh/sku_alias.json, 2 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 2
 
 ## Changes
 
-- 1005-0121-M: 3 None → + 1
-- 110102: 3 None → + 1
-- 87001: 3 None → + 1
-- 87002: 3 None → + 1
 
 ## MyDrop sizes without an article (sku empty) — tell the owner about every NOT matched line
 
 - matched: 20610-ХЛ ← product 1896725, size id:19691780 «Хвойний ліс -», stock 5
 - matched: 20225-М-О ← product 4126211, size id:19691787 «Мультикам -», stock 1
 - matched: 0308-0121-00 ← product 702077, size id:19691773 «Мультикам», stock 14
-- **NOT matched: product 3794975, size id:19691784 «24*16», stock 0**
 - **NOT matched: product 5456226, size id:19691801 «Чорний», stock 8**
-- **NOT matched: product 600260, size id:19691771 «Мультикам», stock 0**
 - **NOT matched: product 706037, size id:19691774 «Мультикам», stock В наявності**
 
 ## Our codes missing from their looked-up MyDrop product (written as made to order) — tell the owner
 
-- **0302-0121-00** (product 600260)
-- **0302-0215-00** (product 601002)
-- **0303-2601-00** (product 833580)
-- **0303-2602-00** (product 833579)
-- **0305-0215-00** (product 518371)
-- **0308-0215-00** (product 518370)
-- **112416-2-К** (product 3794975)
-- **2202-0216-00** (product 5381904)
+- **20225-АМ** (product 1895831)
 - **2205-0125-00** (product 5456226)
-- **2301-0101-00** (product 3081688)
 
 ## Kits in stock from their parts (kits.json)
 
@@ -183,4 +169,4 @@
 
 ## Not found on MyDrop
 
-2808-0116-00 1012
+
