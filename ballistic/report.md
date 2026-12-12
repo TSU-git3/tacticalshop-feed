@@ -1,6 +1,6 @@
-# Ballistic stock check 2026-12-11 23:58 Kyiv
+# Ballistic stock check 2026-12-12 03:59 Kyiv
 
-Codes: 376 · read: 374 · CSV: «!» 137, «+» 70, «-» 53 · buy prices known: 374
+Codes: 376 · read: 376 · CSV: «!» 137, «+» 70, «-» 53 · buy prices known: 374
 
 ## Stock changes since last run
 none
@@ -9,8 +9,7 @@ none
 none
 
 ## Not read this run
-2000000079189 (ESS CDI Max…, Terrain Tan) — not read this run, last value kept
-2000000134123 (ESS CDI Max…, Black) — not read this run, last value kept
+none
 
 ## Sizes on Ballistic that are not on Prom (need an import)
 ess-5b 2000000222271 «Розпродано» Розпродано
@@ -83,12 +82,12 @@ pouch-24019 2000000187174 «Multicam» В наявності: 1
 none
 
 ## Collector errors
-ess-cdi-max ERR Failed to fetch
+none
 
 ## Prom cabinet targets (MSS variants, stock only — RUNBOOK step 5b)
 2000000001302 → variant 3295882177 of p2371063936: «Немає в наявності»
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 41
 
-## Prom cabinet result (2026-12-11 23:59 Kyiv)
+## Prom cabinet result (2026-12-12 04:00 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
