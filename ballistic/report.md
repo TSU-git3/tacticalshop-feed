@@ -1,28 +1,9 @@
-# Ballistic stock check 2026-12-12 20:00 Kyiv
+# Ballistic stock check 2026-12-12 23:58 Kyiv
 
 Codes: 376 · read: 376 · CSV: «!» 135, «+» 71, «-» 54 · buy prices known: 374
 
 ## Stock changes since last run
-2000000144894 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 15, 13950] → ['+', 14]
-2000000070919 Зимові тактичні штани Tennier ECWCS Gen III L…, M/R: ['+', 9, 10899] → ['+', 8]
-2000000070780 Зимові тактичні штани Tennier ECWCS Gen III L…, M/L: ['+', 2, 10899] → ['+', 3]
-2000000172156 Зимовий комплект Tennier ECWCS Gen III Level …, S/L: ['+', 27, 23220] → ['+', 25]
-2000000182322 Зимовий комплект Tennier ECWCS Gen III Level …, L/R: ['+', 6, 23220] → ['+', 4]
-2000000246222 Зимовий комплект Tennier ECWCS Gen III Level …, XL/R: ['+', 2, 23220] → ['+', 1]
-2000000246239 Зимовий комплект Tennier ECWCS Gen III Level …, XL/L: ['+', 7, 23220] → ['+', 8]
-2000000065489 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 11, 14199] → ['+', 10]
-2000000066035 Зимова тактична куртка Tennier ECWCS Gen III …, M/R: ['+', 38, 14199] → ['+', 36]
-2000000066059 Зимова тактична куртка Tennier ECWCS Gen III …, M/L: ['+', 16, 14199] → ['+', 17]
-2000000252643 Зимовий тактичний комплект Carinthia MIG 4.0 …, XL: ['+', 4, 25875] → ['+', 3]
-2000000224800 Зимовий комплект Tennier ECWCS Gen III Level …, M/R: ['+', 3, 24599] → ['+', 1]
-2000000211206 Зимова тактична куртка Tennier ECWCS Gen III …, M/R: ['+', 3, 14899] → ['+', 2]
-7700000027771 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 256, 1099] → ['+', 255]
-2000000150413 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 5, 1099] → ['+', 4]
-2000000223926 ESS Credence…, Mirrored Brass: ['+', 2, 5850] → ['+', 1]
-2000000065557 Зимовий комплект Tennier ECWCS Gen III Level …, S/R: ['+', 1, 23769] → ['-', 0]
-2000000196596 Сумка для скидання магазинів GiG Military Com…, мультикам: ['+', 8, 850] → ['+', 7]
-2000000249124 Підсумок для скидання магазинів Agilite Mag-R…, мультикам: ['+', 5, 3443] → ['+', 4]
-2000000245331 Медичний підсумок Agilite MD2 Compact…, мультикам: ['+', 8, 4320] → ['+', 7]
+none
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -107,6 +88,3 @@ none
 2000000001302 → variant 3295882177 of p2371063936: «Немає в наявності»
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 41
-
-## Prom cabinet result (2026-12-12 20:01 Kyiv)
-CABINET ok · 3 variants · 0 changed · 3 already right
