@@ -102,3 +102,6 @@ none
 2000000001302 → variant 3295882177 of p2371063936: «Немає в наявності»
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 41
+
+## Prom cabinet result (2026-12-12 16:00 Kyiv)
+CABINET ok · 3 variants · 0 changed · 3 already right
