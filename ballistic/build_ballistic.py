@@ -113,7 +113,7 @@ def write_csv(cat, state):
             if a == '+':
                 nal, kil = ('!' if (q is not None and q > READY_MIN) else '+'), ('' if q is None else str(q))
             else:
-                nal, kil = '-', '0'
+                nal, kil = '-', ''   # Кількість EMPTY, never 0: Prom refuses form saves on not_avail + 0 (13 Dec 2026)
             vg = '' if p.get('vg') is None else str(p['vg'])
             if 'prom' in sz:
                 # ESS (11 Nov 2026): one Ballistic article -> one or more Prom listings (reopened twins), each matched by

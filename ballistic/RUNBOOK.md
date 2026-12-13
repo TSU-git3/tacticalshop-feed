@@ -93,7 +93,8 @@ Schedule (owner, 25 Oct 2026: same time frame as the Kiborg/Militex checks): sta
 
 Outputs (same data):
 - `prom/ballistic_stock.csv` — pulled by Prom's import-by-link (second link; ticks: price, Наявність, Кількість only;
-  «Залишити без змін»; «Раз на 4 години»).
+  «Залишити без змін»; «Раз на 4 години»). Sold out = `-` with Кількість EMPTY, never `0` (13 Dec 2026: Prom refuses
+  form saves on a «Немає в наявності» listing holding stock 0).
 - `ballistic.xml` — **the Ballistic link for HugeProfit** (owner, 14 Nov 2026: Kiborg/Militex and Ballistic are two separate
   XML links): https://raw.githubusercontent.com/TSU-git3/tacticalshop-feed/main/ballistic.xml. EVERY Ballistic article in
   `catalog.json` is its own offer (Level 7, braces, ESS, earmuffs, Revision / Wiley X, slings, ECWCS Level 5/6, Snugpak) —

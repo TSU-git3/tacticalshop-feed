@@ -4,5 +4,9 @@
 "id:19691773": {"code": "0308-0121-00", "pid": "702077", "title": "Мультикам", "checked": "9 Dec 2026 ~22:00 Kyiv: single-size product, product sku 0308-0121-00, stock 14; owner 9 Dec «Fix what has to be fixed»"},
 "id:19691780": {"code": "20610-ХЛ", "pid": "1896725", "title": "Хвойний ліс -", "checked": "8 + 9 Dec 2026: 20610 product, the only Хвойний ліс size, stock 5; owner 9 Dec «Fix what has to be fixed»"},
 "id:19691787": {"code": "20225-М-О", "pid": "4126211", "title": "Мультикам -", "checked": "8 + 9 Dec 2026: 20225-О product, the only Мультикам size, stock 1; owner 9 Dec «Fix what has to be fixed»"}
+},
+"_sku_map_note": "MyDrop article -> our different Prom code for the SAME product (hand-checked only, never from a scheduled run). build_feed.py build copies that MyDrop size's stock to our code when the look-up of that exact product returns the article.",
+"sku_map": {
+"2321-0101-00": {"code": "2301-0101-00", "pid": "3081688", "prom": "3238301528", "checked": "13 Dec 2026 ~20:00 London: MyDrop card 3081688 «Тактичний підсумок під 1 магазин Militex cordura USA Multicam», one size 9274891 sku 2321-0101-00, stock 9, 770 ₴ = our Prom p3238301528 (Код товару 2301-0101-00, 770 ₴); kiborg.com.ua also lists 2321-0101-00. Owner 13 Dec: «Check which article the stock link uses and fix it if it's wrong». Remove this entry if the listing's article is changed to 2321-0101-00."}
 }
 }

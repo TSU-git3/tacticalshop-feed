@@ -50,6 +50,10 @@ try:      # hand-checked MyDrop sizes without an article -> our code (owner, 9 D
     SKU_ALIAS = json.load(open(os.path.join(ROOT, 'sku_alias.json'), encoding='utf-8'))['alias']
 except (OSError, ValueError, KeyError):
     SKU_ALIAS = {}
+try:      # hand-checked MyDrop article -> our different Prom code, same product (owner, 13 Dec 2026: 2321-0101-00 -> 2301-0101-00)
+    SKU_MAP = json.load(open(os.path.join(ROOT, 'sku_alias.json'), encoding='utf-8')).get('sku_map', {})
+except (OSError, ValueError):
+    SKU_MAP = {}
 
 
 TITLES_PATH = os.path.join(ROOT, 'mydrop_titles.json')
@@ -301,6 +305,12 @@ def build():
             alias_used.append((a['code'], pid, sid, title, stock))
         else:
             nosku_open.append((pid, sid, title, stock))
+    # MyDrop article that differs from our Prom code for the same product (refresh/sku_alias.json «sku_map»,
+    # hand-checked only): the MyDrop size's stock is written to our code.
+    for msku, m in SKU_MAP.items():
+        if msku in sizes and sizes[msku][1] == str(m.get('pid')) and m.get('code') in PRODUCTS and m['code'] not in sizes:
+            sizes[m['code']] = sizes[msku]
+            alias_used.append((m['code'], str(m['pid']), 'sku:' + msku, '', sizes[msku][0]))
     gone = sorted(c for c in PRODUCTS if c not in KITS and c not in sizes and cmap.get(c) in looked)
     prev = {}
     try:
@@ -861,7 +871,10 @@ def write_prom_csv(result):
         elif a.isdigit():
             nal, kil = a, ''
         else:
-            nal, kil = '-', '0'
+            # Кількість EMPTY, never 0 (owner + SEO, 12-13 Dec 2026): Prom refuses every form save on a
+            # «Немає в наявності» listing that holds stock 0 («Даний статус Наявності недоступний, якщо
+            # немає залишків товарів»); empty = quantity null, which Prom accepts.
+            nal, kil = '-', ''
         rows.append([code, u['uid'], 'KIB-' + code, u['grp'], str(PRODUCTS[code]['price']), 'UAH', u['unit'], nal, kil])
     content_path = os.path.join(PROM_DIR, 'content.csv')
     if os.path.exists(content_path):
