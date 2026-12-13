@@ -1,19 +1,18 @@
-# Ballistic stock check 2026-12-13 08:06 Kyiv
+# Ballistic stock check 2026-12-13 12:04 Kyiv
 
-Codes: 374 · read: 369 · CSV: «!» 227, «+» 81, «-» 54 · buy prices known: 372
+Codes: 374 · read: 374 · CSV: «!» 226, «+» 82, «-» 54 · buy prices known: 372
 
 ## Stock changes since last run
-none
+2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 3, 13950] → ['+', 2]
+2000000148564 Зимові тактичні штани Tennier ECWCS Gen III L…, L/L: ['+', 6, 10999] → ['+', 5]
+2000000066035 Зимова тактична куртка Tennier ECWCS Gen III …, M/R: ['+', 36, 14199] → ['+', 35]
+2000000242903 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 18, 1099] → ['+', 17]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
 
 ## Not read this run
-2000000070858 (Зимові тактичні штани Tennier ECWCS Gen …, S/L) — not read this run, last value kept
-2000000182384 (Зимовий комплект Tennier ECWCS Gen III L…, M/L) — not read this run, last value kept
-2000000215006 (Зимовий тактичний комплект Carinthia MIG…, L) — not read this run, last value kept
-2000000252643 (Зимовий тактичний комплект Carinthia MIG…, XL) — not read this run, last value kept
-2000000224794 (Зимовий комплект Tennier ECWCS Gen III L…, S/R) — not read this run, last value kept
+none
 
 ## Sizes on Ballistic that are not on Prom (need an import)
 ess-5b 2000000222271 «Розпродано» Розпродано
@@ -82,15 +81,12 @@ pouch-24019 2000000187174 «Multicam» В наявності: 1
 none
 
 ## Collector errors
-23191 Medium Long HTTP 400
-26345 Large HTTP 400
-26345 X-Large HTTP 400
-27130 CUR HTTP 400
+none
 
 ## Prom cabinet targets (MSS variants, stock only — RUNBOOK step 5b)
 2000000001302 → variant 3295882177 of p2371063936: «Немає в наявності»
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 41
 
-## Prom cabinet result (2026-12-13 08:07 Kyiv)
+## Prom cabinet result (2026-12-13 12:05 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
