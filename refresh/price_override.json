@@ -1,7 +1,14 @@
 {
  "_about": "Owner's own retail prices below the MyDrop recommended retail. build_feed.py applies the «prices» entries over refresh/catalog.json to stock.xml and prom/prom_stock.csv on every run. Remove or add an entry only on the owner's instruction.",
  "since": "2026-11-05",
- "prices": {},
+ "prices": {
+  "17035-2-К": {
+   "price": 2400,
+   "rrp": 3900,
+   "listing": "3238301054 Militex сумка-напашник (variant 3314525655, 2 клас M)",
+   "why": "Owner, 13 Dec 2026 (via SEO, vault inbox/to_import): price 2,400; MyDrop RRP 3,900 is a supplier typo (drop 1,805 < XL drop 2,065)."
+  }
+ },
  "history": [
   {
    "date": "2026-11-21",
@@ -158,6 +165,10 @@
      "listing": "3238301067 Kiborg Modular X-1"
     }
    }
+  },
+  {
+   "date": "2026-12-13",
+   "change": "17035-2-К added at 2,400 (owner's price; MyDrop RRP 3,900 is a typo). Class-pair merge pair 46."
   }
  ]
 }
