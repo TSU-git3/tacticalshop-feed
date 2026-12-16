@@ -1,9 +1,24 @@
-# Ballistic stock check 2026-12-16 07:58 Kyiv
+# Ballistic stock check 2026-12-16 11:59 Kyiv
 
-Codes: 374 · read: 374 · CSV: «!» 218, «+» 87, «-» 57 · buy prices known: 372
+Codes: 374 · read: 374 · CSV: «!» 217, «+» 88, «-» 57 · buy prices known: 372
 
 ## Stock changes since last run
-none
+2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 3, 13950] → ['+', 4]
+2000000148526 Зимові тактичні штани Tennier ECWCS Gen III L…, S/R: ['+', 21, 10899] → ['+', 23]
+2000000065496 Зимова тактична куртка Tennier ECWCS Gen III …, XL/R: ['+', 8, 14199] → ['+', 9]
+7700000027771 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 241, 1099] → ['+', 243]
+2000000242903 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 19, 1099] → ['+', 41]
+2000000150406 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Short: ['+', 40, 1099] → ['+', 42]
+2000000049984 ESS Crossbow Suppressor 2X…, 2 лінзи: ['+', 4, 5850] → ['+', 5]
+2000000223926 ESS Credence…, Mirrored Brass: ['+', 1, 5850] → ['+', 2]
+2000000204635 Earmor M32 PLUS…, Foliage Green: ['+', 3, 3555] → ['+', 4]
+2000000021874 Балістичні окуляри Revision StingerHawk U.S. …, Regular: ['+', 13, 5850] → ['+', 12]
+2000000203423 Балістична маска Wiley X Spear DUAL з подвійн…, -: ['+', 7, 8145] → ['+', 6]
+2000000172262 Софтшел комплект Tennier ECWCS Gen III Level …, XL/R: ['+', 7, 22199] → ['+', 8]
+2000000181615 Зимовий військовий спальний мішок Carinthia D…, L: ['+', 4, 11199] → ['+', 2]
+2000000067940 Зимовий комплект Tennier ECWCS Gen III Level …, S/S: ['-', 0, 24899] → ['+', 1]
+2000000067957 Зимовий комплект Tennier ECWCS Gen III Level …, L/L: ['+', 1, 24899] → ['-', 0]
+2000000196558 Підсумок GiG Military для турнікета еластични…, мультикам: ['+', 12, 248] → ['+', 13]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -26,6 +41,8 @@ b3-31 2000000260235 «X-Small Short» В наявності: 1
 b3-33 2000000254593 «Small Regular» Розпродано
 b3-33 2000000254586 «Small Long» Розпродано
 b3-33 2000000247465 «Medium Regular» Розпродано
+b3-34 2000000262529 «X-Large Regular» Розпродано
+b3-34 2000000262536 «X-Large Long» Розпродано
 b3-35 2000000197296 «Small Short» Розпродано
 b3-35 2000000197258 «Small Regular» Розпродано
 b3-35 2000000197272 «Medium Long» Розпродано
@@ -84,6 +101,3 @@ none
 2000000001302 → variant 3295882177 of p2371063936: «Немає в наявності»
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 40
-
-## Prom cabinet result (2026-12-16 07:59 Kyiv)
-CABINET ok · 3 variants · 0 changed · 3 already right
