@@ -1,9 +1,18 @@
-# Ballistic stock check 2026-12-17 07:59 Kyiv
+# Ballistic stock check 2026-12-17 12:00 Kyiv
 
-Codes: 374 · read: 374 · CSV: «!» 217, «+» 85, «-» 60 · buy prices known: 372
+Codes: 374 · read: 374 · CSV: «!» 215, «+» 87, «-» 60 · buy prices known: 372
 
 ## Stock changes since last run
-none
+2000000246222 Зимовий комплект Tennier ECWCS Gen III Level …, XL/R: ['+', 1, 23220] → ['+', 2]
+2000000252599 Вогнестійкий зимовий тактичний комплект Carin…, S: ['-', 0, 23175] → ['+', 2]
+2000000231723 Вогнестійкий зимовий тактичний комплект Carin…, M: ['+', 5, 23175] → ['+', 7]
+2000000249674 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, X-Long: ['+', 3, 1099] → ['+', 2]
+7700000011985 Софтшел штани ECWCS Gen III Level 5 Soft Shel…, S/R: ['+', 14, 4500] → ['+', 13]
+2000000172262 Софтшел комплект Tennier ECWCS Gen III Level …, XL/R: ['+', 8, 22199] → ['+', 7]
+2000000004921 Мембранні штани ECWCS Gen III Level 6 Gore-Te…, M/R: ['+', 49, 3600] → ['+', 53]
+2000000058665 Мембранні штани ECWCS Gen III Level 6 Gore-Te…, M/L: ['+', 8, 3600] → ['+', 18]
+2000000105086 Сумка-напашник M-Tac GEN.II Elite…, мультикам: ['+', 3, 1404] → ['+', 2]
+2000000244259 Підсумок А.Т.А.К.А. Fast Mag MK4 для магазину…, мультикам: ['+', 2, 675] → ['+', 1]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -26,8 +35,8 @@ b3-31 2000000260235 «X-Small Short» В наявності: 1
 b3-33 2000000254593 «Small Regular» Розпродано
 b3-33 2000000254586 «Small Long» Розпродано
 b3-33 2000000247465 «Medium Regular» Розпродано
-b3-34 2000000262529 «X-Large Regular» Розпродано
-b3-34 2000000262536 «X-Large Long» Розпродано
+b3-34 2000000262529 «X-Large Regular» В наявності: 4
+b3-34 2000000262536 «X-Large Long» В наявності: 2
 b3-35 2000000197296 «Small Short» Розпродано
 b3-35 2000000197258 «Small Regular» Розпродано
 b3-35 2000000197272 «Medium Long» Розпродано
@@ -86,6 +95,3 @@ none
 2000000001302 → variant 3295882177 of p2371063936: «Немає в наявності»
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 40
-
-## Prom cabinet result (2026-12-17 07:59 Kyiv)
-CABINET ok · 3 variants · 0 changed · 3 already right
