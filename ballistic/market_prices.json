@@ -1,6 +1,6 @@
 {
  "note": "Prom competitor targets (see ballistic/market.py)",
- "checked": "2026-12-15 13:16",
+ "checked": "2026-12-18 13:15",
  "colour_checked": {
   "2858589556": "olive",
   "2853185899": "grey",
@@ -30,7 +30,14 @@
    "sellers": 0,
    "why": "only 0 other seller(s) with this model + colour in stock",
    "offers": [],
-   "review": []
+   "review": [
+    [
+     15490,
+     "US military store",
+     "2273056186",
+     "Зимова куртка Level 7 армії США ECWCS Gen III"
+    ]
+   ]
   },
   "16728": {
    "name": "Зимові тактичні штани Tennier ECWCS Gen III Level 7 армії США, мультикам",
@@ -126,10 +133,16 @@
    "name": "Зимовий комплект Tennier ECWCS Gen III Level 7 армії США (куртка + штани), сірий",
    "rrp": 23220,
    "target": null,
-   "cheapest": 22500,
-   "sellers": 4,
-   "why": "cheapest competitor 22500 ≤ our РРЦ 23220",
+   "cheapest": 21297,
+   "sellers": 5,
+   "why": "cheapest competitor 21297 ≤ our РРЦ 23220",
    "offers": [
+    [
+     21297,
+     "BUNTAR",
+     "3289053109",
+     "Зимовий костюм Tennier Gen III ECWCS level 7 "
+    ],
     [
      22500,
      "FORSTEP",
@@ -175,8 +188,8 @@
    "rrp": 13499,
    "target": 14199,
    "cheapest": 14260,
-   "sellers": 4,
-   "why": "cheapest competitor 14260 (4 sellers) −1 % → …99 = 14199",
+   "sellers": 3,
+   "why": "cheapest competitor 14260 (3 sellers) −1 % → …99 = 14199",
    "offers": [
     [
      14260,
@@ -191,19 +204,20 @@
      "Зимова куртка Tennier ECWCS Gen III level 7 M"
     ],
     [
-     14900,
-     "Usa-Ukraine-ua",
-     "2390434093",
-     "Куртка Tennier ECWCS Gen III level 7 Multicam"
-    ],
-    [
      14939,
      "Каратель",
      "2735632241",
      "Зимова куртка Tennier ECWCS Gen III level 7 M"
     ]
    ],
-   "review": []
+   "review": [
+    [
+     15490,
+     "US military store",
+     "2273056186",
+     "Зимова куртка Level 7 армії США ECWCS Gen III"
+    ]
+   ]
   },
   "27130": {
    "name": "Зимовий комплект Tennier ECWCS Gen III Level 7 (куртка + штани), койот",
@@ -250,24 +264,11 @@
   "16717": {
    "name": "Зимовий комплект Tennier ECWCS Gen III Level 7 армії США (куртка + штани), мультикам",
    "rrp": 23760,
-   "target": 24899,
-   "cheapest": 25090,
-   "sellers": 2,
-   "why": "cheapest competitor 25090 (2 sellers) −1 % → …99 = 24899",
-   "offers": [
-    [
-     25090,
-     "\"Vartovy\" - інтерн",
-     "3101451475",
-     "Комплект Tennier ECWCS Gen III level 7 Multic"
-    ],
-    [
-     25459,
-     "Каратель",
-     "3101345891",
-     "Комплект Tennier ECWCS Gen III level 7 Multic"
-    ]
-   ],
+   "target": null,
+   "cheapest": null,
+   "sellers": 0,
+   "why": "only 0 other seller(s) with this model + colour in stock",
+   "offers": [],
    "review": [
     [
      25872,
@@ -304,24 +305,25 @@
      "Зимова тактична куртка Tennier Ind ECWCS Gen "
     ]
    ],
-   "review": []
+   "review": [
+    [
+     15490,
+     "US military store",
+     "2273056186",
+     "Зимова куртка Level 7 армії США ECWCS Gen III"
+    ]
+   ]
   },
   "26345": {
    "name": "Зимовий тактичний комплект Carinthia MIG 4.0 G-Loft (куртка + штани), оливковий",
    "rrp": 25875,
    "target": null,
-   "cheapest": 20000,
-   "sellers": 3,
-   "why": "cheapest competitor 20000 ≤ our РРЦ 25875",
+   "cheapest": 20700,
+   "sellers": 2,
+   "why": "cheapest competitor 20700 ≤ our РРЦ 25875",
    "offers": [
     [
-     20000,
-     "Флеш Оригінал",
-     "2600181441",
-     "Комплект зимовий Carinthia MIG 4.0, Розмір: S"
-    ],
-    [
-     23000,
+     20700,
      "Интернет- магазин ",
      "2858589556",
      "Комплект зимовий Carinthia MIG 4.0. Оригінал"
@@ -333,14 +335,7 @@
      "Комплект зимовий Carinthia MIG 4.0, Olive, Sm"
     ]
    ],
-   "review": [
-    [
-     15500,
-     "Monolit",
-     "2798285500",
-     "Зимовий тактичний комплект Carinthia MIG 4.0,"
-    ]
-   ]
+   "review": []
   },
   "26425": {
    "name": "Зимова тактична куртка Carinthia MIG 4.0 G-Loft, мультикам",
@@ -375,6 +370,12 @@
      "Утеплена тактична куртка Carinthia MIG 4.0, X"
     ],
     [
+     12033,
+     "П О Д А Р У Н О К",
+     "3305082859",
+     "Тактична утеплена куртка Carinthia MIG 4.0, X"
+    ],
+    [
      18480,
      "ARMEYKA.UA- оптово",
      "3258644067",
@@ -403,25 +404,19 @@
      "Tactical Shop in U",
      "2548603889",
      "Куртка Carinthia MIG 4.0 зимова, MultiCam, M"
-    ],
-    [
-     22000,
-     "Інтернет-магазин G",
-     "3047105831",
-     "Куртка зимова Carinthia MIG 4.0, MultiCam, S"
     ]
    ],
    "review": [
     [
-     21280,
-     "MEGATOCHKA",
-     "3227583980",
+     21380,
+     "\"Воєнторг Роздріб/",
+     "2829962423",
      "Куртка Carinthia MIG 4.0 зимова, Зимовий каму"
     ],
     [
      21380,
-     "\"Воєнторг Роздріб/",
-     "2829962423",
+     "Space",
+     "3308534366",
      "Куртка Carinthia MIG 4.0 зимова, Зимовий каму"
     ],
     [
@@ -435,12 +430,6 @@
      "СТАЛЕВИЙ КРОК",
      "3195430043",
      "Куртка Carinthia MIG 4.0 зимова, Зимовий каму"
-    ],
-    [
-     21895.4,
-     "Velmoro",
-     "3272394330",
-     "Куртка чоловіча Carinthia MIG 4.0 зимова, Зим"
     ],
     [
      21950,
@@ -590,14 +579,21 @@
      "Зимовий спальник Carinthia Defence 6, Olive, "
     ]
    ],
-   "review": []
+   "review": [
+    [
+     9500,
+     "Військторг Гайдама",
+     "1945553410",
+     "Австрійський спальний мішок CARINTHIA DEFENCE"
+    ]
+   ]
   },
   "23878": {
    "name": "Зимовий військовий спальний мішок Carinthia Defence 4, олива, до −15 °C, L",
    "rrp": 9450,
    "target": null,
    "cheapest": 4950,
-   "sellers": 7,
+   "sellers": 8,
    "why": "cheapest competitor 4950 ≤ our РРЦ 9450",
    "offers": [
     [
@@ -623,6 +619,12 @@
      "BRAND UKR",
      "3100828695",
      "Спальний мішок Carinthia Defence 4 Olive до -"
+    ],
+    [
+     6300,
+     "KyivStore",
+     "3317368528",
+     "Зимовий спальний мішок Carinthia Defence 4 Ol"
     ],
     [
      6999,
@@ -657,18 +659,6 @@
      "Спальний мішок зимовий тактичний Carinthia De"
     ],
     [
-     6999,
-     "СПЕЦ-ЦЕНТР",
-     "3100448859",
-     "Спальний мішок спальник зимовий Carinthia Def"
-    ],
-    [
-     10281,
-     "Л І С О В И Й",
-     "3197763208",
-     "Австрійський спальний мішок CARINTHIA DEFENCE"
-    ],
-    [
      10281,
      "Л І С О В И Ч О К",
      "3249778417",
@@ -679,6 +669,18 @@
      "ТМ EKOSTAR",
      "3158035486",
      "Зимовий спальник Carinthia Defence 4 (ЕКОБОКС"
+    ],
+    [
+     10626,
+     "ЕКОБОКС",
+     "3163854699",
+     "Зимовий спальник Carinthia Defence 4 EKOBOX"
+    ],
+    [
+     13500,
+     "Ноутбук бу",
+     "2925079340",
+     "Зимовий Спальный мішок Carinthia Defence 4 (S"
     ]
    ]
   }
