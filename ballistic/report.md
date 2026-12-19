@@ -1,9 +1,10 @@
-# Ballistic stock check 2026-12-19 15:58 Kyiv
+# Ballistic stock check 2026-12-19 19:58 Kyiv
 
 Codes: 374 · read: 374 · CSV: «!» 211, «+» 89, «-» 62 · buy prices known: 372
 
 ## Stock changes since last run
-none
+2000000144894 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 11, 13950] → ['+', 10]
+2000000127996 Сумка для скидання магазинів M-Tac Lite Elite…, койот: ['+', 4, 1449] → ['+', 3]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -74,7 +75,7 @@ pouch-15123 2000000132242 «Розпродано» Розпродано
 pouch-13445 2000000115245 «Розпродано» Розпродано
 pouch-13445 2000000067919 «Розпродано» Розпродано
 pouch-26103 2000000213521 «Розпродано» Розпродано
-pouch-24019 2000000187174 «Multicam» В наявності: 2
+pouch-24019 2000000187174 «Multicam» В наявності: 1
 
 ## Unusual statuses
 none
@@ -86,6 +87,3 @@ none
 2000000001302 → variant 3295882177 of p2371063936: «Немає в наявності»
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 40
-
-## Prom cabinet result (2026-12-19 15:59 Kyiv)
-CABINET ok · 3 variants · 0 changed · 3 already right
