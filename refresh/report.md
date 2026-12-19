@@ -1,26 +1,17 @@
-# Stock refresh 2026-12-19 14:40 (Kyiv) — BIG check
+# Stock refresh 2026-12-19 15:29 (Kyiv) — BIG check
 
 - Offers: 1193; status counts: {'5': 494, '+': 436, '3': 259, '-': 4}
 - get_product lookups: 330; skipped as out of stock by sweep: 208
-- Changed since last run: 9
+- Changed since last run: 0
 - On MyDrop but out of stock (no size with stock): 282
 - Codes not found on MyDrop (written as out of stock «-»): 4
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 1 of 1
-- Sets with hidden parts (112): browser data 0.6 h old — used
+- Sets with hidden parts (112): browser data 0.3 h old — used
 - MyDrop sizes without an article (sku empty): 7 — 3 matched by refresh/sku_alias.json, 4 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 9
 
 ## Changes
 
-- 20200-ЗМ-О: 5 None → + None
-- 110111: + 1 → 3 None
-- 2405-0101-L: + 8 → + 7
-- 0803-0122-00: + 8 → + 7
-- 0308-0122-00: + 12 → + 11
-- 0305-0122-00: + 3 → + 2
-- 1025: + 3 → + 2
-- 17031: + 1 → 3 None
-- 17040: + 1 → 3 None
 
 ## MyDrop sizes without an article (sku empty) — tell the owner about every NOT matched line
 
