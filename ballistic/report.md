@@ -1,9 +1,12 @@
-# Ballistic stock check 2026-12-19 08:02 Kyiv
+# Ballistic stock check 2026-12-19 14:22 Kyiv
 
 Codes: 374 · read: 374 · CSV: «!» 211, «+» 89, «-» 62 · buy prices known: 372
 
 ## Stock changes since last run
-7700000027771 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 244, 1099] → ['+', 245]
+2000000070919 Зимові тактичні штани Tennier ECWCS Gen III L…, M/R: ['+', 5, 10899] → ['+', 6]
+7700000027771 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Regular: ['+', 245, 1099] → ['+', 243]
+2000000150437 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, X-Long: ['+', 19, 1099] → ['+', 18]
+7700000011985 Софтшел штани ECWCS Gen III Level 5 Soft Shel…, S/R: ['+', 13, 4500] → ['+', 12]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -87,5 +90,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 40
 
-## Prom cabinet result (2026-12-19 08:03 Kyiv)
+## Prom cabinet result (2026-12-19 14:22 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
