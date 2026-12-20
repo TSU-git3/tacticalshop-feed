@@ -1,17 +1,9 @@
-# Ballistic stock check 2026-12-20 20:01 Kyiv
+# Ballistic stock check 2026-12-21 00:03 Kyiv
 
 Codes: 374 · read: 374 · CSV: «!» 208, «+» 90, «-» 64 · buy prices known: 372
 
 ## Stock changes since last run
-2000000027920 Walker's Razor Slim…, DE: ['+', 4, 3375] → ['+', 3]
-2000000125671 Walker's Razor Slim Punisher…, Чорний: ['+', 6, 4050] → ['+', 5]
-2000000203324 Балістичні окуляри Wiley X Saber Advanced, ол…, -: ['+', 11, 4590] → ['+', 10]
-2000000202860 Мембранна куртка Tennier ECWCS Gen III Level …, XS/S: ['+', 1, 12699] → ['-', 0]
-2000000217789 Комплект термобілизни Rothco ECWCS Gen III Le…, M: ['+', 1, 5439] → ['-', 0]
-2000000196640 Підсумок GiG Military Stealth DC для 2 магази…, мультикам: ['+', 6, 849] → ['+', 5]
-2000000258638 Сумка для скидання магазинів А.Т.А.К.А. МК2 S…, мультикам: ['+', 2, 1193] → ['+', 1]
-2000000204765 Підсумок M-Tac для турнікета закритий…, олива: ['+', 3, 900] → ['+', 2]
-2000000213071 Підсумок M-Tac Gen.4 для турнікета еластичний…, мультикам: ['+', 5, 603] → ['+', 7]
+none
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -95,5 +87,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 40
 
-## Prom cabinet result (2026-12-20 20:03 Kyiv)
+## Prom cabinet result (2026-12-21 00:04 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
