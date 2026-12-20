@@ -1,9 +1,9 @@
-# Ballistic stock check 2026-12-20 07:58 Kyiv
+# Ballistic stock check 2026-12-20 11:58 Kyiv
 
 Codes: 374 · read: 374 · CSV: «!» 211, «+» 89, «-» 62 · buy prices known: 372
 
 ## Stock changes since last run
-none
+2000000207629 Сумка для скидання магазинів Balak Wear Throa…, мультикам: ['+', 13, 1508] → ['+', 12]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -87,5 +87,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 40
 
-## Prom cabinet result (2026-12-20 07:59 Kyiv)
+## Prom cabinet result (2026-12-20 11:59 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
