@@ -1,9 +1,9 @@
-# Ballistic stock check 2026-12-20 03:58 Kyiv
+# Ballistic stock check 2026-12-20 07:58 Kyiv
 
 Codes: 374 · read: 374 · CSV: «!» 211, «+» 89, «-» 62 · buy prices known: 372
 
 ## Stock changes since last run
-2000000172156 Зимовий комплект Tennier ECWCS Gen III Level …, S/L: ['+', 21, 23220] → ['+', 22]
+none
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -87,5 +87,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 40
 
-## Prom cabinet result (2026-12-20 03:59 Kyiv)
+## Prom cabinet result (2026-12-20 07:59 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
