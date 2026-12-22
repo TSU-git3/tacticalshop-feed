@@ -1,4 +1,4 @@
-# Ballistic stock check 2026-12-22 03:59 Kyiv
+# Ballistic stock check 2026-12-22 07:59 Kyiv
 
 Codes: 374 · read: 374 · CSV: «!» 207, «+» 90, «-» 65 · buy prices known: 372
 
@@ -86,6 +86,3 @@ none
 2000000001302 → variant 3295882177 of p2371063936: «Немає в наявності»
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 40
-
-## Prom cabinet result (2026-12-22 04:00 Kyiv)
-CABINET ok · 3 variants · 0 changed · 3 already right
