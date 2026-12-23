@@ -1,87 +1,31 @@
-# Stock refresh 2026-12-23 14:39 (Kyiv) — BIG check
+# Stock refresh 2026-12-23 15:29 (Kyiv) — BIG check
 
-- Offers: 1193; status counts: {'5': 493, '+': 435, '3': 261, '-': 4}
+- Offers: 1193; status counts: {'5': 484, '+': 444, '3': 261, '-': 4}
 - get_product lookups: 330; skipped as out of stock by sweep: 208
-- Changed since last run: 70
+- Changed since last run: 14
 - On MyDrop but out of stock (no size with stock): 282
 - Codes not found on MyDrop (written as out of stock «-»): 4
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 1 of 1
-- Sets with hidden parts (112): browser data 0.1 h old — used
+- Sets with hidden parts (112): browser data 0.2 h old — used
 - MyDrop sizes without an article (sku empty): 7 — 3 matched by refresh/sku_alias.json, 4 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 9
 
 ## Changes
 
-- 2205-0216-00: + 42 → + 41
-- 0802-0123-M: + 2 → + 7
-- 115522: 3 None → + 1
-- 5704-0612-L: 3 None → + 1
-- 5704-0614-M: + 1 → + 8
-- 5704-0614-L: + 2 → + 4
-- 5703-0611-L: + 6 → + 7
-- 112016-2-К: 3 None → + 1
-- 112636-2-К: 3 None → + 1
-- 3209-6322-00: + 3 → + 4
-- 3203-6345-00: + 5 → + 4
-- 2803-0121-00: + 5 → + 6
-- 2601-0214-00: + 15 → + 16
-- 2603-0211-00: + 12 → + 13
-- 3007-M: + 2 → + 7
-- 4088-М: 3 None → + 1
-- 4088-П: 3 None → + 1
-- 4088-Х: 3 None → + 1
-- 4088-К: 3 None → + 1
-- 17035-2-К: 3 None → + 1
-- 17036-2-К: 3 None → + 1
-- 17006: 3 None → + 2
-- 17005: 3 None → + 2
-- 17010: 3 None → + 1
-- 17012: 3 None → + 1
-- 17013: 3 None → + 1
-- 17014: 3 None → + 1
-- 17016: 3 None → + 1
-- 17018: 3 None → + 2
-- 17019: 3 None → + 2
-- 17020: 3 None → + 2
-- 17021: 3 None → + 7
-- 17022: 3 None → + 7
-- 17023: 3 None → + 7
-- 45006: 3 None → + None
-- 45009: 3 None → + None
-- 55002: 3 None → + 1
-- 85002: 3 None → + None
-- 85003: 3 None → + None
-- 85004: 3 None → + None
-- 17005-2-К: 3 None → + 2
-- 17023-2-К: 3 None → + 2
-- 17022-2-К: 3 None → + 2
-- 17021-2-К: 3 None → + 2
-- 17026-2-К: 3 None → + 3
-- 17011-2-К: 3 None → + 13
-- 17008-2-К: 3 None → + 13
-- 17024-2-К: 3 None → + 5
-- 17020-2-К: 3 None → + 1
-- 17019-2-К: 3 None → + 1
-- 17006-2-К: 3 None → + 1
-- 17018-2-К: 3 None → + 1
-- 17010-2-К: 3 None → + 3
-- 17029-2-К: 3 None → + 3
-- 17009-2-К: 3 None → + 3
-- 17027-2-К: 3 None → + 3
-- 81211-2-К: 3 None → + 1
-- 17032: 3 None → + 1
-- 17044: 3 None → + 1
-- 17045: 3 None → + 1
-- 17046: 3 None → + 1
-- 17047: 3 None → + 1
-- 17050: 3 None → + 1
-- 17051: 3 None → + 1
-- 17052: 3 None → + 1
-- 17053: 3 None → + 1
-- 17054: 3 None → + 1
-- 17055: 3 None → + 1
-- 18000: 3 None → + 2
-- 18000-2-К: 3 None → + 4
+- 20200-МВ: 5 None → + None
+- 20200-ХЛ: 5 None → + None
+- 20200-ЗМ: 5 None → + None
+- 2202-6350-00: + 6 → + 5
+- 20225-ЛО: + 1 → + 3
+- 20510-МБ: 5 None → + 1
+- 20225-ЗМ: 5 None → + 2
+- 20325-ЗМ: 5 None → + None
+- 20507-Х: 5 None → + 1
+- 20508-М: 5 None → + 1
+- 20610-П: 5 None → + 3
+- 3702-0121-00: + 27 → + 25
+- 2601-0121-00: + 20 → + 19
+- 2602-2201-00: + 55 → + 56
 
 ## MyDrop sizes without an article (sku empty) — tell the owner about every NOT matched line
 
