@@ -2178,7 +2178,7 @@
     "2000000130781": {
      "size": "-",
      "label": "-",
-     "price": 4050,
+     "price": 3825,
      "price_fixed": 4050,
      "prom": [
       {
@@ -2257,7 +2257,7 @@
     "2000000130224": {
      "size": "Regular",
      "label": "Regular",
-     "price": 7200,
+     "price": 6750,
      "prom": [
       {
        "uid": "3271735771",
@@ -2283,7 +2283,7 @@
     "2000000130675": {
      "size": "Large",
      "label": "Large",
-     "price": 6975,
+     "price": 6750,
      "price_fixed": 6975,
      "prom": [
       {
@@ -2310,7 +2310,7 @@
     "2000000141695": {
      "size": "Small",
      "label": "Small",
-     "price": 5175,
+     "price": 4950,
      "prom": [
       {
        "uid": "3271735773",
@@ -4617,7 +4617,7 @@
     "2000000088501": {
      "size": "XL",
      "label": "X-Large",
-     "price": 15750,
+     "price": 14625,
      "prom": [
       {
        "uid": "3300815230",
