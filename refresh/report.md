@@ -1,57 +1,63 @@
-# Stock refresh 2026-12-28 19:28 (Kyiv) — SMALL check (in-stock items only)
+# Stock refresh 2026-12-28 23:28 (Kyiv) — BIG check
 
-- Offers: 1193; status counts: {'-': 534, '+': 355, '3': 304}
-- get_product lookups: 195; skipped as out of stock by sweep: 57
-- Changed since last run: 31
-- On MyDrop but out of stock (no size with stock): 84
-- Codes not found on MyDrop (written as out of stock «-»): 0
+- Offers: 1193; status counts: {'-': 534, '+': 379, '3': 280}
+- get_product lookups: 295; skipped as out of stock by sweep: 208
+- Changed since last run: 27
+- On MyDrop but out of stock (no size with stock): 280
+- Codes not found on MyDrop (written as out of stock «-»): 5
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 1 of 1
 - Sets with hidden parts (112): browser data 0.2 h old — used
 - Out of sale, always «-» (refresh/stop_sale.json): 529 codes
-- MyDrop sizes without an article (sku empty): 2 — 1 matched by refresh/sku_alias.json, 1 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 0
+- MyDrop sizes without an article (sku empty): 4 — 1 matched by refresh/sku_alias.json, 3 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 8
 
 ## Changes
 
-- 2202-6331-00: + 312 → + 306
-- 2301-0204-00: + 21 → + 20
-- 0802-0122-S: + 6 → + 5
-- 0802-0125-M: + 1 → 3 None
-- 5704-0614-L: + 4 → + 6
-- 2311-0121-00: + 2 → + 1
-- 2312-0123-00: + 78 → + 77
-- 5703-0611-M: + 9 → + 8
-- 5703-0611-L: + 7 → + 13
-- 5703-0614-M: + 3 → + 5
-- 5703-0614-L: + 1 → + 2
-- 1002-0121-00: + 9 → + 8
-- 2401-0121-XL: + 27 → + 17
-- 2401-0125-M: + 2 → + 1
-- 112016-2-К: + 1 → 3 None
-- 2321-0121-00: + 140 → + 122
-- 2303-0124-00: + None → 3 None
-- 3206-0121-00: + 24 → + 23
-- 3203-6345-00: + 4 → + 3
-- 2201-0121-00: + 39 → + 33
-- 2609-0211-00: + 25 → + 24
-- 2801-0212-00: + 24 → + 23
-- 3205-0110-00: + 9 → + 8
-- 55000: + None → 3 None
-- 55003: + None → 3 None
-- 4088-М: + 1 → 3 None
-- 4088-П: + 1 → 3 None
-- 4088-Х: + 1 → 3 None
-- 4088-К: + 1 → 3 None
-- 4088-Ч: + 1 → 3 None
-- 17035-2-К: + 1 → 3 None
+- 2302-0121-00: + 36 → + 32
+- 111430: 3 None → + 4
+- 2606-0211-11: + 9 → + 8
+- 2601-0211-00: + 16 → + 15
+- 60600: 3 None → + None
+- 17057: 3 None → + 2
+- 17012: 3 None → + 4
+- 17013: 3 None → + 4
+- 17014: 3 None → + 4
+- 17016: 3 None → + 4
+- 45006: 3 None → + None
+- 45009: 3 None → + None
+- 55002: 3 None → + 1
+- 85002: 3 None → + None
+- 85004: 3 None → + None
+- 17032: 3 None → + 4
+- 17033: 3 None → + 4
+- 17044: 3 None → + 4
+- 17045: 3 None → + 1
+- 17046: 3 None → + 3
+- 17047: 3 None → + 4
+- 17050: 3 None → + 4
+- 17051: 3 None → + 1
+- 17052: 3 None → + 4
+- 17053: 3 None → + 4
+- 17054: 3 None → + 1
+- 17055: 3 None → + 2
 
 ## MyDrop sizes without an article (sku empty) — tell the owner about every NOT matched line
 
 - matched: 0308-0121-00 ← product 702077, size id:19691773 «Мультикам», stock 14
+- **NOT matched: product 3794975, size id:19691784 «24*16», stock 0**
+- **NOT matched: product 600260, size id:19691771 «Мультикам», stock 0**
 - **NOT matched: product 706037, size id:19691774 «Мультикам», stock В наявності**
 
 ## Our codes missing from their looked-up MyDrop product (written as made to order) — tell the owner
 
+- **0302-0121-00** (product 600260)
+- **0302-0215-00** (product 601002)
+- **0303-2601-00** (product 833580)
+- **0303-2602-00** (product 833579)
+- **0305-0215-00** (product 518371)
+- **0308-0215-00** (product 518370)
+- **112416-2-К** (product 3794975)
+- **2202-0216-00** (product 5381904)
 
 ## Kits in stock from their parts (kits.json)
 
@@ -65,6 +71,7 @@
 - 45003: + (no number)
 - 45004: + (no number)
 - 55001: + (no number)
+- 60600: + (no number)
 - 82007: + 1
 - 3008-S: + 19
 - 3011-S: + 4
@@ -109,14 +116,24 @@
 - 112518: + 1
 - 83007: + 1
 - 83018: + 1
+- 17057: + 2
 - 17006: + 2
 - 17005: + 2
+- 17012: + 4
+- 17013: + 4
+- 17014: + 4
+- 17016: + 4
 - 17018: + 2
 - 17019: + 2
 - 17020: + 2
 - 17021: + 7
 - 17022: + 7
 - 17023: + 7
+- 45006: + (no number)
+- 45009: + (no number)
+- 55002: + 1
+- 85002: + (no number)
+- 85004: + (no number)
 - 17005-2-К: + 1
 - 17023-2-К: + 1
 - 17022-2-К: + 1
@@ -129,6 +146,18 @@
 - 17029-2-К: + 4
 - 17009-2-К: + 2
 - 17027-2-К: + 4
+- 17032: + 4
+- 17033: + 4
+- 17044: + 4
+- 17045: + 1
+- 17046: + 3
+- 17047: + 4
+- 17050: + 4
+- 17051: + 1
+- 17052: + 4
+- 17053: + 4
+- 17054: + 1
+- 17055: + 2
 - 18000: + 1
 - 18000-2-К: + 4
 
@@ -138,4 +167,4 @@
 
 ## Not found on MyDrop
 
-
+2808-0116-00 17001-2-К 85003 17001 1012
