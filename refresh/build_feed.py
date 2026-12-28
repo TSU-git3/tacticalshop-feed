@@ -54,6 +54,10 @@ try:      # hand-checked MyDrop article -> our different Prom code, same product
     SKU_MAP = json.load(open(os.path.join(ROOT, 'sku_alias.json'), encoding='utf-8')).get('sku_map', {})
 except (OSError, ValueError):
     SKU_MAP = {}
+# Lines the shop stopped selling (owner, 28 Dec 2026: all masking nets): always out of stock, never looked up.
+# A broken file must stop the run, not quietly put the line back on sale — so no try/except here.
+STOP = json.load(open(os.path.join(ROOT, 'stop_sale.json'), encoding='utf-8'))
+STOPPED = {c for c, p in PRODUCTS.items() if (STOP.get('nets') and p.get('net')) or c in STOP.get('codes', [])}
 
 
 TITLES_PATH = os.path.join(ROOT, 'mydrop_titles.json')
@@ -219,6 +223,16 @@ def plan():
                 plus.add(sku)
         scope = {cm.get(c) or pm.get(c) for c in plus} | {EXTRA_PARTS[c] for c in plus if c in EXTRA_PARTS}
         scope = sorted(scope - {None})
+    # products whose every code is out of sale (stop_sale.json) need no look-up
+    by_pid = {}
+    for c in PRODUCTS:
+        for m in (PIDS.get('map', {}), PIDS.get('parent', {})):
+            if m.get(c):
+                by_pid.setdefault(m[c], set()).add(c)
+    stop_pids = {pid for pid, cs in by_pid.items() if cs <= STOPPED} - set(EXTRA_PIDS)
+    if stop_pids & set(scope):
+        print(f'not looked up, out of sale (stop_sale.json): {len(stop_pids & set(scope))} products')
+    scope = [pid for pid in scope if pid not in stop_pids]
     todo, skipped = [], []
     for pid in scope:
         if flags.get(pid) is False:
@@ -241,6 +255,8 @@ def status_for(code, stock):
     """stock: int, 'В наявності', 'Очікується надходження', or None = code NOT on MyDrop.
     In stock -> '+'. On MyDrop but out of stock -> made to order: nets 5 days, others 3 days.
     Not on MyDrop at all -> '-' (owner, 19 Oct 2026: not on MyDrop = not sold)."""
+    if code in STOPPED:
+        return '-', 0
     net = PRODUCTS[code]['net']
     if isinstance(stock, (int, float)) and stock > 0:
         return '+', int(stock)
@@ -319,6 +335,11 @@ def build():
         pass
     result, unmapped, changes, on_md_out = {}, [], [], []
     for code in PRODUCTS:
+        if code in STOPPED:
+            result[code] = status_for(code, None)      # not sold any more: '-' whatever MyDrop shows, not «not found»
+            if prev.get(code) and tuple(prev[code]) != tuple(result[code]):
+                changes.append((code, prev[code], result[code]))
+            continue
         if small and code not in sizes and prev.get(code) and not (
                 {cmap.get(code), pmap.get(code)} & (looked | out_pids)):
             result[code] = tuple(prev[code])      # not part of this small check: keep last value
@@ -375,6 +396,7 @@ def build():
            f'- Product ids dropped from the list (matched none of our codes): {len(dropped)}',
            f'- Owner price overrides applied (refresh/price_override.json): {sum(c in PRODUCTS for c in PRICE_OVERRIDE)} of {len(PRICE_OVERRIDE)}',
            web_line(),
+           f'- Out of sale, always «-» (refresh/stop_sale.json): {len(STOPPED)} codes',
            f'- MyDrop sizes without an article (sku empty): {len(alias_used) + len(nosku_open)} — '
            f'{len(alias_used)} matched by refresh/sku_alias.json, {len(nosku_open)} NOT matched; '
            f'our codes missing from their looked-up MyDrop product (written as made to order): {len(gone)}', '',
@@ -964,7 +986,7 @@ def restate():
     res = {}
     for code in PRODUCTS:
         a, q = prev[code]
-        res[code] = (a, q) if a == '+' else status_for(code, None if code in nf else 0)
+        res[code] = (a, q) if a == '+' and code not in STOPPED else status_for(code, None if code in nf else 0)
     json.dump({k: list(v) for k, v in res.items()}, open(os.path.join(ROOT, 'last_state.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     write_xml(res)
     cnt = {}

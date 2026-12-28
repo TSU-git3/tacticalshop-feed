@@ -1,0 +1,6 @@
+{
+ "_why": "Lines the shop no longer sells: written as out of stock («-», quantity 0) in stock.xml and prom/prom_stock.csv on every run, whatever MyDrop shows. Edited only in a normal chat on the owner's word; a scheduled run never changes this file.",
+ "nets": true,
+ "nets_since": "28 Dec 2026, owner: «Make all masking nets out of stock. We stop selling them». nets = every catalog.json product with net: true (Militex camo nets, 20…). Set to false to sell them again.",
+ "codes": []
+}
