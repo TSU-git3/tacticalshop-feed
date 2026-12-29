@@ -1,4 +1,4 @@
-# Ballistic market check 2026-12-25 13:15 Kyiv
+# Ballistic market check 2026-12-29 13:15 Kyiv
 
 Rule: ≥2 other sellers, same model + colour, in stock; cheapest above РРЦ → cheapest −1 %, rounded up to …99 (below the cheapest); never below РРЦ.
 
@@ -16,8 +16,8 @@ Rule: ≥2 other sellers, same model + colour, in stock; cheapest above РРЦ �
 ## 16856 Зимові тактичні штани Tennier ECWCS Gen III Level 7 армії США, сірі
 РРЦ 10350 → selling target: 10899 (cheapest competitor 10930 (3 sellers) −1 % → …99 = 10899)
 - 10930 "Vartovy" - інтерн (p2937581250) Зимові штани Tennier ECWCS Gen III level 7 Tr
-- 11139 Каратель (p2021413112) Зимові штани Tennier ECWCS Gen III level 7 Tr
-- 11145 Громовержець (p2739038603) Зимові штани Tennier ECWCS Gen III level 7 Tr
+- 11139 Каратель (p2736413619) Зимові штани Tennier ECWCS Gen III level 7 Tr
+- 11145 Громовержець (p2021428525) Зимові штани Tennier ECWCS Gen III level 7 Tr
 - colour not in name: 11532 ТМ EKOSTAR (p3158037625) Зимові штани Tennier ECWCS Gen III level 7 Tr
 
 ## 23191 Зимовий комплект Tennier ECWCS Gen III Level 7 армії США (куртка + штани), сірий
@@ -25,6 +25,7 @@ Rule: ≥2 other sellers, same model + colour, in stock; cheapest above РРЦ �
 - 21297 BUNTAR (p3289053109) Зимовий костюм Tennier Gen III ECWCS level 7 
 - 22500 FORSTEP (p3120901040) Зимовий костюм Tennier Gen III ECWCS level 7 
 - 23550 Usa-Ukraine-ua (p2853185899) Комплект куртка+штани Tennier Industries ECWC
+- 24530 "Vartovy" - інтерн (p3286420424) Зимовий комплект Tennier ECWCS Gen III level 
 - 24755 Громовержець (p2810329246) Зимовий комплект Tennier ECWCS Gen III level 
 - 24989 Каратель (p2810313283) Зимовий комплект Tennier ECWCS Gen III level 
 - colour not in name: 25872 ТМ EKOSTAR (p3158037638) Зимовий комплект Tennier ECWCS Gen III level 
@@ -67,19 +68,19 @@ Rule: ≥2 other sellers, same model + colour, in stock; cheapest above РРЦ �
 - 9500 TovarKa1654 (p2570222138) Куртка Carinthia MIG 4.0 - MultiCam
 - 10000 IRON TRAIL (p3285351586) Куртка тактична Carinthia MIG 4.0 Multicam ут
 - 10000 Mia military (p3269678877) Куртка військова зимова Carinthia MIG 4.0 ( m
-- 16380 TurboSales (p3333702551) Куртка Карентія Carinthia MIG 4.0 Мультикам 1
+- 16510 TurboSales (p3333702551) Куртка Карентія Carinthia MIG 4.0 Мультикам 1
 - 16801 Планета Подарунків (p3328908675) Куртка Карентія Carinthia MIG 4.0 Мультикам 1
 - 17600 Інтернет-магазин M (p2799626682) Чоловіча зимова куртка Carinthia Карентея MIG
 - 18480 ARMEYKA.UA- оптово (p3258644067) Термокуртка Carinthia MIG 4.0 G-LOFT, multica
 - 21320 Yarshop_ua (p2452787725) Куртка Карентія Carinthia MIG 4.0 Мультикам 1
-- 21560 Інтернет-магазин G (p3047105831) Куртка зимова Carinthia MIG 4.0, MultiCam, S
 - 22000 MilitaryStrong (p2503826993) Тактична зимова куртка Карінтія Carinthia MIG
+- 22000 Скарбничка товарів (p3302756627) Куртка Carinthia MIG 4.0 зимова, MultiCam, S
 - colour not in name: 21380 Bayraktar 4.5.0 (p2829961682) Куртка Carinthia MIG 4.0 зимова, Зимовий каму
 - colour not in name: 21380 Space (p3308534366) Куртка Carinthia MIG 4.0 зимова, Зимовий каму
 - colour not in name: 21380 Yarshop_ua (p2829962285) Куртка Carinthia MIG 4.0 зимова, Зимовий каму
 - colour not in name: 21380 СТАЛЕВИЙ КРОК (p3195430043) Куртка Carinthia MIG 4.0 зимова, Зимовий каму
 - colour not in name: 21950 Contractor.UA (p2804566261) Куртка Carinthia MIG 4.0 G-Loft
-- colour not in name: 23663 TurboSales (p3333549538) Куртка Carinthia MIG 4.0 зимова, Зимовий каму
+- colour not in name: 25165 TurboSales (p3333549538) Куртка Carinthia MIG 4.0 зимова, Зимовий каму
 
 ## 27502 Вогнестійкий зимовий тактичний комплект Carinthia FR: куртка SLJ + штани FJT, оливковий
 РРЦ 23175 → selling target: РРЦ (cheapest competitor 20999 ≤ our РРЦ 23175)
@@ -91,9 +92,8 @@ Rule: ≥2 other sellers, same model + colour, in stock; cheapest above РРЦ �
 - colour not in name: 25822 ТМ EKOSTAR (p3158037675) Вогнестійкий тактичний зимовий комплект Carin
 
 ## 29895 Вогнестійка зимова тактична куртка Carinthia FR SLJ, оливкова
-РРЦ 11250 → selling target: 11999 (cheapest competitor 12109 (3 sellers) −1 % → …99 = 11999)
+РРЦ 11250 → selling target: 11999 (cheapest competitor 12109 (2 sellers) −1 % → …99 = 11999)
 - 12109 Каратель (p3327698018) Вогнестійка тактична зимова куртка Carinthia 
-- 14850 "Vartovy" - інтерн (p3278034934) Вогнестійка тактична зимова куртка Carinthia 
 - 15135 Громовержець (p3268924689) Вогнестійка тактична зимова куртка Carinthia 
 
 ## 23877 Зимовий військовий спальний мішок Carinthia Defence 6, олива, до −18 °C, L
@@ -105,12 +105,11 @@ Rule: ≥2 other sellers, same model + colour, in stock; cheapest above РРЦ �
 - 12639 Каратель (p3124354568) Зимовий спальник Carinthia Defence 6, Olive, 
 - 12970 "Vartovy" - інтерн (p3153092413) Зимовий спальник Carinthia Defence 6, Olive, 
 - 13000 Tactical Shop in U (p2548603939) Спальний мішок Carinthia Defence 6, Olive, L
-- 13000 Wild Point (міліта (p3155880205) Спальний мішок Carinthia Defence 6, Olive, L 
 - 13000 Вояджер (авто, тур (p3108898620) Спальний мішок Carinthia Defence 6, Olive, L 
 - 13000 Магазин Військової (p3118335212) Спальний мішок Carinthia Defence 6, Olive, L
 - 13000 Націоналіст (p3155889830) Спальний мішок Carinthia Defence 6, Olive, L 
 - 13000 Непереможні (p3155879306) Спальний мішок Carinthia Defence 6, Olive, L 
-- colour not in name: 9500 Військторг Гайдама (p1945553410) Австрійський спальний мішок CARINTHIA DEFENCE
+- 13650 WELSHOP (p3008991121) Спальний мішок Карентія Carinthia Defence 6 О
 
 ## 23878 Зимовий військовий спальний мішок Carinthia Defence 4, олива, до −15 °C, L
 РРЦ 9450 → selling target: РРЦ (cheapest competitor 4604 ≤ our РРЦ 9450)
@@ -118,18 +117,20 @@ Rule: ≥2 other sellers, same model + colour, in stock; cheapest above РРЦ �
 - 4604 Бунтар (p3163021902) Армійський шведський спальний мішок Carinthia
 - 4604 ТОВ УКРДЕФ (p3323942377) Армійський шведський спальний мішок Carinthia
 - 5199 FRONTLINE UKRAINE (p3100233003) Армійський спальний мішок Carinthia Defence 4
-- 6199 BRAND UKR (p3100828695) Спальний мішок Carinthia Defence 4 Olive до -
 - 6300 KyivStore (p3317368528) Зимовий спальний мішок Carinthia Defence 4 Ol
-- 6999 Інтернет - магазин (p3100803513) Військовий спальник Carinthia Defence 4 Olive
+- 7999 Інтернет - магазин (p3276334898) Військовий спальний мішок Carinthia Defence 4
 - 10600 Nika Shop (p2587059609) Спальний мішок Карентія Carinthia Defence 4 О
 - 11999 Інтернет магазин S (p1974616885) Спальний мішок спальник зимовий Carinthia Def
+- 12345 Громовержець (p3153078323) Зимовий спальник Carinthia Defence 4, Olive, 
 - colour not in name: 5999 Trend-market (p3129534330) Спальний зимовий мішок Carinthia Defence 4
 - colour not in name: 6999 ВАТ " Робочий Стил (p3101942821) Спальний мішок зимовий тактичний Carinthia De
 - colour not in name: 10281 Л І С О В И Ч О К (p3249778417) Австрійський спальний мішок CARINTHIA DEFENCE
+- colour not in name: 10281 Р О З М А Р И Н (p3236516894) Австрійський спальний мішок CARINTHIA DEFENCE
 - colour not in name: 10529 ТМ EKOSTAR (p3158035486) Зимовий спальник Carinthia Defence 4 (ЕКОБОКС
 - colour not in name: 10626 ЕКОБОКС (p3163854699) Зимовий спальник Carinthia Defence 4 EKOBOX
-- colour not in name: 13500 Ноутбук бу (p2925079340) Зимовий Спальный мішок Carinthia Defence 4 (S
 
 ## Punisher price match (carriers + pouches; Punisher = Ballistic РРЦ stand-in, owner 11 Dec 2026)
 105 rows; 0 fixed price(s) removed; selling price = РРЦ.
+- crye-7354 2000000088501: Punisher 15750 (read 2026-12-11 23:35 Kyiv) ≠ РРЦ 14625 — selling РРЦ
+- pouch-29832 2000000251868: Punisher 1301 (read 2026-12-11 23:35 Kyiv) ≠ РРЦ 1454 — selling РРЦ
 
