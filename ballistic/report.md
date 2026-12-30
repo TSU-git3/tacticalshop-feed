@@ -1,9 +1,12 @@
-# Ballistic stock check 2026-12-30 08:37 Kyiv
+# Ballistic stock check 2026-12-30 12:28 Kyiv
 
-Codes: 374 · read: 374 · CSV: «!» 198, «+» 88, «-» 76 · buy prices known: 372
+Codes: 374 · read: 374 · CSV: «!» 197, «+» 89, «-» 76 · buy prices known: 372
 
 ## Stock changes since last run
-none
+2000000225067 Sordin Supreme T2…, Olive: ['+', 6, 27900] → ['+', 14]
+7700000021533 Вузол кріплення оголів'я з посадкою під мікро…, Чорний: ['+', 3, 135] → ['+', 2]
+2000000260198 Підсумок універсальний А.Т.А.К.А. EDC 4x3…, мультикам: ['+', 2, 1463] → ['+', 1]
+2000000189086 Медичний підсумок M-Tac горизонтальний ROLL E…, піксель ММ14: ['+', 6, 1953] → ['+', 5]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -88,5 +91,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 38
 
-## Prom cabinet result (2026-12-30 08:38 Kyiv)
+## Prom cabinet result (2026-12-30 12:29 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
