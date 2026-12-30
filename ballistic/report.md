@@ -1,34 +1,15 @@
-# Ballistic stock check 2026-12-30 23:50 Kyiv
+# Ballistic stock check 2026-12-31 00:47 Kyiv
 
-Codes: 374 · read: 363 · CSV: «!» 195, «+» 90, «-» 77 · buy prices known: 372
+Codes: 374 · read: 374 · CSV: «!» 195, «+» 90, «-» 77 · buy prices known: 372
 
 ## Stock changes since last run
-2000000144887 Зимова тактична куртка Tennier ECWCS Gen III …, L/R: ['+', 21, 13950] → ['+', 20]
-2000000144894 Зимова тактична куртка Tennier ECWCS Gen III …, L/L: ['+', 9, 13950] → ['+', 7]
-2000000210391 Sordin Supreme Pro-X Slim…, Olive: ['+', 2, 14175] → ['+', 1]
-2000000045931 Плитоноска Crye Precision JPC 2.0 Jumpable Pl…, L: ['+', 3, 14625] → ['+', 2]
-2000000176161 Активна тактична гарнітура 3M Peltor ComTac V…, Olive: ['+', 3, 30150] → ['+', 2]
-2000000028187 Підсумок M-Tac для 2 магазинів АК відкритий п…, мультикам: ['+', 7, 1346] → ['+', 5]
-2000000035017 Сумка-напашник M-Tac Large Elite Gen.II…, піксель ММ14: ['+', 5, 1791] → ['+', 4]
-2000000195094 Адмін-панель GiG Military велика…, мультикам: ['+', 10, 1250] → ['+', 9]
-2000000260198 Підсумок універсальний А.Т.А.К.А. EDC 4x3…, мультикам: ['+', 1, 1463] → ['-', 0]
-2000000210520 Медичний підсумок M-Tac горизонтальний ROLL E…, койот: ['+', 4, 1953] → ['+', 3]
+2000000172200 Софтшел комплект Tennier ECWCS Gen III Level …, S/R: ['+', 6, 22199] → ['+', 5]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
 
 ## Not read this run
-7700000027788 (Тактичні підтяжки для штанів ECWCS і PCU…, Regular) — not read this run, last value kept
-2000000204635 (Earmor M32 PLUS…, Foliage Green) — not read this run, last value kept
-2000000244730 (Earmor M32 PLUS…, Coyote Brown) — not read this run, last value kept
-2000000172200 (Софтшел комплект Tennier ECWCS Gen III L…, S/R) — not read this run, last value kept
-2000000172262 (Софтшел комплект Tennier ECWCS Gen III L…, XL/R) — not read this run, last value kept
-2000000172279 (Софтшел комплект Tennier ECWCS Gen III L…, XL/L) — not read this run, last value kept
-2000000172255 (Софтшел комплект Tennier ECWCS Gen III L…, L/L) — not read this run, last value kept
-2000000172330 (Мембранний комплект Tennier ECWCS Gen II…, S/L) — not read this run, last value kept
-2000000172361 (Мембранний комплект Tennier ECWCS Gen II…, XL/L) — not read this run, last value kept
-2000000172347 (Мембранний комплект Tennier ECWCS Gen II…, L/L) — not read this run, last value kept
-2000000196749 (Адмін-підсумок GiG Military під 3 магази…, мультикам) — not read this run, last value kept
+none
 
 ## Sizes on Ballistic that are not on Prom (need an import)
 ess-5b 2000000222271 «Розпродано» Розпродано
@@ -51,6 +32,7 @@ b3-35 2000000197296 «Small Short» Розпродано
 b3-35 2000000197258 «Small Regular» Розпродано
 b3-35 2000000197272 «Medium Long» Розпродано
 b3-35 2000000197289 «Large Regular» Розпродано
+b3-35 2000000172354 «X-Large Regular» Розпродано
 b3-36 2000000050393 «Small Regular» Розпродано
 b3-36 2000000055312 «Large Long» Розпродано
 b3-36 2000000261195 «X-Large Long» В наявності: 1
@@ -99,16 +81,12 @@ pouch-24019 2000000187174 «Multicam» В наявності: 3
 none
 
 ## Collector errors
-braces-black ERR Failed to fetch
-ear-earmor-m32 ERR Failed to fetch
-b3-32 ERR Failed to fetch
-b3-35 ERR Failed to fetch
-pouch-24578 ERR Failed to fetch
+none
 
 ## Prom cabinet targets (MSS variants, stock only — RUNBOOK step 5b)
 2000000001302 → variant 3295882177 of p2371063936: «Немає в наявності»
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 38
 
-## Prom cabinet result (2026-12-30 23:51 Kyiv)
+## Prom cabinet result (2026-12-31 00:47 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
