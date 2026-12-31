@@ -1,9 +1,14 @@
-# Ballistic stock check 2026-12-31 08:41 Kyiv
+# Ballistic stock check 2026-12-31 16:29 Kyiv
 
 Codes: 374 · read: 374 · CSV: «!» 195, «+» 90, «-» 77 · buy prices known: 372
 
 ## Stock changes since last run
-none
+2000000150420 Тактичні підтяжки для штанів ECWCS і PCU (Lev…, Long: ['+', 39, 1099] → ['+', 38]
+2000000035437 ESS Rollbar APEL…, Smoke Gray: ['+', 23, 4275] → ['+', 21]
+2000000244730 Earmor M32 PLUS…, Coyote Brown: ['+', 2, 3555] → ['+', 1]
+2000000203324 Балістичні окуляри Wiley X Saber Advanced, ол…, -: ['+', 8, 4590] → ['+', 7]
+2000000229379 Підсумок Balak Wear для мультитулу…, мультикам: ['+', 11, 810] → ['+', 10]
+2000000196626 Підсумок GiG Military для 3 магазинів еластич…, мультикам: ['+', 7, 850] → ['+', 6]
 
 ## Price changes (Ballistic РРЦ / market target)
 none
@@ -88,5 +93,5 @@ none
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 38
 
-## Prom cabinet result (2026-12-31 08:42 Kyiv)
+## Prom cabinet result (2026-12-31 16:30 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
