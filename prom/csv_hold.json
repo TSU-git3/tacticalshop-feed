@@ -1,7 +1,10 @@
 {
  "_why": "SEO's 45 «1 клас / 2 клас» pair merge (vault inbox/to_import 2026-12-10, seo/status/gear_merge_plan_2026-12-10). Owner's OK 11 Dec 2026 ~20:00 London: these 273 Kiborg/Militex rows (133 kept + 140 to be hidden) are left out of prom/prom_stock.csv while SEO adds the other class as new «Класс защиты» variants and hides the closed listings — Prom checks ID_групи_різновидів on every link import, and the closed articles move to new variant ids. Rows absent from the file stay as they are on Prom («Залишити без змін»). Re-add (Import, normal chat) from SEO's old -> new id list: update uid_map.json (new ids, group numbers from a fresh export), then remove codes from this list. Scheduled runs never edit this file. stock.xml (HugeProfit) is not affected.",
  "since": "2026-12-11",
+ "hidden_not_on_mydrop": "1 Jan 2027 (owner: «remove those that no longer sold on my drop»): 1012 and 2808-0116-00 are gone from MyDrop and hidden on Prom (status «прихований»); kept out of the CSV so a link import cannot touch them. Not part of SEO's pair merge.",
  "codes": [
+  "1012",
+  "2808-0116-00",
   "17050",
   "17051",
   "17052",

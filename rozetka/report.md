@@ -1,9 +1,9 @@
-# Rozetka feed report — 2027-01-01 17:04 (Kyiv)
+# Rozetka feed report — 2027-01-01 17:11 (Kyiv)
 
 - Feed: written to rozetka/rozetka.xml; ready to publish: **yes**
-- Offers: 141 (78 available); by line {'kib': 70, 'bal': 71}
+- Offers: 139 (78 available); by line {'kib': 68, 'bal': 71}
 - Names without SEO entry (provisional): 0; offers without any photo: 0; with SEO clean main photo: 69
-- No description: 0; fewer than 3 params: 0; missing stock row: 0
+- No description: 0; fewer than 3 params: 0; missing stock row: 2
 - Left out by excluded Rozetka categories ['290826', '4674292', '1100234', '4675899']: 456
 - Left out by config exclude_offers (owner 27 Nov 2026, 404 cards deleted on Rozetka): 189
 - Held for review (config hold_offers, built only with --draft): 0
@@ -56,4 +56,9 @@
 - BAL2000000221175: 15439 (override (listing); Prom 13499)
 - BAL2000000181615: 12289 (override (listing); Prom 11199)
 - BAL2000000181608: 11559 (override (listing); Prom 10499)
+
+## Issues
+
+- KIB2808011600: not in prom_stock.csv — left out
+- KIB1012: not in prom_stock.csv — left out
 
