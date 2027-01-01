@@ -4,18 +4,7 @@
  "hidden_not_on_mydrop": "1 Jan 2027 (owner: «remove those that no longer sold on my drop»): 1012 and 2808-0116-00 are gone from MyDrop and hidden on Prom (status «прихований»); kept out of the CSV so a link import cannot touch them. Not part of SEO's pair merge.",
  "codes": [
   "1012",
-  "2808-0116-00",
-  "17001-2-К",
-  "17012-2-К",
-  "17014-2-К",
-  "17013-2-К",
-  "85003",
-  "85002",
-  "85004",
-  "17001",
-  "17012",
-  "17014",
-  "17013"
+  "2808-0116-00"
  ],
  "released": [
   {
@@ -30,6 +19,5 @@
    "codes": 145,
    "note": "Owner 1 Jan 2027: «Yes, restart update». 71 kept rows + 74 moved articles on their NEW variant ids (SEO's list of 13 Dec = Prom export of 1 Jan 2027 17:16 Kyiv, groups from that export). The pair merge hold is over; hidden «-OLD» rows never return."
   }
- ],
- "hold_main_switch": "1 Jan 2027 (owner: «Yes»): groups 610210 (17001…) and 610159 (85003…) held only while the main versions are switched in the cabinet (17001 -> 17012, 85003 -> 85002; 17001, 17001-2-К, 85003 deleted). Re-added the same day with the new ids."
+ ]
 }
