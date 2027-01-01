@@ -1,15 +1,15 @@
-# Stock refresh 2027-01-01 07:29 (Kyiv) — BIG check
+# Stock refresh 2027-01-01 11:28 (Kyiv) — SMALL check (in-stock items only)
 
 - Offers: 1193; status counts: {'-': 534, '+': 341, '3': 318}
-- get_product lookups: 295; skipped as out of stock by sweep: 208
+- get_product lookups: 183; skipped as out of stock by sweep: 44
 - Changed since last run: 0
-- On MyDrop but out of stock (no size with stock): 280
-- Codes not found on MyDrop (written as out of stock «-»): 5
+- On MyDrop but out of stock (no size with stock): 58
+- Codes not found on MyDrop (written as out of stock «-»): 0
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 1 of 1
-- Sets with hidden parts (112): browser data 15.4 h old — STALE (over 8 h), sets kept made to order — is the owner's computer on?
+- Sets with hidden parts (112): browser data 19.3 h old — STALE (over 8 h), sets kept made to order — is the owner's computer on?
 - Out of sale, always «-» (refresh/stop_sale.json): 529 codes
-- MyDrop sizes without an article (sku empty): 4 — 1 matched by refresh/sku_alias.json, 3 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 8
+- MyDrop sizes without an article (sku empty): 2 — 1 matched by refresh/sku_alias.json, 1 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 0
 
 ## Changes
 
@@ -17,20 +17,10 @@
 ## MyDrop sizes without an article (sku empty) — tell the owner about every NOT matched line
 
 - matched: 0308-0121-00 ← product 702077, size id:19691773 «Мультикам», stock 14
-- **NOT matched: product 3794975, size id:19691784 «24*16», stock 0**
-- **NOT matched: product 600260, size id:19691771 «Мультикам», stock 0**
 - **NOT matched: product 706037, size id:19691774 «Мультикам», stock В наявності**
 
 ## Our codes missing from their looked-up MyDrop product (written as made to order) — tell the owner
 
-- **0302-0121-00** (product 600260)
-- **0302-0215-00** (product 601002)
-- **0303-2601-00** (product 833580)
-- **0303-2602-00** (product 833579)
-- **0305-0215-00** (product 518371)
-- **0308-0215-00** (product 518370)
-- **112416-2-К** (product 3794975)
-- **2202-0216-00** (product 5381904)
 
 ## Kits in stock from their parts (kits.json)
 
@@ -99,4 +89,4 @@
 
 ## Not found on MyDrop
 
-2808-0116-00 17001-2-К 85003 17001 1012
+
