@@ -1,6 +1,6 @@
-# Ballistic stock check 2027-01-01 14:38 Kyiv
+# Ballistic stock check 2027-01-01 17:14 Kyiv
 
-Codes: 374 · read: 374 · CSV: «!» 195, «+» 90, «-» 77 · buy prices known: 372
+Codes: 374 · read: 373 · CSV: «!» 195, «+» 90, «-» 77 · buy prices known: 372
 
 ## Stock changes since last run
 none
@@ -9,7 +9,7 @@ none
 none
 
 ## Not read this run
-none
+7700000022424 (ESS ICE One, лінза Smoke Gray…, Smoke Gray) — not read this run, last value kept
 
 ## Sizes on Ballistic that are not on Prom (need an import)
 ess-5b 2000000222271 «Розпродано» Розпродано
@@ -81,12 +81,12 @@ pouch-24019 2000000187174 «Multicam» В наявності: 3
 none
 
 ## Collector errors
-none
+ess-ice-smoke ERR Failed to fetch
 
 ## Prom cabinet targets (MSS variants, stock only — RUNBOOK step 5b)
 2000000001302 → variant 3295882177 of p2371063936: «Немає в наявності»
 2000000199993 → variant 3295882178 of p2371063936: «В наявності» 1
 2000000008073 → variant 3293316044 of p2378696476: «Готово до відправки» 38
 
-## Prom cabinet result (2027-01-01 14:39 Kyiv)
+## Prom cabinet result (2027-01-01 17:15 Kyiv)
 CABINET ok · 3 variants · 0 changed · 3 already right
