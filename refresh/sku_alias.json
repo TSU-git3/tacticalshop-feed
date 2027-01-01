@@ -3,7 +3,9 @@
 "alias": {
 "id:19691773": {"code": "0308-0121-00", "pid": "702077", "title": "Мультикам", "checked": "9 Dec 2026 ~22:00 Kyiv: single-size product, product sku 0308-0121-00, stock 14; owner 9 Dec «Fix what has to be fixed»"},
 "id:19691780": {"code": "20610-ХЛ", "pid": "1896725", "title": "Хвойний ліс -", "checked": "8 + 9 Dec 2026: 20610 product, the only Хвойний ліс size, stock 5; owner 9 Dec «Fix what has to be fixed»"},
-"id:19691787": {"code": "20225-М-О", "pid": "4126211", "title": "Мультикам -", "checked": "8 + 9 Dec 2026: 20225-О product, the only Мультикам size, stock 1; owner 9 Dec «Fix what has to be fixed»"}
+"id:19691787": {"code": "20225-М-О", "pid": "4126211", "title": "Мультикам -", "checked": "8 + 9 Dec 2026: 20225-О product, the only Мультикам size, stock 1; owner 9 Dec «Fix what has to be fixed»"},
+"id:19691771": {"code": "0302-0121-00", "pid": "600260", "title": "Мультикам", "checked": "1 Jan 2027: product article 0302-0121-00, its only size, stock 0; owner 1 Jan 2027 «Update articles»"},
+"id:19691784": {"code": "112416-2-К", "pid": "3794975", "title": "24*16", "checked": "1 Jan 2027: product article 112416-2-К, its only size, stock 0; owner 1 Jan 2027 «Update articles»"}
 },
 "_sku_map_note": "MyDrop article -> our different Prom code for the SAME product (hand-checked only, never from a scheduled run). build_feed.py build copies that MyDrop size's stock to our code when the look-up of that exact product returns the article.",
 "sku_map": {
