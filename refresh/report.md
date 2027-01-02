@@ -1,21 +1,29 @@
-# Stock refresh 2027-01-02 11:28 (Kyiv) — SMALL check (in-stock items only)
+# Stock refresh 2027-01-02 15:28 (Kyiv) — BIG check
 
 - Offers: 1193; status counts: {'-': 534, '+': 387, '3': 272}
-- get_product lookups: 206; skipped as out of stock by sweep: 67
-- Changed since last run: 0
-- On MyDrop but out of stock (no size with stock): 98
-- Codes not found on MyDrop (written as out of stock «-»): 0
+- get_product lookups: 295; skipped as out of stock by sweep: 208
+- Changed since last run: 6
+- On MyDrop but out of stock (no size with stock): 272
+- Codes not found on MyDrop (written as out of stock «-»): 5
 - Product ids dropped from the list (matched none of our codes): 0
 - Owner price overrides applied (refresh/price_override.json): 1 of 1
 - Sets with hidden parts (112): browser data 0.2 h old — used
 - Out of sale, always «-» (refresh/stop_sale.json): 529 codes
-- MyDrop sizes without an article (sku empty): 2 — 1 matched by refresh/sku_alias.json, 1 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 0
+- MyDrop sizes without an article (sku empty): 4 — 3 matched by refresh/sku_alias.json, 1 NOT matched; our codes missing from their looked-up MyDrop product (written as made to order): 0
 
 ## Changes
 
+- 2401-0121-XL: + 13 → + 12
+- 3209-6345-00: + 9 → + 8
+- 3207-6370-00: + 9 → + 8
+- 2307-0121-00: + 8 → + 7
+- 2803-0121-00: + 5 → + 4
+- 18000-2-К: + 4 → + 3
 
 ## MyDrop sizes without an article (sku empty) — tell the owner about every NOT matched line
 
+- matched: 112416-2-К ← product 3794975, size id:19691784 «24*16», stock 0
+- matched: 0302-0121-00 ← product 600260, size id:19691771 «Мультикам», stock 0
 - matched: 0308-0121-00 ← product 702077, size id:19691773 «Мультикам», stock 14
 - **NOT matched: product 706037, size id:19691774 «Мультикам», stock В наявності**
 
@@ -121,7 +129,7 @@
 - 17054: + 1
 - 17055: + 2
 - 18000: + 1
-- 18000-2-К: + 4
+- 18000-2-К: + 3
 
 ## Name check — listing type vs MyDrop title (fix any line in bold before it sells)
 
@@ -129,4 +137,4 @@
 
 ## Not found on MyDrop
 
-
+2808-0116-00 17001-2-К 85003 17001 1012
